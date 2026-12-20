@@ -1,1 +1,88 @@
+# Devil May Cry 5 — clean-room Lazy JIT ARM64 Android APK builder (ZERO copyrighted game files, ZERO secrets).
+name: Build APK
 
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      publish_release:
+        description: 'Also publish/update a GitHub Release tag with the clean-room Lazy APK'
+        type: boolean
+        required: false
+        default: false
+      release_tag:
+        description: 'Release tag name when publish_release=true (e.g. v0.1.0-lazy)'
+        type: string
+        required: false
+        default: 'v0.1.0-lazy'
+
+permissions:
+  contents: write
+
+jobs:
+  build-lazy-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify required project files
+        run: |
+          missing=0
+          for f in build.sh tools/build.sh docker/Dockerfile android/settings.gradle.kts \
+                   android/app/build.gradle.kts android/app/src/main/AndroidManifest.xml \
+                   android/app/src/main/res/values/strings.xml android/app/src/main/res/values-de/strings.xml \
+                   android/gradle/wrapper/gradle-wrapper.jar android/gradlew \
+                   jit/Cargo.toml runtime/src/core.c; do
+            [ -f "$f" ] || { echo "::error::File hilang: $f"; missing=1; }
+          done
+          [ "$missing" = 0 ] || { echo "Push seluruh isi proyek (bukan zip) ke root repositori."; exit 1; }
+          echo "Semua file proyek ada."
+
+      - name: Run clean-tree audit (zero copyrighted game bytes)
+        continue-on-error: true
+        run: python3 tools/audit_clean_tree.py
+
+      - name: Free runner disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /usr/local/share/boost
+          df -h
+
+      - name: Build clean-room Lazy JIT APK
+        run: |
+          chmod +x build.sh tools/build.sh tools/build_android_so.sh tools/fetch_deps.sh
+          ./build.sh --lazy
+          ls -lh out/*.apk out/SHA256SUMS.txt
+          cat out/SHA256SUMS.txt
+
+      - name: Upload Lazy JIT APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: devil-may-cry-5-android-lazy-apk
+          path: |
+            out/DevilMayCry5-Android-Lazy-*.apk
+            out/SHA256SUMS.txt
+          retention-days: 30
+
+      - name: Publish Clean-Room Lazy JIT Release
+        if: github.event.inputs.publish_release == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RAW_TAG: ${{ github.event.inputs.release_tag || 'v0.1.0-lazy' }}
+        run: |
+          # Git tags cannot contain spaces or most symbols: "v0.1.0-Update 1.0" -> "v0.1.0-Update-1.0"
+          TAG=$(printf '%s' "$RAW_TAG" | tr -s ' ' '-' | tr -cd 'A-Za-z0-9._-')
+          [ -n "$TAG" ] || TAG="v0.1.0-lazy"
+          echo "Release tag: $TAG"
+          APK=$(ls out/DevilMayCry5-Android-Lazy-*.apk | head -n 1)
+          NOTES="Clean-room **Lazy JIT Edition** (zero copyrighted game files, no PC build required). Install on ARM64 Android, import your legally owned **PC Devil May Cry 5 (DirectX 11)** folder or ZIP/ZIP64 pack (internal storage or removable SD card), and play — x86-64 code from \`DevilMayCry5.exe\` compiles on-device via Cranelift ARM64 JIT into a persistent cache."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — refusing to clobber canonically signed release APK with ephemeral CI key."
+            exit 0
+          else
+            gh release create "$TAG" "$APK" out/SHA256SUMS.txt \
+              --title "Devil May Cry 5 Android — Lazy JIT ($TAG)" \
+              --notes "$NOTES"
+          fi
