@@ -29,7 +29,7 @@ kotlin {
     compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 }
 }
 
-// The rootfs is published in the Orion-Extras releases (it carries the com.orion.emu data path; tools/repath_assets.py made
+// The rootfs is published in the Osiris-Extras releases (it carries the com.osiris.emu data path; tools/repath_assets.py made
 // it) and is verified against a pinned SHA-256: a downloaded file that differs is rejected. Wine
 // (assets/proton-11-arm64ec.tzst) and FEX (assets/fexcore/) are our own builds and are NOT downloaded: the Wine archive is
 // kept out of git (.gitignore) and must be present in assets/.
@@ -63,13 +63,13 @@ tasks.register("prepareKotlinBuildScriptModel"){}
 // the rootfs is no longer bundled: run ./gradlew downloadImageFS only to publish it (tools/manifest)
 
 android {
-    namespace 'com.orion.emu'
+    namespace 'com.osiris.emu'
     // Keep compileSdk from your current config. If you want to match Termux-X11, you could set to 34.
     compileSdk 34
     buildToolsVersion "35.0.0"
 
     defaultConfig {
-        applicationId "com.orion.emu"
+        applicationId "com.osiris.emu"
         minSdkVersion 28
         // We’re preserving Winlator’s request to keep targetSdkVersion at 28
         targetSdkVersion 28
@@ -103,21 +103,21 @@ android {
         buildConfig true
     }
 
-    // SteamGridDB needs a key: sgdbKey in local.properties or ORION_SGDB_KEY, never in the repository. Without one the
+    // SteamGridDB needs a key: sgdbKey in local.properties or OSIRIS_SGDB_KEY, never in the repository. Without one the
     // library still finds covers through GOG and Steam.
     def localProps = new Properties()
     def localPropsFile = new File(project.rootDir, "local.properties")
     if (localPropsFile.exists()) localPropsFile.withInputStream { localProps.load(it) }
     defaultConfig {
-        buildConfigField "String", "SGDB_KEY", "\"${System.getenv("ORION_SGDB_KEY") ?: localProps.getProperty("sgdbKey", "")}\""
+        buildConfigField "String", "SGDB_KEY", "\"${System.getenv("OSIRIS_SGDB_KEY") ?: localProps.getProperty("sgdbKey", "")}\""
         // Where the signed list of downloads is (addresses separated by commas, tried in turn), which public keys may sign
         // it ("name=base64;name2=base64"), and which channel to follow. For testing they come from local.properties
-        // (orionManifestUrls, orionManifestKeys, orionManifestChannel) or the environment; a release has its own, built in.
-        buildConfigField "String", "MANIFEST_URLS", "\"${System.getenv("ORION_MANIFEST_URLS") ?: localProps.getProperty("orionManifestUrls", "")}\""
-        buildConfigField "String", "MANIFEST_KEYS", "\"${System.getenv("ORION_MANIFEST_KEYS") ?: localProps.getProperty("orionManifestKeys", "")}\""
+        // (osirisManifestUrls, osirisManifestKeys, osirisManifestChannel) or the environment; a release has its own, built in.
+        buildConfigField "String", "MANIFEST_URLS", "\"${System.getenv("OSIRIS_MANIFEST_URLS") ?: localProps.getProperty("osirisManifestUrls", "")}\""
+        buildConfigField "String", "MANIFEST_KEYS", "\"${System.getenv("OSIRIS_MANIFEST_KEYS") ?: localProps.getProperty("osirisManifestKeys", "")}\""
         // where crash reports go once the player has agreed; empty means this build has no such option
-        buildConfigField "String", "REPORT_URL", "\"${System.getenv("ORION_REPORT_URL") ?: localProps.getProperty("orionReportUrl", "")}\""
-        buildConfigField "String", "MANIFEST_CHANNEL", "\"${System.getenv("ORION_MANIFEST_CHANNEL") ?: localProps.getProperty("orionManifestChannel", "stable")}\""
+        buildConfigField "String", "REPORT_URL", "\"${System.getenv("OSIRIS_REPORT_URL") ?: localProps.getProperty("osirisReportUrl", "")}\""
+        buildConfigField "String", "MANIFEST_CHANNEL", "\"${System.getenv("OSIRIS_MANIFEST_CHANNEL") ?: localProps.getProperty("osirisManifestChannel", "stable")}\""
     }
     testOptions { unitTests.returnDefaultValues = true }
 
@@ -128,10 +128,10 @@ android {
     }
 
     // Release signing: the keystore and its passwords live outside the repository. The file named by the
-    // ORION_KEYSTORE_PROPS environment variable (default: keystore.properties in the project root) holds
+    // OSIRIS_KEYSTORE_PROPS environment variable (default: keystore.properties in the project root) holds
     // storeFile, storePassword, keyAlias and keyPassword.
     def keystoreProps = new Properties()
-    def keystorePropsFile = new File(System.getenv("ORION_KEYSTORE_PROPS") ?: new File(project.rootDir, "keystore.properties").path)
+    def keystorePropsFile = new File(System.getenv("OSIRIS_KEYSTORE_PROPS") ?: new File(project.rootDir, "keystore.properties").path)
     if (keystorePropsFile.exists()) keystorePropsFile.withInputStream { keystoreProps.load(it) }
     signingConfigs {
         release {
@@ -148,7 +148,7 @@ android {
     buildTypes {
         debug {
             minifyEnabled false
-            // ./gradlew :app:assembleDebug -PlabSuffix=1: a second app (com.orion.emu.lab) that installs beside the real one, for the debug probe and
+            // ./gradlew :app:assembleDebug -PlabSuffix=1: a second app (com.osiris.emu.lab) that installs beside the real one, for the debug probe and
             // the frame generation self-test, without touching the real app's data or its signature
             if (project.hasProperty('labSuffix')) applicationIdSuffix '.lab'
         }
@@ -216,7 +216,7 @@ dependencies {
 
     // Steam: sign-in, the owned library and downloads (JavaSteam, MIT; it needs SpongyCastle on Android), and the sign-in QR code
     implementation 'in.dragonbra:javasteam:1.8.0'
-    // JavaSteam brings it at run time; Orion sets up its connections
+    // JavaSteam brings it at run time; Osiris sets up its connections
     compileOnly 'com.squareup.okhttp3:okhttp-jvm:5.3.2'
     // JavaSteam's messages are protobuf ones; reading a field of one needs the library at compile time too
     compileOnly 'com.google.protobuf:protobuf-java:4.31.1'
