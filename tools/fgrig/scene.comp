@@ -1,5 +1,5 @@
 #version 450
-// Orion FG lab scenes: procedural pictures that can be drawn at ANY time, so the true in-between frame of a pair is exact.
+// Osiris FG lab scenes: procedural pictures that can be drawn at ANY time, so the true in-between frame of a pair is exact.
 // scene 0 room: a textured corridor with pillars, a camera that walks and turns, a moving ball, a fixed HUD
 // scene 1 orbit: ray-marched solids over a checker floor, the camera circling, objects crossing in front of each other
 // scene 2 scroller: 2D parallax layers moving at different speeds, a fast sprite, thin lines, a fixed HUD

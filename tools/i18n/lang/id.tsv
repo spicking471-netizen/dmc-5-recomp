@@ -1,5 +1,5 @@
 1|Kontrol input
-2|HUD Orion
+2|HUD Osiris
 3|Tampilan
 4|Warna
 5|Daya
@@ -88,7 +88,7 @@
 88|Target menentukan batas frame rate, seperti yang dilakukan Frame rate, dan menyimpannya untuk game ini: Baterai 20 FPS, Seimbang 30, Maks tanpa batas. Dengan waktu bermain, batasnya bergerak di dalam rentang target: Baterai 20 sampai 30, Seimbang 20 sampai 40, Maks 20 sampai 60 dan frame rate asli game.
 89|Mengukur konsumsi daya
 90|Setiap 20 detik konsumsi daya dibandingkan dengan yang bisa diberikan baterai untuk sisa waktu, dan batas frame rate bergeser satu langkah. Batas yang Anda pilih sendiri menghentikannya.
-91|Pilih waktu dan Orion menurunkan batas frame rate, di dalam rentang target, sejauh yang diperlukan agar baterai bertahan selama itu.
+91|Pilih waktu dan Osiris menurunkan batas frame rate, di dalam rentang target, sejauh yang diperlukan agar baterai bertahan selama itu.
 92|{1} j {2} mnt
 93|Bertanya ke Wine…
 94|1 proses
@@ -123,7 +123,7 @@
 123|Bertag {1}
 124|Game yang ada di ponsel tetap bisa dijalankan. Sampul, unduhan, dan Steam membutuhkan internet.
 125|Belum ada game
-126|Pilih program di ponsel Anda dan Orion akan menemukan nama dan sampulnya.
+126|Pilih program di ponsel Anda dan Osiris akan menemukan nama dan sampulnya.
 127|Tidak ada yang cocok
 128|Belum ada yang dimainkan
 129|Tidak ada di sini
@@ -176,7 +176,7 @@
 177|Dibagikan dengan 1 game lain
 178|Dibagikan dengan {1} game lain
 179|Pindahkan ke drive C
-180|Berkasnya berada di luar Orion
+180|Berkasnya berada di luar Osiris
 181|Pindahkan dari drive C
 182|Kembali ke asalnya
 183|Berkas game
@@ -202,7 +202,7 @@
 203|Pindahkan ke kontainer lain
 204|Tambahkan ke layar utama
 205|Ekspor untuk front end
-206|Menulis berkas pintasannya ke folder Orion
+206|Menulis berkas pintasannya ke folder Osiris
 207|Hapus dari pustaka
 208|Berkas game tetap ada di ponsel
 209|Hapus dari ponsel
@@ -217,21 +217,21 @@
 219| Berkasnya tetap ada di drive C milik {1}; pindahkan game dari drive C lebih dulu agar tetap terjangkau.
 222|Game dicopot: berkasnya dihapus dari ponsel secara permanen dan kartunya keluar dari pustaka. Save yang tersimpan di dalam kontainer tetap ada.
 223|Folder ini dan semua isinya dihapus secara permanen:
-225|Orion tidak akan menghapus yang ini. {1}
+225|Osiris tidak akan menghapus yang ini. {1}
 226|Hapus dari pustaka menghilangkan kartunya dan membiarkan berkasnya.
 227|Terjadi kesalahan
 228|Sebelum memulai
 229|Pilih Wine atau Proton Anda
 230|Menginstal ulang
-231|Orion tidak bisa bersiap.
-232|Orion perlu mengunduh beberapa paket yang diperlukan, sekitar {1}, sebelum bisa menjalankan game.
+231|Osiris tidak bisa bersiap.
+232|Osiris perlu mengunduh beberapa paket yang diperlukan, sekitar {1}, sebelum bisa menjalankan game.
 233| Anda memakai data seluler, jadi Wi-Fi lebih baik.
 234| Berlanjut di latar belakang jika Anda meninggalkan aplikasi.
 235| Izinkan keduanya di bawah untuk melanjutkan.
 236|Ini terjadi sekali. Anda bisa meninggalkan aplikasi: prosesnya berlanjut di latar belakang.
-237|Ini menjalankan game Windows Anda. Ambil pilihan Orion, atau jelajahi semua sumber. Bisa ditambah nanti.
+237|Ini menjalankan game Windows Anda. Ambil pilihan Osiris, atau jelajahi semua sumber. Bisa ditambah nanti.
 238|Semuanya sudah siap.
-239|Orion meminta
+239|Osiris meminta
 240|Berkas di ponsel Anda
 241|Untuk menemukan game dan membaca berkasnya
 242|Izinkan
@@ -242,10 +242,10 @@
 247|Jelajahi semua sumber
 248|Pilih nanti
 249|Mulai bermain
-250|Selamat datang di Orion
+250|Selamat datang di Osiris
 251|Semuanya sudah disiapkan. Saatnya bermain.
 252|Ponsel Anda akan melakukan sesuatu yang tidak pernah dirancang untuknya.
-253|Pilihan Orion tidak ditemukan saat ini. Jelajahi sumber, atau coba lagi nanti.
+253|Pilihan Osiris tidak ditemukan saat ini. Jelajahi sumber, atau coba lagi nanti.
 254|Direkomendasikan
 255|Unduh yang direkomendasikan
 256|Putar trailer di halaman game
@@ -253,7 +253,7 @@
 258|Mencari… {1}
 259|Game tanpa sampul dari toko dicari lagi
 260|Privasi dan keamanan
-261|Yang dibagikan Orion
+261|Yang dibagikan Osiris
 262|Tanpa akun, tanpa iklan, tanpa pelacakan; laporan error hanya jika Anda setuju
 263|Tanpa akun, tanpa iklan, tanpa pelacakan
 264|Bantu memperbaiki error dengan mengirim laporan kecil
@@ -263,40 +263,40 @@
 270|Perangkat lunak bebas di bawah GNU GPL, versi 3
 271|Pembaruan
 272|{1} menunggu: berkas sistem dan paket
-273|Orion memeriksa setiap kali dimulai dan saat online
+273|Osiris memeriksa setiap kali dimulai dan saat online
 274|Salju
 275|Salju berguguran di layar; mati saat ponsel menghemat baterai
-276|Orion di langit
+276|Osiris di langit
 277|Posisinya sekarang, dan sehari penuh
 278|Kredit dan lisensi
 279|Dibangun di atas Winlator; deteksi game diadaptasi dari DroidDeck
 280|Hapus log?
-283|Pemberitahuan lengkap ada di berkas NOTICE yang menyertai kode sumber Orion.
-284|Orion sendiri
-285|Pengembang Orion tidak mengumpulkan apa pun. Tidak ada akun Orion, dan tidak ada iklan, analitik, atau pelacakan di aplikasi. Satu-satunya pengecualian adalah laporan error, di bawah, dan hanya jika Anda setuju.
-286|Hanya setelah Anda masuk, untuk mendaftar, mengunduh, dan menyimpan game Anda. Orion menyimpan token masuk Steam, dienkripsi dengan kunci yang tidak bisa keluar dari ponsel, dan tidak pernah kata sandi Anda.
-287|Hanya setelah Anda masuk, untuk mendaftar dan mengunduh game yang Anda miliki. Orion menyimpan token masuk GOG, dienkripsi dengan kunci yang tidak bisa keluar dari ponsel, dan tidak pernah kata sandi Anda.
-288|Hanya setelah Anda masuk, untuk mendaftar dan mengunduh game yang Anda miliki. Orion menyimpan token masuk Epic, dienkripsi dengan kunci yang tidak bisa keluar dari ponsel, dan tidak pernah kata sandi Anda. Halaman Epic sendiri yang menangani kata sandi.
+283|Pemberitahuan lengkap ada di berkas NOTICE yang menyertai kode sumber Osiris.
+284|Osiris sendiri
+285|Pengembang Osiris tidak mengumpulkan apa pun. Tidak ada akun Osiris, dan tidak ada iklan, analitik, atau pelacakan di aplikasi. Satu-satunya pengecualian adalah laporan error, di bawah, dan hanya jika Anda setuju.
+286|Hanya setelah Anda masuk, untuk mendaftar, mengunduh, dan menyimpan game Anda. Osiris menyimpan token masuk Steam, dienkripsi dengan kunci yang tidak bisa keluar dari ponsel, dan tidak pernah kata sandi Anda.
+287|Hanya setelah Anda masuk, untuk mendaftar dan mengunduh game yang Anda miliki. Osiris menyimpan token masuk GOG, dienkripsi dengan kunci yang tidak bisa keluar dari ponsel, dan tidak pernah kata sandi Anda.
+288|Hanya setelah Anda masuk, untuk mendaftar dan mengunduh game yang Anda miliki. Osiris menyimpan token masuk Epic, dienkripsi dengan kunci yang tidak bisa keluar dari ponsel, dan tidak pernah kata sandi Anda. Halaman Epic sendiri yang menangani kata sandi.
 289|Nama game
 290|Mencari sampul mengirim nama game ke Steam, GOG, dan SteamGridDB. Sakelar di bawah Sampul dan trailer mematikannya.
 291|Trailer
 292|Trailer dari YouTube dimuat dari YouTube hanya saat Anda memutarnya; pengaturan di bawah Sampul dan trailer dapat menonaktifkannya.
 293|Daftar komponen
-294|Daftar paket Wine, driver, dan layer dibaca dari GitHub. Paket berasal dari sumber komunitas dan tidak ditinjau oleh Orion: paket berjalan di ponsel Anda seperti aplikasi lain, jadi ambil hanya dari sumber yang Anda percaya.
+294|Daftar paket Wine, driver, dan layer dibaca dari GitHub. Paket berasal dari sumber komunitas dan tidak ditinjau oleh Osiris: paket berjalan di ponsel Anda seperti aplikasi lain, jadi ambil hanya dari sumber yang Anda percaya.
 295|Mikrofon
-296|Mati sampai Anda menyalakannya di pengaturan Orion dan mengizinkannya. Setelah itu hanya terbuka saat game merekam darinya, dan Android menampilkan titik hijaunya selama itu. Menu dalam game membisukannya.
+296|Mati sampai Anda menyalakannya di pengaturan Osiris dan mengizinkannya. Setelah itu hanya terbuka saat game merekam darinya, dan Android menampilkan titik hijaunya selama itu. Menu dalam game membisukannya.
 297|Akses semua berkas
-298|Diperlukan untuk menyimpan game dan save di folder Orion yang Anda pilih, dan untuk membuka program yang Anda pilih.
+298|Diperlukan untuk menyimpan game dan save di folder Osiris yang Anda pilih, dan untuk membuka program yang Anda pilih.
 299|Game
-300|Game berjalan seperti program di PC dan bisa mengakses internet sendiri. Orion tidak dapat melihat atau memfilter apa yang dikirimnya.
-301|Cadangan adalah berkas di folder Orion di ponsel, berisi pustaka, pengaturan kontainer, dan pengaturan Orion Anda. Tidak berisi data masuk dan tidak pernah dikirim ke mana pun; Anda yang menentukan ke mana salinan dikirim.
-302|Log di folder Orion tetap berada di ponsel, dan Orion tidak pernah mengirim berkas itu. Log Wine mati kecuali Anda menyalakannya. Laporan error, jika Anda setuju, hanya berisi beberapa ratus baris terakhir dari proses yang bermasalah.
+300|Game berjalan seperti program di PC dan bisa mengakses internet sendiri. Osiris tidak dapat melihat atau memfilter apa yang dikirimnya.
+301|Cadangan adalah berkas di folder Osiris di ponsel, berisi pustaka, pengaturan kontainer, dan pengaturan Osiris Anda. Tidak berisi data masuk dan tidak pernah dikirim ke mana pun; Anda yang menentukan ke mana salinan dikirim.
+302|Log di folder Osiris tetap berada di ponsel, dan Osiris tidak pernah mengirim berkas itu. Log Wine mati kecuali Anda menyalakannya. Laporan error, jika Anda setuju, hanya berisi beberapa ratus baris terakhir dari proses yang bermasalah.
 303|Perangkat lunak bebas di bawah GNU General Public License, versi 3, tanpa garansi
 305|BrunoSX, dan fork dari coffincolors dan Pipetto-crypto · MIT
 306|Sumber deteksi game yang diadaptasi · GPL-3.0
 307|Cara mikrofon ponsel sampai ke game (pipe yang dibaca PulseAudio sebagai sumber), diadaptasi dari komponen mikrofonnya · oleh utkarshdalal dan kontributor · GPL-3.0
 309|Menjalankan game Steam lewat klien Valve sendiri · oleh 125hz · GPL-3.0
-311|Cara kerja masuk, pustaka, dan unduhan GOG dan Epic Games, dipelajari dari sumber BCDGOG dan BCDEpic milik BCD · GPL-3.0; kode Orion adalah milik sendiri
+311|Cara kerja masuk, pustaka, dan unduhan GOG dan Epic Games, dipelajari dari sumber BCDGOG dan BCDEpic milik BCD · GPL-3.0; kode Osiris adalah milik sendiri
 313|Cara save cloud Steam dibaca dan ditulis, dari BCD: wamei, intraducine dan David Brookes · GPL-3.0-or-later
 314|Masuk, pustaka, dan unduhan Steam · MIT
 316|Kode QR dan kriptografi · Apache-2.0 dan MIT
@@ -309,23 +309,23 @@
 326|Logo Wine, Box64, dan FEX adalah milik proyeknya
 327|Build yang diterbitkan The412Banner, nicholasx417 (WinNative) dan StevenMXZ
 328|Wrapper Vulkan yang bisa diunduh
-329|Wrapper yang diambil Orion dari rilisnya sendiri saat game memakainya, tidak disertakan: milik GameNative (utkarshdalal dan kontributor), milik FristOneRR, dan bionic-vulkan-wrapper milik leegao
-331|Wrapper driver Vulkan dan konversi tekstur, dari Pipetto-crypto dan leegao, diadaptasi untuk Orion · MIT
+329|Wrapper yang diambil Osiris dari rilisnya sendiri saat game memakainya, tidak disertakan: milik GameNative (utkarshdalal dan kontributor), milik FristOneRR, dan bionic-vulkan-wrapper milik leegao
+331|Wrapper driver Vulkan dan konversi tekstur, dari Pipetto-crypto dan leegao, diadaptasi untuk Osiris · MIT
 332|DirectDraw untuk game lama · MIT dan zlib
 334|Driver grafis lainnya · BSD-2-Clause dan MIT
-335|Driver Adreno yang dibawa Orion, dibuat oleh The412Banner dengan kontribusi whitebelyash, DVD, Max, DroidDeck, Vauzi-17 dan lainnya · MIT dan GPL-3.0
+335|Driver Adreno yang dibawa Osiris, dibuat oleh The412Banner dengan kontribusi whitebelyash, DVD, Max, DroidDeck, Vauzi-17 dan lainnya · MIT dan GPL-3.0
 336|Driver Mali dari Mesa, dibuat oleh zenithblue-oss, GunaCharanTeja, faux123, FristOneRR dan The412Banner
 337|Unduhan driver Adreno
 338|Diterbitkan oleh The412Banner, StevenMXZ, whitebelyash, WinNative, Weab-chan dan faux123
 339|3dfx Glide untuk game lama · freeware dari Zeus Software
-340|Orion FG, dibangun di atas ZeroFG
-341|Frame generation: frame di antara frame asli game · ZeroFG oleh hy300leosquizz dan kontributor · Apache-2.0 atau GPL-2.0-or-later, dipakai di bawah Apache-2.0; diubah untuk Orion (Orion FG: shader half-precision, tingkat biaya, dan pacing untuk Mali dan Adreno)
+340|Osiris FG, dibangun di atas ZeroFG
+341|Frame generation: frame di antara frame asli game · ZeroFG oleh hy300leosquizz dan kontributor · Apache-2.0 atau GPL-2.0-or-later, dipakai di bawah Apache-2.0; diubah untuk Osiris (Osiris FG: shader half-precision, tingkat biaya, dan pacing untuk Mali dan Adreno)
 343|Upscaling dan penajaman layar · BSD-3-Clause dan MIT
 345|Suara · LGPL-2.1 atau lebih baru dan Apache-2.0
 347|Instrumen MIDI, © 1993 Sonic Network, Inc. · CC BY 3.0
 349|The Khronos Group · Apache-2.0
 351|Jenis huruf · SIL Open Font License 1.1
-352|Orion malam ini
+352|Osiris malam ini
 353|Sekarang
 354|Terbit berikutnya
 355|Terbenam berikutnya
@@ -344,7 +344,7 @@
 373|Sampul dan trailer
 374|Cari sampul secara online
 375|Mengirim nama game ke Steam, GOG, dan SteamGridDB
-376|Kata-kata Orion sendiri; nama game dan game itu sendiri tetap seperti aslinya
+376|Kata-kata Osiris sendiri; nama game dan game itu sendiri tetap seperti aslinya
 377|Bahasa ponsel · {1}
 378|Saat bermain
 379|Jeda game di latar belakang
@@ -352,7 +352,7 @@
 381|Refresh rate tertinggi
 382|Meminta layar memakai kecepatan tertingginya saat game
 383|Kurangi beban saat ponsel panas
-384|Orion berhenti menahan clock prosesor tetap tinggi sampai suhu turun
+384|Osiris berhenti menahan clock prosesor tetap tinggi sampai suhu turun
 385|Buka game di VR
 386|Rasa
 387|Umpan balik haptik
@@ -361,7 +361,7 @@
 390|Klik dan denting pelan. Mengikuti mode senyap ponsel dan tidak pernah terdengar di dalam game
 391|Obrolan suara
 392|Mikrofon untuk game
-393|Android tidak mengizinkannya. Izinkan mikrofon untuk Orion di pengaturan ponsel.
+393|Android tidak mengizinkannya. Izinkan mikrofon untuk Osiris di pengaturan ponsel.
 394|Game melihatnya sebagai perangkat rekam Windows. Hanya terbuka saat game merekam darinya, dan menu dalam game membisukannya.
 395|Jaga mouse tetap di dalam game
 396|Mouse yang terhubung ditangkap saat game berjalan
@@ -369,8 +369,8 @@
 399|Bagikan clipboard dengan game
 400|Buka tautan web di browser Anda
 401|Alih-alih browser di dalam Wine
-402|Tampilkan berkas Orion ke aplikasi lain
-403|Di pemilih berkas Android. Berubah setelah Orion dimulai ulang.
+402|Tampilkan berkas Osiris ke aplikasi lain
+403|Di pemilih berkas Android. Berubah setelah Osiris dimulai ulang.
 404|Preset prosesor
 405|Apa yang menjadi awal kontainer baru, dan milik Anda sendiri
 406|Instrumen MIDI
@@ -384,25 +384,25 @@
 414|Kanal log Wine
 415|Log Box64
 416|Instal ulang berkas sistem
-417|Mengekstrak lagi berkas Linux Orion
+417|Mengekstrak lagi berkas Linux Osiris
 418|Bahasa ponsel
 419|Instal ulang berkas sistem?
 420|Instal ulang
-421|Berkas Linux Orion dihapus dan diekstrak lagi. Kontainer dan game Anda tetap ada.
-422|Pengaturan Orion
+421|Berkas Linux Osiris dihapus dan diekstrak lagi. Kontainer dan game Anda tetap ada.
+422|Pengaturan Osiris
 423|Bahasa
 425|Mengerti
-426|Orion telah diperbarui. Yang baru:
+426|Osiris telah diperbarui. Yang baru:
 427|Pembaruan sistem
 428|Pertahankan yang sekarang
 429|Memperbarui…
 430|Berkas sistem yang lebih baru sudah siap, {1} untuk diunduh. Game tetap berjalan baik dengan atau tanpanya.
-431|Orion {1} siap
+431|Osiris {1} siap
 432|Nanti
 433|Harap tunggu
 434|Perbarui sekarang
 435|Unduh {1}
-436|Orion yang lebih baru tersedia.
+436|Osiris yang lebih baru tersedia.
 437|Tambah game
 438|Pilih program yang menjalankannya
 439|Instal dari Steam
@@ -411,11 +411,11 @@
 442|Game Steam Anda, di pustaka
 443|Game GOG Anda, di pustaka
 444|Game Epic Anda, di pustaka
-445|Orion perlu melihat berkas Anda
+445|Osiris perlu melihat berkas Anda
 446|Izinkan akses berkas agar Anda bisa memilih game.
 447|Izinkan akses berkas
 448|Naik satu folder
-449|Orion membaca program dan menemukan nama dan sampulnya.
+449|Osiris membaca program dan menemukan nama dan sampulnya.
 450|Tidak ada yang bisa dijalankan di sini
 451|Folder dan berkas exe, bat, cmd, msi, dan lnk ditampilkan.
 452| · penginstal atau alat
@@ -495,12 +495,12 @@
 534|Masuk ke Epic membutuhkan internet.
 535|Masuk
 536|Dengan halaman masuk Epic
-537|Membuka halaman Epic sendiri. Orion tidak pernah melihat kata sandi Anda.
+537|Membuka halaman Epic sendiri. Osiris tidak pernah melihat kata sandi Anda.
 538|Dengan browser ponsel
 539|Gunakan Chrome atau browser bawaan Anda jika halaman dalam aplikasi Epic menampilkan error, lalu tempel kode yang ditampilkan.
-540|Orion hanya menyimpan token masuk Epic, dikunci ke ponsel ini, dan tidak pernah kata sandi Anda. Orion tidak dibuat atau didukung oleh Epic.
+540|Osiris hanya menyimpan token masuk Epic, dikunci ke ponsel ini, dan tidak pernah kata sandi Anda. Osiris tidak dibuat atau didukung oleh Epic.
 541|Keluar dari Epic?
-542|Orion melupakan data masuk dan daftar game Anda.
+542|Osiris melupakan data masuk dan daftar game Anda.
 543|Keluar
 544|Tutup halaman masuk
 545|Masuk ke Epic Games
@@ -522,7 +522,7 @@
 561|Lanjutkan
 562|Hapus yang sudah diunduh
 563| · versi {1}
-564|Game ini membawa {1}. Orion tidak bisa menjalankan anti-cheat online, jadi permainan online mungkin tidak dimulai.
+564|Game ini membawa {1}. Osiris tidak bisa menjalankan anti-cheat online, jadi permainan online mungkin tidak dimulai.
 565|Buka di pustaka
 566|Perbarui
 567|Ada build yang lebih baru di Epic: {1}
@@ -543,7 +543,7 @@
 582|Versi
 583|Instal game terlebih dahulu, lalu tambahkan di sini
 584|Instal ke
-585|Orion membaca berkas game dari Epic dan menempatkannya di ponsel. Penginstal game itu sendiri tidak dipakai.
+585|Osiris membaca berkas game dari Epic dan menempatkannya di ponsel. Penginstal game itu sendiri tidak dipakai.
 586|Instal
 587|Copot instalasi {1}?
 588|Hapus yang sudah diunduh?
@@ -553,19 +553,19 @@
 592|Ketuk untuk memeriksa berkasnya lagi
 593|Masuk ke GOG membutuhkan internet.
 594|Dengan halaman masuk GOG
-595|Membuka halaman GOG sendiri. Orion tidak pernah melihat kata sandi Anda.
-596|Orion hanya menyimpan token masuk GOG, dikunci ke ponsel ini, dan tidak pernah kata sandi Anda. Orion tidak dibuat atau didukung oleh GOG.
+595|Membuka halaman GOG sendiri. Osiris tidak pernah melihat kata sandi Anda.
+596|Osiris hanya menyimpan token masuk GOG, dikunci ke ponsel ini, dan tidak pernah kata sandi Anda. Osiris tidak dibuat atau didukung oleh GOG.
 597|Keluar dari GOG?
 598|Masuk ke GOG
 600|Ada build yang lebih baru di GOG
 602|Memeriksa setiap berkas terhadap daftar GOG dan hanya mengunduh yang berubah atau rusak
-603|Orion membaca berkas game dari GOG dan menempatkannya di ponsel. Penginstal game itu sendiri tidak dipakai.
+603|Osiris membaca berkas game dari GOG dan menempatkannya di ponsel. Penginstal game itu sendiri tidak dipakai.
 604|Bekerja
 605|Selalu diperbarui bersama game
 606|Desktop
 607|Pengaturan
 608|Siap dimainkan
-609|Dibuat dengan pengaturan biasa Orion
+609|Dibuat dengan pengaturan biasa Osiris
 610|Diatur manual
 611|Beri nama, lalu pilih setiap pengaturan
 612|Duplikat
@@ -580,7 +580,7 @@
 623|Lingkungan Wine terpisah
 624|Kontainer baru
 625|Belum ada kontainer
-626|Orion membuatnya sendiri saat Anda menambahkan game pertama.
+626|Osiris membuatnya sendiri saat Anda menambahkan game pertama.
 627|Game baru masuk ke sini
 628|Lainnya untuk {1}
 629|NVIDIA GeForce GTX 480
@@ -588,7 +588,7 @@
 631|Bagian
 632|Pengaturan game ini
 633|Pengaturan kontainer
-634|Frame rate, prosesor, dan grafis, digambar oleh Orion
+634|Frame rate, prosesor, dan grafis, digambar oleh Osiris
 635|Ketukan mengarah ke tempat Anda menyentuh
 636|Layar berfungsi sebagai layar sentuh bawaan game
 637|Muncul di bawah ibu jari Anda alih-alih diam di tempat
@@ -619,7 +619,7 @@
 662|Memori bersama alih-alih DRI3; untuk gambar yang tetap hitam atau rusak
 663|Terjemahan
 664|Direct3D 8 sampai 12
-665|Membutuhkan wrapper Orion; ubah di Driver
+665|Membutuhkan wrapper Osiris; ubah di Driver
 666|Eksperimental awal (Direct3D 8–11, hanya Mali)
 667|Bawaan Wine; untuk game yang sangat lama
 668|Menahan kecepatan yang sanggup dipertahankan game
@@ -641,10 +641,10 @@
 684|Kartu grafis yang diklaim
 685|Memori video yang diklaim
 686|Wrapper
-687|DXML hanya berjalan di wrapper Orion sendiri, dengan passthrough aktif
+687|DXML hanya berjalan di wrapper Osiris sendiri, dengan passthrough aktif
 688|DXML berbicara langsung dengan driver bawaan ponsel
-689|Bukan buatan Orion
-690|Orion belum mengujinya di setiap ponsel. Jika game langsung berhenti, kembali ke wrapper Orion.
+689|Bukan buatan Osiris
+690|Osiris belum mengujinya di setiap ponsel. Jika game langsung berhenti, kembali ke wrapper Osiris.
 691|Perlu diunduh
 692|Ponsel tidak punya internet sekarang. Sambungkan sebelum bermain: wrapper diambil saat game dimulai.
 693|{1}, diambil saat game dimulai.
@@ -861,11 +861,11 @@
 916|Unduhan gagal
 917|Terinstal
 919|Daftar berkas game dari server Epic tidak cocok dengan checksum-nya. Coba lagi nanti.
-920|Orion tidak bisa mengunduh daftar berkas game dari server Epic mana pun. Periksa koneksi lalu coba lagi.
+920|Osiris tidak bisa mengunduh daftar berkas game dari server Epic mana pun. Periksa koneksi lalu coba lagi.
 921|Membaca pustaka Anda: {1} ditemukan
 922|Membaca detail game: {1} dari {2}
 929|Save berbeda antara ponsel ini dan cloud GOG. Pilih mana yang dipertahankan di Save cloud, lalu bermain.
-930|Game ini hanya memiliki jenis unduhan GOG yang lebih lama, yang belum dibaca Orion.
+930|Game ini hanya memiliki jenis unduhan GOG yang lebih lama, yang belum dibaca Osiris.
 931|GOG tidak memiliki unduhan Windows untuk game ini.
 932|Mengunduh dari GOG
 933|Bertanya ke GOG
@@ -875,7 +875,7 @@
 941|Frame time
 942|API grafis
 943|Upscaler
-944|Orion FG
+944|Osiris FG
 945|Beban GPU
 946|Clock GPU
 947|Beban CPU
@@ -930,23 +930,23 @@
 1004|Menahan {1} FPS agar bertahan
 1005|Maks
 1006|Video
-1010|Orion tidak dapat menjangkau server unduhan. Periksa koneksi internet lalu coba lagi
+1010|Osiris tidak dapat menjangkau server unduhan. Periksa koneksi internet lalu coba lagi
 1011|Server unduhan terlalu lama menjawab. Coba lagi
 1012|Koneksi ke server unduhan tidak dapat dibuat dengan aman, sehingga tidak ada yang diunduh
 1013|Koneksi terputus. Periksa koneksi internet lalu coba lagi
 1014|Unduhan tidak berhasil
-1015|Folder Steam internal Orion
+1015|Folder Steam internal Osiris
 1016|Drive C kontainer ({1})
-1017|Drive C (penyimpanan Orion)
+1017|Drive C (penyimpanan Osiris)
 1018|Penyimpanan ponsel
-1019|Folder Orion · 
-1020|Orion tidak dapat menemukan program game.
-1021|Orion tidak tahu dari mana game ini berasal.
+1019|Folder Osiris · 
+1020|Osiris tidak dapat menemukan program game.
+1021|Osiris tidak tahu dari mana game ini berasal.
 1022|Game sudah ada di drive C.
 1023|Program tidak memiliki folder sendiri.
 1024|Folder game adalah sebuah tautan.
 1025|{1} Beri game folder tersendiri lebih dulu.
-1026|Orion tidak dapat menulis ulang pintasan game ini.
+1026|Osiris tidak dapat menulis ulang pintasan game ini.
 1027|Game sudah ada di sana.
 1028|Sudah ada sesuatu di {1}.
 1029|Drive C
@@ -1024,7 +1024,7 @@
 1114|Kontainer game tidak ada
 1115|Kartu SD atau drive USB yang menyimpan game ini tidak ditemukan.
 1116|Berkas program tidak ditemukan di ponsel.
-1117|Orion memerlukan akses berkas untuk melihat program.
+1117|Osiris memerlukan akses berkas untuk melihat program.
 1118|{1} kembali ke tempat semula
 1119|{1} sekarang ada di drive C
 1120|{1} dipindahkan ke {2}
@@ -1043,7 +1043,7 @@
 1134|Game milik akun Anda yang belum ada di ponsel
 1136|Mengunduh {1} ({2})…
 1137|{1} · unduhan {2}
-1138|Game tidak lagi ada di Orion
+1138|Game tidak lagi ada di Osiris
 1139|Menambahkan {1} paket
 1140|Mengunduh
 1141|Mengekstrak
@@ -1054,7 +1054,7 @@
 1147|Build nightly The412Banner: daftar terbesar
 1148|Komponen nicholasx417
 1149|Konten Winlator StevenMXZ
-1150|Build Wine dari rilis Orion sendiri
+1150|Build Wine dari rilis Osiris sendiri
 1151|Daftar Anda sendiri
 1152|arm64ec, berjalan dengan FEXCore
 1153|x86_64, berjalan dengan Box64
@@ -1107,17 +1107,17 @@
 1203|Dihentikan. Tidak ada yang diinstal.
 1204|Kontainer sudah tidak ada
 1205|{1} (milik Wine sendiri digantikan)
-1206|Orion tidak dapat menjangkau server {1}. Periksa koneksi internet lalu coba lagi
+1206|Osiris tidak dapat menjangkau server {1}. Periksa koneksi internet lalu coba lagi
 1207|Server {1} terlalu lama menjawab. Coba lagi
 1208|Koneksi ke server {1} tidak dapat dibuat dengan aman, sehingga tidak ada yang diunduh
 1209|Koneksi ke server {1} terputus. Periksa koneksi internet lalu coba lagi
 1211|Bawaan
 1212|Kartu SD {1}
-1213|Penyimpanan Orion
+1213|Penyimpanan Osiris
 1214|Pilih folder…
 1215|Penyimpanan ponsel: 
 1216|Drive C: 
-1217|Penyimpanan Orion: 
+1217|Penyimpanan Osiris: 
 1226|Drive USB
 1227|Kartu SD
 1228|Penyimpanan eksternal
@@ -1125,15 +1125,15 @@
 1230|Unduhan
 1231|Terverifikasi: semua {1} berkas benar
 1232|Terverifikasi: {1} dari {2} berkas diperbaiki ({3})
-1233|Dihentikan. Buka Orion lagi untuk melanjutkan.
-1234|Memeriksa apa yang dibutuhkan Orion
+1233|Dihentikan. Buka Osiris lagi untuk melanjutkan.
+1234|Memeriksa apa yang dibutuhkan Osiris
 1235|Mengunduh paket
 1236|Memeriksa unduhan
 1237|Menyiapkan
-1238|Orion siap
-1239|Semuanya sudah siap. Buka Orion untuk melanjutkan.
-1240|Orion tidak bisa bersiap
-1241|Menyiapkan Orion
+1238|Osiris siap
+1239|Semuanya sudah siap. Buka Osiris untuk melanjutkan.
+1240|Osiris tidak bisa bersiap
+1241|Menyiapkan Osiris
 1242|Konversi tekstur di thread tersendiri
 1243|Matikan untuk mengonversi di thread yang memintanya; lebih lambat, untuk hang saat memuat
 1244|Pembuatan perangkat yang aman
@@ -1146,7 +1146,7 @@
 1251|Selalu dilakukan oleh wrapper, bahkan jika driver memilikinya
 1252|Konversi tekstur satu per satu
 1253|Lebih lambat; untuk game yang teksturnya salah atau hang
-1254|Dibuat untuk ponsel Mali; yang diuji Orion
+1254|Dibuat untuk ponsel Mali; yang diuji Osiris
 1255|Emulasi dynamic state
 1256|Untuk driver yang dynamic state-nya salah, yang dipakai DXVK 2.7 dan yang lebih baru
 1257|Integer 64-bit di shader
@@ -1204,10 +1204,10 @@
 1309|Dibuat oleh Anda
 1310|Setelah bermain
 1311|Sebelum pemulihan
-1312|Orion mungkin belum boleh memakai penyimpanan ponsel.
+1312|Osiris mungkin belum boleh memakai penyimpanan ponsel.
 1313|Penyalinan gagal.
 1318|Menjaga game yang berjalan tetap hidup
-1319|Orion Emu sedang berjalan, jangan tutup atau geser notifikasi ini
+1319|Osiris Emu sedang berjalan, jangan tutup atau geser notifikasi ini
 1322|: permainan online kemungkinan tidak berfungsi di sini. Mode offline game biasanya berfungsi.
 1323|Undangan terkirim
 1324|Status diubah
@@ -1225,7 +1225,7 @@
 1336|Anda melihat teman; mereka melihat Anda offline
 1337|Pencapaian
 1338|Kontainer ini sudah memiliki Steam sendiri di Program Files. Pindahkan game ke kontainer lain.
-1339|Orion di {1}
+1339|Osiris di {1}
 1340|data masuk yang tersimpan perlu diperbarui
 1341|data masuk ini tidak bisa diserahkan
 1342|ini bukan akun pengguna Steam
@@ -1252,7 +1252,7 @@
 1363|Tidak selesai. {1}
 1364|Steam tidak menyebutkan folder untuk game ini
 1365|keluar saat mengunduh
-1366|Terinstal, tetapi Orion tidak menemukan program untuk dijalankan di folder game. Tambahkan dengan Tambah game.
+1366|Terinstal, tetapi Osiris tidak menemukan program untuk dijalankan di folder game. Tambahkan dengan Tambah game.
 1367|Sekarang di 
 1368|Diperbarui
 1369|versi bawaan
@@ -1298,14 +1298,14 @@
 1447|Hapus cadangan ini?
 1448|Cadangkan dan pulihkan
 1449|Cadangkan
-1450|Izinkan Orion mengelola berkas
-1451|Cadangan disimpan di folder Orion, yang tetap ada saat Orion dicopot
-1452|Pustaka Anda, pengaturan kontainer, pengaturan Orion, dan kontrol
+1450|Izinkan Osiris mengelola berkas
+1451|Cadangan disimpan di folder Osiris, yang tetap ada saat Osiris dicopot
+1452|Pustaka Anda, pengaturan kontainer, pengaturan Osiris, dan kontrol
 1453|Disimpan {1}
 1454|Cadangan tidak dapat disimpan
 1455|Cadangan
-1456|Belum ada cadangan. Cadangkan sekarang, dan Orion menyimpan lima terakhir di {1}.
-1457|Orion mencari cadangan di {1}.
+1456|Belum ada cadangan. Cadangkan sekarang, dan Osiris menyimpan lima terakhir di {1}.
+1457|Osiris mencari cadangan di {1}.
 1458|Tidak dapat dibaca
 1460|Cloud {1} tidak dapat dijangkau.
 1461|1 berkas save
@@ -1340,7 +1340,7 @@
 1492|Berbeda di tiap sisi
 1493|Dihapus di ponsel ini
 1494|Dihapus dari cloud {1}
-1495|Orion tidak tahu ini ke mana
+1495|Osiris tidak tahu ini ke mana
 1496|Baru saja diperiksa
 1497|Mengambil {1} dari {2}…
 1498|Mengambil dari {1}: {2} dari {3}…
@@ -1371,11 +1371,11 @@
 1523|Tampilkan hanya game ini
 1524|Jenis
 1525|Komponen
-1526|Yang dibawa Orion dan yang Anda tambahkan
+1526|Yang dibawa Osiris dan yang Anda tambahkan
 1527|Sedang ditambahkan
 1528|Ditambahkan oleh Anda
 1529|Hapus {1}
-1530|Disertakan bersama Orion
+1530|Disertakan bersama Osiris
 1531|Unduh dari
 1532|Tambahkan dari berkas
 1533|Paket .wcp. Tambahkan hanya paket yang Anda percaya.
@@ -1462,7 +1462,7 @@
 1618|Coba lagi
 1619|Ubah kontrol
 1620|Ekspor
-1621|Ke folder Orion
+1621|Ke folder Osiris
 1622|Kontroler
 1623|Tidak ada kontroler terhubung
 1624|Hubungkan satu untuk memilih fungsi tombolnya di tata letak ini
@@ -1485,7 +1485,7 @@
 1642|Ke
 1645|Ruang tidak cukup.
 1646|Berkas disalin dan diperiksa lebih dulu, dan baru kemudian dihapus dari tempatnya sekarang.
-1647|Drive C adalah penyimpanan milik Orion sendiri: mencopot Orion menghapus game.
+1647|Drive C adalah penyimpanan milik Osiris sendiri: mencopot Osiris menghapus game.
 1650|Memindahkan kembali
 1651|Memindahkan ke {1}
 1652|Menghapus salinan lama…
@@ -1541,15 +1541,15 @@
 1707|Unduhan membutuhkannya.
 1708|Mengunduh {1} ({2} dari {3})
 1709|Diperbarui 
-1711|Orion versi ini tidak tahu ke mana harus mencari
-1712|Mencari Orion yang lebih baru…
-1713|Orion sudah terbaru
-1715|Izinkan Orion menginstal pembaruan, lalu coba lagi
+1711|Osiris versi ini tidak tahu ke mana harus mencari
+1712|Mencari Osiris yang lebih baru…
+1713|Osiris sudah terbaru
+1715|Izinkan Osiris menginstal pembaruan, lalu coba lagi
 1716|Mengunduh {1}%
 1717|Menginstal…
 1718|Menunggu Anda mengonfirmasi instalasi
 1719|Pilih Wine atau Proton terlebih dahulu
-1720|Game itu tidak lagi ada di Orion
+1720|Game itu tidak lagi ada di Osiris
 1721|Ditulis ke {1}
 1722|Membersihkan cache…
 1723|Tidak ada koneksi internet. {1}
@@ -1574,7 +1574,7 @@
 1745|Baru: {1}
 1746|Pakai
 1747|Memakai {1}
-1748|Orion menyiapkannya saat pertama kali
+1748|Osiris menyiapkannya saat pertama kali
 1749|Kontainer baru…
 1750|Lingkungan Wine terpisah untuk game yang membutuhkan miliknya sendiri
 1751|Temukan game
@@ -1584,7 +1584,7 @@
 1755|Tempel tautan YouTube
 1756|Pakai
 1757|Video di ponsel ini
-1758|Pilihan Orion dari toko
+1758|Pilihan Osiris dari toko
 1759|Tanpa trailer
 1760|Video toko membutuhkan internet. Video di ponsel ini berfungsi tanpanya.
 1761|Toko tidak mencantumkan video, atau tidak dapat dijangkau.
@@ -1594,9 +1594,9 @@
 1765|Lupakan pengaturan game ini?
 1766|Lupakan
 1767|{1} kembali ke apa pun yang dimiliki kontainernya. Resolusi, Direct3D, dan nilai miliknya sendiri hilang.
-1768|DXML membutuhkan wrapper Orion
-1769|Game ini memakai wrapper {1}. DXML hanya berjalan di wrapper Orion sendiri, dengan passthrough aktif, sehingga tidak bisa dipilih sekarang.
-1770|Untuk memakai DXML, pilih dulu wrapper Orion di Driver > Wrapper.
+1768|DXML membutuhkan wrapper Osiris
+1769|Game ini memakai wrapper {1}. DXML hanya berjalan di wrapper Osiris sendiri, dengan passthrough aktif, sehingga tidak bisa dipilih sekarang.
+1770|Untuk memakai DXML, pilih dulu wrapper Osiris di Driver > Wrapper.
 1771|DXML masih tahap awal
 1772|Pakai DXML
 1773|DXML masih dalam tahap yang sangat awal dan belum selesai. Harapkan bug, gangguan render, crash, dan fitur yang belum ada.
@@ -1614,23 +1614,23 @@
 1789|Bantu memperbaiki error?
 1790|Tidak, terima kasih
 1791|Kirim laporan
-1792|Orion atau game baru saja berhenti tiba-tiba. Bolehkah Orion mengirim laporan error kecil ke pengembangnya, sekarang dan saat ini terjadi lagi?
+1792|Osiris atau game baru saja berhenti tiba-tiba. Bolehkah Osiris mengirim laporan error kecil ke pengembangnya, sekarang dan saat ini terjadi lagi?
 1793|Anda bisa mengubahnya di Pengaturan di bawah Privasi dan keamanan, dan membaca laporannya di sana sebelum dikirim.
 1794|Laporan error
 1795|Kirim laporan error
 1796|Hanya setelah sesuatu berhenti tiba-tiba
 1797|Sertakan log dari proses itu
-1798|Baris terakhir yang dicetak game dan Orion. Tanpanya laporan hanya berisi trace dan versi
+1798|Baris terakhir yang dicetak game dan Osiris. Tanpanya laporan hanya berisi trace dan versi
 1801|Belum ada yang dikirim
 1802|Hapus yang menunggu
 1803|Kirim sekarang
 1804|Menghentikan…
-1805|Anda bisa menutup ini. Unduhan berlanjut, dan Orion memberi tahu saat siap.
+1805|Anda bisa menutup ini. Unduhan berlanjut, dan Osiris memberi tahu saat siap.
 1806|Verifikasi
 1807|Tunggu
 1808|Instal ulang {1}
 1809|Tambahkan {1}
-1810|Orion mengunduh masing-masing dari server pembuatnya dan memeriksanya, lalu menginstalnya di dalam kontainer ini dengan sesi singkat yang menutup sendiri.
+1810|Osiris mengunduh masing-masing dari server pembuatnya dan memeriksanya, lalu menginstalnya di dalam kontainer ini dengan sesi singkat yang menutup sendiri.
 1811|Ditambahkan, dan semua berkasnya ada
 1812|Tidak lengkap: {1}
 1813|Ditambahkan. {1}
@@ -1639,9 +1639,9 @@
 1816|Tambahkan runtime
 1817|Visual C++, PhysX, OpenAL, Wine Mono dan Wine Gecko, dari server pembuatnya sendiri
 1818|{1} dicadangkan
-1819|{1} ke penyimpanan Orion dan penyimpanan ponsel
-1820|{1} ke penyimpanan Orion. Salinan kedua di penyimpanan ponsel tidak dibuat: {2}
-1821|{1} ke penyimpanan Orion
+1819|{1} ke penyimpanan Osiris dan penyimpanan ponsel
+1820|{1} ke penyimpanan Osiris. Salinan kedua di penyimpanan ponsel tidak dibuat: {2}
+1821|{1} ke penyimpanan Osiris
 1822|Cadangan {1} diimpor. Ketuk di bawah untuk mengembalikannya.
 1823|Cadangan disimpan ke berkas yang Anda pilih
 1824|Memulihkan…
@@ -1655,11 +1655,11 @@
 1832|Drive C:
 1833|Folder save Steam
 1834|Tempat menyimpan cadangan
-1835|Penyimpanan Orion dan penyimpanan ponsel
-1836|Hanya penyimpanan Orion
-1837|Penyimpanan Orion dan folder pilihan saya
-1838|Direkomendasikan. Salinan kedua, di Orion › Cadangan save di ponsel, tetap ada saat Orion dicopot
-1839|Cadangan hilang jika Orion dicopot
+1835|Penyimpanan Osiris dan penyimpanan ponsel
+1836|Hanya penyimpanan Osiris
+1837|Penyimpanan Osiris dan folder pilihan saya
+1838|Direkomendasikan. Salinan kedua, di Osiris › Cadangan save di ponsel, tetap ada saat Osiris dicopot
+1839|Cadangan hilang jika Osiris dicopot
 1840|Salinan kedua masuk ke folder pilihan Anda; Anda bisa menyalin atau menyinkronkannya
 1842|Yang dicadangkan
 1843|Terlalu banyak untuk cadangan save
@@ -1667,17 +1667,17 @@
 1845|Berhenti mencadangkan {1}
 1846|Berkas yang baru ditulis game: ketuk satu untuk mencadangkannya
 1847|Cadangkan ini
-1848|Cara kerjanya:\n1. Mainkan game dan simpan sekali. Orion mencantumkan di sini berkas yang ditulisnya.\n2. Ketuk + di sebelahnya, lalu Cadangkan sekarang.\n3. Ponsel baru atau Orion diinstal ulang? Pakai Impor cadangan, lalu ketuk cadangan untuk mengembalikannya.
+1848|Cara kerjanya:\n1. Mainkan game dan simpan sekali. Osiris mencantumkan di sini berkas yang ditulisnya.\n2. Ketuk + di sebelahnya, lalu Cadangkan sekarang.\n3. Ponsel baru atau Osiris diinstal ulang? Pakai Impor cadangan, lalu ketuk cadangan untuk mengembalikannya.
 1849|Tidak ada yang baru sejak peluncuran terakhir. Ketuk Pilih yang dicadangkan dan pilih folder save game, atau mainkan, simpan, lalu kembali. Sudah punya berkas cadangan? Impor cadangan.
 1850|Opsi
 1851|Cadangkan setelah bermain
 1852|Satu salinan setelah setiap game yang mengubah tempat-tempat ini; 10 terakhir disimpan
 1853|Simpan cadangan di
-1854|Hanya Orion
-1855|Orion dan folder
-1856|Orion dan ponsel
-1857|Cadangan hilang jika Orion dicopot. Ketuk untuk menyimpan salinan kedua juga di penyimpanan ponsel
-1858|Ketuk untuk mengizinkan Orion memakai penyimpanan ponsel untuk salinan kedua
+1854|Hanya Osiris
+1855|Osiris dan folder
+1856|Osiris dan ponsel
+1857|Cadangan hilang jika Osiris dicopot. Ketuk untuk menyimpan salinan kedua juga di penyimpanan ponsel
+1858|Ketuk untuk mengizinkan Osiris memakai penyimpanan ponsel untuk salinan kedua
 1859|Salinan kedua disimpan di {1}
 1860|Cadangkan sekarang
 1861|Impor cadangan
@@ -1725,7 +1725,7 @@
 1924|Baca ulang pustaka
 1925|Menemukan yang Anda beli sejak itu
 1926|Pencapaian tersembunyi
-1927|Toko ini tidak memiliki pencapaian yang bisa dibaca Orion.
+1927|Toko ini tidak memiliki pencapaian yang bisa dibaca Osiris.
 1928|{1} tidak dapat ditanyai.
 1929|Bertanya ke {1}…
 1930|Ini yang terakhir dibaca ponsel dari {1}.
@@ -1753,7 +1753,7 @@
 1954|Perbarui berkas sistem
 1956|Sudah terbaru
 1957|Perbarui berkas sistem secara otomatis
-1958|Jika tidak, Orion bertanya dulu. Yang besar menunggu Wi-Fi.
+1958|Jika tidak, Osiris bertanya dulu. Yang besar menunggu Wi-Fi.
 1959|Urungkan untuk {1}
 1960|Kembali dari {1} ke {2}
 1961|Pakai {1}
@@ -1762,11 +1762,11 @@
 1965|Semua sudah terbaru
 1966|Kode versi {1}
 1967|Dari sumber lain
-1968|Hanya paket yang datang dari Orion yang diikuti di sini. Paket dari sumber lain diperbarui dari Komponen.
+1968|Hanya paket yang datang dari Osiris yang diikuti di sini. Paket dari sumber lain diperbarui dari Komponen.
 1969|Pakai {1}?
 1970|Ganti
 1973|Tetap seperti adanya: save dan folder pengguna Anda, game terinstal, registry, tautan drive dan pengaturan, dan setiap folder game yang Anda tambahkan.
-1974|Berubah: berkas dan library Windows build baru menggantikan berkas sistem kontainer, dan pada peluncuran berikutnya wrapper grafis dan komponen Windows disiapkan lagi. Orion menyimpan salinan registry sebelumnya. Kontainer yang diperbarui seperti ini mungkin tidak berjalan baik lagi di build yang lebih lama, jadi uji satu game sebelum mengandalkannya.
+1974|Berubah: berkas dan library Windows build baru menggantikan berkas sistem kontainer, dan pada peluncuran berikutnya wrapper grafis dan komponen Windows disiapkan lagi. Osiris menyimpan salinan registry sebelumnya. Kontainer yang diperbarui seperti ini mungkin tidak berjalan baik lagi di build yang lebih lama, jadi uji satu game sebelum mengandalkannya.
 1975|Anda bisa mengurungkannya dari sini setelahnya: registry dan berkas yang lebih lama dikembalikan.
 1976|Hapus juga build yang lebih lama
 1977|Membebaskan {1}. Setelah itu tidak bisa kembali.
@@ -1783,7 +1783,7 @@
 1998|Berisi {1}.
 2000|Kembali ke {1}
 2001|Tidak dapat memindahkan {1}: {2}
-2002|{1} diunduh. Buka Orion untuk menginstal.
+2002|{1} diunduh. Buka Osiris untuk menginstal.
 2003|Versi {1}. {2}
 2004|Steam menolak proses masuk{1}.
 2007|Pindahkan ke {1}?
@@ -1794,7 +1794,7 @@
 2015|{1} untuk diperbarui, {2}
 2016|{1} · {2}. Save yang tersimpan di dalamnya ikut hilang.
 2017|{1}, {2}. Mungkin menampilkan nama berkas; periksa sebelum membagikan.
-2018|Dihapus dari folder Orion: {1}. Game dan save tidak tersentuh.
+2018|Dihapus dari folder Osiris: {1}. Game dan save tidak tersentuh.
 2019|1 berkas log
 2020|{1} berkas log
 2021|1 kontainer
@@ -1815,11 +1815,11 @@
 2036|{1} memakai build yang lebih lama. Game dan save tetap ada.
 2037|{1}, bentuk layar ini
 2038|Terlihat dari sekitar {1}, menurut zona waktu ponsel. Posisi, kecerahan, warna, dan kemiringan adalah dari katalog Hipparcos untuk menit ini. Gambarnya diletakkan tinggi di layar agar kata-kata tetap jelas, dan garis-garisnya hanyalah cara biasa untuk menghubungkannya.
-2039|Orion hanya menyimpan token masuk Steam, dikunci ke ponsel ini, dan tidak pernah kata sandi Anda. Game diambil dari Steam dan dijalankan oleh klien Valve sendiri dengan lisensi Anda. Orion tidak dibuat atau didukung oleh Valve.
+2039|Osiris hanya menyimpan token masuk Steam, dikunci ke ponsel ini, dan tidak pernah kata sandi Anda. Game diambil dari Steam dan dijalankan oleh klien Valve sendiri dengan lisensi Anda. Osiris tidak dibuat atau didukung oleh Valve.
 2040|Game diinstal sebelum ini dimulai. Menyimpan berkas memungkinkan Instal berikutnya memperbaikinya. Menghapus menghilangkan seluruh game dan kartunya, termasuk save di dalam foldernya.
 2041|Pulihkan menambahkan yang hilang dan tidak mengubah apa pun yang ada. Kontainer dibuat lagi dengan Wine saat ini dan pengaturan yang tersimpan (versi komponen tidak dipulihkan). Game kembali jika berkasnya masih ada di ponsel.
 2042|{1} dari ponsel ini akan dimasukkan ke cloud akun {2} Anda, tempat komputer Anda yang lain mengambilnya. Yang ada di cloud sekarang disalin ke ponsel ini lebih dulu.
-2043|Drive C adalah penyimpanan milik Orion sendiri: mencopot Orion atau kontainer ini menghapus game. Game yang disiapkan oleh penginstal mungkin tidak berjalan dari tempat baru; Anda bisa memindahkannya kembali.
+2043|Drive C adalah penyimpanan milik Osiris sendiri: mencopot Osiris atau kontainer ini menghapus game. Game yang disiapkan oleh penginstal mungkin tidak berjalan dari tempat baru; Anda bisa memindahkannya kembali.
 2044|Kartu SD atau drive USB yang menyimpan {1} dilepas, sehingga game harus berhenti.
 2045|Kartu SD atau drive USB yang menyimpan game ini dilepas, sehingga game harus berhenti.
 2046|{1} tidak lagi ada di ponsel
@@ -1853,11 +1853,11 @@
 2076|Menunggu frame game
 2078|Sesi ini
 2082|Preset {1}
-2083|Folder Orion
+2083|Folder Osiris
 2084|Tempat ekspor dan log ditulis
 2085|Kanal umum
 2087|Terverifikasi
-2091|Pribadi untuk Orion dan dihapus bersamanya
+2091|Pribadi untuk Osiris dan dihapus bersamanya
 2092|Tampilan HUD DXML
 2093|Kompilasi shader di latar belakang
 2094|Lebih sedikit tersendat; objek mungkin muncul sedikit terlambat
@@ -1870,48 +1870,48 @@
 2101|Satu warna
 2102|Pilih gambar
 2103|Epic tidak mencantumkan game ini untuk akun Anda.
-2104|Jawaban Epic tentang game ini tidak sesuai harapan Orion.
+2104|Jawaban Epic tentang game ini tidak sesuai harapan Osiris.
 2105|tidak ada ruang untuk mengingat save
 2106|Akun Epic atau nama game tampak salah.
-2107|Save ini lebih besar dari yang bisa ditangani Orion ({1} MB).
+2107|Save ini lebih besar dari yang bisa ditangani Osiris ({1} MB).
 2108|Epic tidak memberi alamat untuk sebagian save.
 2109|Sebagian save dari Epic rusak.
-2110|Save dari Epic tidak sesuai harapan Orion.
+2110|Save dari Epic tidak sesuai harapan Osiris.
 2111|"{1}" dari Epic rusak.
 2112|tidak ada ruang untuk save
 2113|{1} tidak dapat ditulis
 2114|tidak ada ruang untuk salinan cloud
 2115|{1} terlalu besar untuk menjadi berkas save
-2116|Save ini lebih besar dari yang dikirim Orion ({1} MB).
+2116|Save ini lebih besar dari yang dikirim Osiris ({1} MB).
 2117|Epic tidak memberi tahu ke mana save dikirim.
 2118|Hanya cloud Epic
-2119|bukan alamat yang dituju Orion
+2119|bukan alamat yang dituju Osiris
 2120|Save cloud Epic tidak dapat diperiksa: {1}. Untuk tetap bermain, matikan sinkronisasi otomatis di Save cloud.
 2121|Epic tidak menyimpan save cloud untuk game ini.
-2122|Orion tidak tahu di mana game ini menyimpan save di ponsel.
+2122|Osiris tidak tahu di mana game ini menyimpan save di ponsel.
 2123|Satu bagian dari Epic bukan berkas chunk
 2124|Satu bagian dari Epic berformat lebih baru
 2125|Satu bagian dari Epic memiliki header yang salah
-2126|Berkas game ini dienkripsi oleh Epic (unduhan pra-rilis). Orion tidak dapat membacanya.
+2126|Berkas game ini dienkripsi oleh Epic (unduhan pra-rilis). Osiris tidak dapat membacanya.
 2127|Satu bagian dari Epic berukuran salah
 2128|Satu bagian dari Epic terurai lebih besar dari seharusnya
 2129|Satu bagian dari Epic terurai ke ukuran yang salah
-2130|Jawaban Epic tentang unduhan game ini tidak sesuai harapan Orion.
+2130|Jawaban Epic tentang unduhan game ini tidak sesuai harapan Osiris.
 2131|Epic saat ini tidak menawarkan unduhan Windows untuk game ini.
 2132|Ruang tidak cukup: game membutuhkan {1} dan yang tersedia {2}.
 2133|Epic tidak menyebut program untuk game ini. Foldernya {1}: tambahkan program dari sana.
 2134|Program game ({1}) tidak ada di antara berkasnya.
 2135|Berkas yang diunduh tidak cocok dengan checksum Epic: {1}
 2136|{1} tidak dapat ditempatkan
-2137|Satu bagian game memiliki nama yang tidak akan diunduh Orion
+2137|Satu bagian game memiliki nama yang tidak akan diunduh Osiris
 2138|Bagian yang diunduh tidak cocok dengan checksum Epic
 2139|Satu bagian game tidak dapat diambil
-2140|Daftar berkas Epic memuat jalur yang tidak akan ditulis Orion: {1}
+2140|Daftar berkas Epic memuat jalur yang tidak akan ditulis Osiris: {1}
 2141|Daftar berkas Epic menyebut satu berkas dua kali: {1}
-2142|Pustaka Epic tidak sesuai harapan Orion
-2143|Build game ini dienkripsi oleh Epic (unduhan pra-rilis). Orion tidak dapat membacanya.
-2144|Epic menjelaskan game ini dalam format yang lebih baru dari yang dibaca Orion versi ini.
-2145|Jawaban Epic tidak sesuai harapan Orion
+2142|Pustaka Epic tidak sesuai harapan Osiris
+2143|Build game ini dienkripsi oleh Epic (unduhan pra-rilis). Osiris tidak dapat membacanya.
+2144|Epic menjelaskan game ini dalam format yang lebih baru dari yang dibaca Osiris versi ini.
+2145|Jawaban Epic tidak sesuai harapan Osiris
 2146|Jawaban Epic lebih besar dari yang diharapkan
 2147|Masuk ke Epic lagi.
 2148|Jawaban GOG lebih besar dari yang diharapkan
@@ -1919,49 +1919,49 @@
 2150|Hanya cloud GOG
 2151|Save cloud GOG tidak dapat diperiksa: {1}. Untuk tetap bermain, matikan sinkronisasi otomatis di Save cloud.
 2152|GOG tidak menyimpan save cloud untuk game ini.
-2153|Daftar berkas GOG tidak sesuai harapan Orion.
-2154|Unduhan game ini memakai bagian yang belum dibaca Orion.
-2155|Satu berkas dalam unduhan game ini memiliki nama yang tidak akan ditulis Orion.
-2156|Tautan unduhan GOG tidak sesuai harapan Orion.
-2157|Daftar build GOG tidak sesuai harapan Orion.
-2158|Entri build GOG tidak sesuai harapan Orion.
-2159|Daftar kepemilikan akun dari GOG tidak sesuai harapan Orion.
-2160|Manifes build GOG tidak sesuai harapan Orion.
+2153|Daftar berkas GOG tidak sesuai harapan Osiris.
+2154|Unduhan game ini memakai bagian yang belum dibaca Osiris.
+2155|Satu berkas dalam unduhan game ini memiliki nama yang tidak akan ditulis Osiris.
+2156|Tautan unduhan GOG tidak sesuai harapan Osiris.
+2157|Daftar build GOG tidak sesuai harapan Osiris.
+2158|Entri build GOG tidak sesuai harapan Osiris.
+2159|Daftar kepemilikan akun dari GOG tidak sesuai harapan Osiris.
+2160|Manifes build GOG tidak sesuai harapan Osiris.
 2161|Berkas game tidak menyebut program untuk dijalankan. Foldernya {1}: tambahkan program dari sana.
 2162|GOG tidak memberi game ini identitas cloud, sehingga tidak punya save cloud atau pencapaian.
 2163|Berkas yang diunduh tidak cocok dengan checksum GOG: {1}
 2164|Bagian yang diunduh tidak cocok dengan checksum GOG
 2165|Bagian yang diurai tidak cocok dengan checksum GOG
 2166|Satu bagian terurai ke ukuran yang salah
-2167|Daftar GOG tidak sesuai harapan Orion
-2168|Jawaban GOG tidak sesuai harapan Orion
+2167|Daftar GOG tidak sesuai harapan Osiris
+2168|Jawaban GOG tidak sesuai harapan Osiris
 2169|Masuk ke GOG lagi.
 2170|Pembaruan tidak diunduh
-2171|Folder Orion tidak dapat ditulisi. Izinkan Orion mengelola berkas di pengaturannya.
-2172|Cadangan ini berasal dari Orion yang lebih baru
-2173|Cadangan memuat nama yang tidak akan dipakai Orion
+2171|Folder Osiris tidak dapat ditulisi. Izinkan Osiris mengelola berkas di pengaturannya.
+2172|Cadangan ini berasal dari Osiris yang lebih baru
+2173|Cadangan memuat nama yang tidak akan dipakai Osiris
 2174|Cadangan memuat terlalu banyak berkas
-2175|Cadangan lebih besar dari yang diharapkan Orion
-2176|Ini bukan cadangan Orion
+2175|Cadangan lebih besar dari yang diharapkan Osiris
+2176|Ini bukan cadangan Osiris
 2177|tidak ada huruf drive yang bebas
 2178|Ruang kosong tidak cukup
 2179|Server sedang sibuk
 2180|Unduhan harus dimulai ulang
 2181|Server menjawab {1}
-2182|Ini bukan berkas yang diharapkan Orion
+2182|Ini bukan berkas yang diharapkan Osiris
 2183|Berkas lebih besar dari seharusnya
 2184|Berkas jauh lebih besar dari seharusnya
 2185|Unduhan terputus
-2186|Ini bukan berkas yang diharapkan Orion, jadi tidak dipakai
+2186|Ini bukan berkas yang diharapkan Osiris, jadi tidak dipakai
 2187|Berkas tidak dapat disimpan
-2188|Server mengarahkan Orion ke alamat yang tidak aman
+2188|Server mengarahkan Osiris ke alamat yang tidak aman
 2189|Server tidak memberi alamat
-2190|Server membuat Orion berputar-putar
+2190|Server membuat Osiris berputar-putar
 2191|Tidak ada alamat untuk mengunduh
 2192|Game tidak lagi ada di pustaka
 2193|Game berubah selama itu
 2194|Ruang tidak cukup
-2195|Orion tidak dapat menulis ke {1}
+2195|Osiris tidak dapat menulis ke {1}
 2196|Salinan tidak dapat ditempatkan
 2197|Program tidak sampai
 2198|Tempat lama game tidak dapat disisihkan
@@ -1983,13 +1983,13 @@
 2214|Berkas tidak dapat dibaca
 2215|Itu bukan tata letak sentuh
 2216|ID game tidak valid
-2217|Daftar unduhan ditandatangani dengan kunci yang tidak dikenal Orion ini
+2217|Daftar unduhan ditandatangani dengan kunci yang tidak dikenal Osiris ini
 2218|Daftar unduhan tidak ditandatangani dengan benar, jadi tidak dipakai
 2219|Daftar unduhan tidak dapat dibaca
-2220|Daftar unduhan tidak dalam bentuk yang dipahami Orion ini
+2220|Daftar unduhan tidak dalam bentuk yang dipahami Osiris ini
 2221|Daftar unduhan lebih lama dari yang pernah dilihat, jadi tidak dipakai
 2222|Daftar unduhan sudah kedaluwarsa
-2223|Orion versi ini tidak tahu dari mana harus mengunduh
+2223|Osiris versi ini tidak tahu dari mana harus mengunduh
 2224|Daftar unduhan tidak dapat disimpan
 2225|{1} harus diunduh sebelum game ini dapat dimulai, dan ponsel tidak tersambung ke internet. Sambungkan ke internet lalu coba lagi, atau pilih versi lain di pengaturan game.
 2226|{1} belum ada di ponsel ini dan tidak dapat diunduh: {2}
@@ -2003,21 +2003,21 @@
 2234|Itu bukan paket driver, atau driver sudah terinstal
 2235|Itu bukan preset {1}
 2237|Unduhan berhenti lebih awal
-2238|{1} bukan berkas yang diharapkan Orion, jadi tidak dipakai
+2238|{1} bukan berkas yang diharapkan Osiris, jadi tidak dipakai
 2239|{1} tidak ada di {2}
 2240|Berkas yang setengah tertulis lebih pendek dari yang dikatakan catatannya
 2241|Tidak ada ruang tersisa
 2242|Sistem berkas hanya-baca
-2243|Orion tidak menemukan apa yang perlu diunduh
-2244|Berkas sistem yang ada online bukan untuk Orion versi ini. Perbarui Orion, lalu coba lagi
-2245|Orion membutuhkan sekitar {1} ruang kosong di ponsel
+2243|Osiris tidak menemukan apa yang perlu diunduh
+2244|Berkas sistem yang ada online bukan untuk Osiris versi ini. Perbarui Osiris, lalu coba lagi
+2245|Osiris membutuhkan sekitar {1} ruang kosong di ponsel
 2246|Berkas yang diunduh tidak lolos pemeriksaan. Coba lagi
 2247|Berkas sistem tidak dapat diekstrak. Pastikan ponsel memiliki beberapa gigabyte ruang kosong
 2248|Wrapper {1} tidak ada di ponsel ini
 2249|{1} tidak ada di berkas wrapper {2}
 2250|Wrapper {1} tidak dapat ditempatkan
 2251|Cadangan ini tidak dapat dibaca.
-2252|Orion tidak tahu {1} sekarang seharusnya di mana.
+2252|Osiris tidak tahu {1} sekarang seharusnya di mana.
 2253|Cadangan ini menyebut berkas di luar foldernya.
 2254|{1} tidak dapat dibuat.
 2255|{1} memuat terlalu banyak untuk cadangan save. Pilih folder tempat save berada.
@@ -2029,7 +2029,7 @@
 2261|Folder {1} tidak dapat dibuat.
 2262|Penyalinan tidak dapat diselesaikan.
 2263|Berkas itu terlalu besar untuk menjadi cadangan save.
-2264|Berkas itu bukan cadangan save buatan Orion.
+2264|Berkas itu bukan cadangan save buatan Osiris.
 2265|Cadangan tidak dapat ditambahkan.
 2266|Cadangan tidak dapat dihapus.
 2267|Permintaan tidak dapat diserahkan
@@ -2048,16 +2048,16 @@
 2280|Server Valve menjawab {1}
 2281|Berkas Valve lebih besar dari yang diharapkan
 2282|tidak ada ruang untuk catatan klien
-2283|Steam menyimpan {1} terenkripsi; Orion tidak dapat mengambilnya
+2283|Steam menyimpan {1} terenkripsi; Osiris tidak dapat mengambilnya
 2284|Steam tidak memberi alamat aman untuk {1}
 2285|Server berkas Steam menjawab {1}
 2286|{1} tidak sampai seperti yang dijelaskan Steam
 2287|Satu berkas cloud terlalu besar
 2288|Arsip kosong datang dari Steam
-2289|Steam menginginkan {1} terenkripsi; Orion tidak dapat mengirimnya
+2289|Steam menginginkan {1} terenkripsi; Osiris tidak dapat mengirimnya
 2290|Steam tidak menerima {1}
 2291|Masuk ke Steam dulu.
-2292|Orion tidak punya informasi tentang game ini. Buka halaman Steam sekali.
+2292|Osiris tidak punya informasi tentang game ini. Buka halaman Steam sekali.
 2293|Steam tidak menjawab tepat waktu
 2294|informasi aplikasi tidak terbaca
 2295|nama akun ini tidak dapat diserahkan
@@ -2092,7 +2092,7 @@
 2324|Steam tidak menjawab
 2325|Proses masuk telah habis. Masuk lagi.
 2326|Steam tidak menawarkan cara untuk mengonfirmasi proses masuk ini.
-2327|Steam meminta konfirmasi yang tidak dimiliki Orion. Masuklah dengan kode.
+2327|Steam meminta konfirmasi yang tidak dimiliki Osiris. Masuklah dengan kode.
 2328|Jawaban Steam tidak memuat akun
 2329|Steam tidak menyebut siapa yang masuk
 2330|Steam tidak memberi pencapaian game ini ({1}).
@@ -2108,7 +2108,7 @@
 2340|Menyimpan berkas…
 2341|Berkas itu tidak dapat ditulis.
 2342|Penyimpanan ponsel › 
-2343|Penyimpanan Orion › 
+2343|Penyimpanan Osiris › 
 2344|Diperiksa {1}
 2345|Game {1} FPS  →  ditampilkan {2} FPS  ({3}×, {4} ms per frame)
 2346|Game {1} FPS: tidak menghasilkan (terlalu lambat, terlalu cepat, atau dijeda)

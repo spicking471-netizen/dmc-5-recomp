@@ -1,7 +1,7 @@
 # Frame generation, phase 1 findings (2026-12-10)
 
-Measured with the debug-only probe in this repo (`app/src/main/cpp/orion/accel_probe.cpp`, started with
-`adb shell am start -n com.orion.emu/.debug.AccelProbeActivity`), run as an ordinary app, no root, on both phones.
+Measured with the debug-only probe in this repo (`app/src/main/cpp/osiris/accel_probe.cpp`, started with
+`adb shell am start -n com.osiris.emu/.debug.AccelProbeActivity`), run as an ordinary app, no root, on both phones.
 GPU coverage is from `D:\DXMali REPORTS\gpuprobe` (97 Vulkan devices reported by users, 98 files).
 
 ## 1. What an ordinary app can reach
@@ -55,7 +55,7 @@ Reading it:
 - **But it cannot be shipped.** The QNN libraries are under the Qualcomm AI Hub Model License: use and benchmarking are allowed;
   distribution only "in object code format and as incorporated in Your software application", and "nothing herein grants You a
   license to distribute or sublicense the Software on a standalone basis" (so not as a downloadable pack either); it carries
-  field-of-use restrictions, a covenant not to assert patents, and Qualcomm may terminate it without cause. Orion is GPL-3.0, whose
+  field-of-use restrictions, a covenant not to assert patents, and Qualcomm may terminate it without cause. Osiris is GPL-3.0, whose
   recipients may not be given further restrictions. Decision (recommended, awaiting the owner): do not bundle or download QNN.
   What remains for Snapdragon: the GPU engine (works), and NNAPI only on SoCs whose driver is fast (the 888's is not).
 - **What Winlator NeuralScale does (read from `third_party_src`, 2026-12-10).** NeuralScale is an *upscaler* (an FSR 4 INT8 U-Net on the
@@ -65,7 +65,7 @@ Reading it:
   8 Elite Gen 5); it credits "Qualcomm AI Engine Direct SDK" in the README and carries no Qualcomm licence text. On older chips (v68 to v75) it falls
   back to the GPU, as the 888 does. The ports by The412Banner (Bannerlator) and DroidDeck chose **not** to ship it: "Qualcomm's QNN
   runtime is not in this repository or the APK"; they use the phone's own QNN runtime when the vendor lists it in
-  `public.libraries.txt`, else a separate NPU pack "under Qualcomm's own licence". Orion should follow the ports, not the original.
+  `public.libraries.txt`, else a separate NPU pack "under Qualcomm's own licence". Osiris should follow the ports, not the original.
 - **The phone's own runtime, on our two phones.** OPPO (MediaTek): `libneuron_adapter_mgvi.so` and `libneuron_runtime.7.so` are on
   `/vendor/etc/public.libraries.txt`, so an app may use MediaTek's NPU with nothing shipped (the NNAPI rows above already run through
   it). Samsung (Snapdragon 888): no `libQnn*` is offered (Phase 1 probe; a re-check was not possible, the phone was offline), so QNN
@@ -111,7 +111,7 @@ Read from the ZeroFG 1.2.2 sources:
 6. **Capability gate.** Run the probe's checks at start: Vulkan >= 1.1 + `A2B10G10R10` storage/blit + `R8` storage + extended
    formats + AHB sharing. Anything below that (SwiftShader, devices with no AHB sharing) shows frame generation as
    "not available on this GPU" with the reason, and never starts.
-7. **Own the Vulkan device.** On the Samsung the system Adreno driver is 1.1.128; Orion already ships Turnip (1.3+) and
+7. **Own the Vulkan device.** On the Samsung the system Adreno driver is 1.1.128; Osiris already ships Turnip (1.3+) and
    loads it with adrenotools, so the engine may run on whichever device the game's wrapper uses, or on its own device
    created from the same driver. To be decided in phase 2 by measurement.
 

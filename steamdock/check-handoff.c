@@ -1,4 +1,4 @@
-/* Orion: feeds the file the app's code wrote to the dock's own parser (check-handoff.sh) */
+/* Osiris: feeds the file the app's code wrote to the dock's own parser (check-handoff.sh) */
 #include <stdio.h>
 #include <string.h>
 #include "auth.h"

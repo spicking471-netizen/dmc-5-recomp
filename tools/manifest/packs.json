@@ -60,7 +60,7 @@
       "file": "proton-11-arm64ec.tzst",
       "prefix": "proton-11-arm64ec_container_pattern.tzst",
       "standard": true,
-      "changes": "Orion's recommended Proton 11 for ARM64EC. Made for the DX layers Orion brings."
+      "changes": "Osiris's recommended Proton 11 for ARM64EC. Made for the DX layers Osiris brings."
     }
   ],
   "_wines": "Wine and Proton builds the player chooses to download. They are parts, not base packs: nothing here is downloaded until picked.",

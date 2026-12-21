@@ -1,5 +1,5 @@
 1|Controles de entrada
-2|HUD de Orion
+2|HUD de Osiris
 3|Pantalla
 4|Color
 5|Energía
@@ -88,7 +88,7 @@
 88|El objetivo fija el límite de la tasa de fotogramas, como hace Tasa de fotogramas, y lo conserva para este juego: Batería 20 FPS, Equilibrado 30, Máx. sin límite. Con un tiempo de juego, el límite se mueve dentro del rango del objetivo: Batería de 20 a 30, Equilibrado de 20 a 40, Máx. de 20 a 60 y la tasa del propio juego.
 89|Midiendo el consumo
 90|Cada 20 segundos se compara el consumo con lo que la batería puede dar durante el tiempo restante, y el límite de la tasa de fotogramas se mueve un paso. Un límite que elijas tú lo detiene.
-91|Elige un tiempo y Orion baja el límite de la tasa de fotogramas, dentro del rango del objetivo, lo que haga falta para que la batería dure ese tiempo.
+91|Elige un tiempo y Osiris baja el límite de la tasa de fotogramas, dentro del rango del objetivo, lo que haga falta para que la batería dure ese tiempo.
 92|{1} h {2} min
 93|Preguntando a Wine…
 94|1 proceso
@@ -123,7 +123,7 @@
 123|Con la etiqueta {1}
 124|Los juegos que están en el teléfono siguen abriéndose. Las portadas, las descargas y Steam necesitan internet.
 125|Aún no hay juegos
-126|Elige un programa en tu teléfono y Orion encuentra su nombre y su portada.
+126|Elige un programa en tu teléfono y Osiris encuentra su nombre y su portada.
 127|Nada coincide
 128|Aún no has jugado nada
 129|Nada aquí
@@ -176,7 +176,7 @@
 177|Compartido con 1 juego más
 178|Compartido con {1} juegos más
 179|Mover a la unidad C
-180|Sus archivos están fuera de Orion
+180|Sus archivos están fuera de Osiris
 181|Sacar de la unidad C
 182|Volver a donde estaba
 183|Archivos del juego
@@ -202,7 +202,7 @@
 203|Mover a otro contenedor
 204|Añadir a la pantalla de inicio
 205|Exportar para un front-end
-206|Escribe su archivo de acceso directo en la carpeta de Orion
+206|Escribe su archivo de acceso directo en la carpeta de Osiris
 207|Quitar de la biblioteca
 208|Los archivos del juego se quedan en el teléfono
 209|Eliminar del teléfono
@@ -217,21 +217,21 @@
 219| Se quedan en la unidad C de {1}; saca primero el juego de la unidad C para tenerlos a mano.
 222|El juego se desinstala: sus archivos se borran del teléfono definitivamente y su tarjeta sale de la biblioteca. Las partidas guardadas dentro de los contenedores se quedan.
 223|Esta carpeta y todo lo que hay en ella se borra definitivamente:
-225|Orion no borrará esta. {1}
+225|Osiris no borrará esta. {1}
 226|Quitar de la biblioteca retira la tarjeta y deja los archivos.
 227|Algo salió mal
 228|Antes de empezar
 229|Elige tu Wine o Proton
 230|Reinstalando
-231|Orion no pudo prepararse.
-232|Orion necesita descargar algunos paquetes necesarios, unos {1}, antes de poder ejecutar juegos.
+231|Osiris no pudo prepararse.
+232|Osiris necesita descargar algunos paquetes necesarios, unos {1}, antes de poder ejecutar juegos.
 233| Estás con datos móviles, así que lo mejor es Wi-Fi.
 234| Continúa en segundo plano si sales de la app.
 235| Permite los dos de abajo para continuar.
 236|Esto ocurre una sola vez. Puedes salir de la app: continúa en segundo plano.
-237|Ejecuta tus juegos de Windows. Quédate con la elección de Orion o explora todas las fuentes. Se pueden añadir más después.
+237|Ejecuta tus juegos de Windows. Quédate con la elección de Osiris o explora todas las fuentes. Se pueden añadir más después.
 238|Todo está en su lugar.
-239|Orion pide
+239|Osiris pide
 240|Los archivos de tu teléfono
 241|Para encontrar juegos y leer sus archivos
 242|Permitir
@@ -242,10 +242,10 @@
 247|Explorar todas las fuentes
 248|Elegir después
 249|Empezar a jugar
-250|Te damos la bienvenida a Orion
+250|Te damos la bienvenida a Osiris
 251|Todo está configurado. Es hora de jugar.
 252|Tu teléfono está a punto de hacer algo para lo que nunca fue pensado.
-253|No se pudo encontrar la elección de Orion ahora. Explora las fuentes o inténtalo más tarde.
+253|No se pudo encontrar la elección de Osiris ahora. Explora las fuentes o inténtalo más tarde.
 254|Recomendado
 255|Descargar lo recomendado
 256|Reproducir tráilers en las páginas de los juegos
@@ -253,7 +253,7 @@
 258|Buscando… {1}
 259|Los juegos sin portada de la tienda se buscan de nuevo
 260|Privacidad y seguridad
-261|Qué comparte Orion
+261|Qué comparte Osiris
 262|Sin cuenta, sin anuncios, sin rastreo; informes de fallos solo si lo aceptas
 263|Sin cuenta, sin anuncios, sin rastreo
 264|Ayuda a corregir fallos enviando un informe pequeño
@@ -263,40 +263,40 @@
 270|Software libre bajo la GNU GPL, versión 3
 271|Actualizaciones
 272|{1} en espera: archivos del sistema y paquetes
-273|Orion busca cada vez que inicia y cuando se conecta
+273|Osiris busca cada vez que inicia y cuando se conecta
 274|Nieve
 275|Nieve cayendo sobre las pantallas; se apaga cuando el teléfono ahorra batería
-276|Orion en el cielo
+276|Osiris en el cielo
 277|Dónde está ahora, y un día entero
 278|Créditos y licencias
 279|Hecho sobre Winlator; detección de juegos adaptada de DroidDeck
 280|¿Borrar los registros?
-283|Los avisos completos están en el archivo NOTICE que viene con el código fuente de Orion.
-284|Orion en sí
-285|Los desarrolladores de Orion no recopilan nada. No hay cuenta de Orion, ni anuncios, analíticas o rastreo en la app. La única excepción es un informe de fallo, abajo, y solo si lo aceptas.
-286|Solo cuando inicias sesión, para listar, descargar y guardar tus juegos. Orion guarda el token de inicio de sesión de Steam, cifrado con una clave que no puede salir del teléfono, y nunca tu contraseña.
-287|Solo cuando inicias sesión, para listar y descargar los juegos que posees. Orion guarda el token de inicio de sesión de GOG, cifrado con una clave que no puede salir del teléfono, y nunca tu contraseña.
-288|Solo cuando inicias sesión, para listar y descargar los juegos que posees. Orion guarda el token de inicio de sesión de Epic, cifrado con una clave que no puede salir del teléfono, y nunca tu contraseña. La contraseña la maneja la propia página de Epic.
+283|Los avisos completos están en el archivo NOTICE que viene con el código fuente de Osiris.
+284|Osiris en sí
+285|Los desarrolladores de Osiris no recopilan nada. No hay cuenta de Osiris, ni anuncios, analíticas o rastreo en la app. La única excepción es un informe de fallo, abajo, y solo si lo aceptas.
+286|Solo cuando inicias sesión, para listar, descargar y guardar tus juegos. Osiris guarda el token de inicio de sesión de Steam, cifrado con una clave que no puede salir del teléfono, y nunca tu contraseña.
+287|Solo cuando inicias sesión, para listar y descargar los juegos que posees. Osiris guarda el token de inicio de sesión de GOG, cifrado con una clave que no puede salir del teléfono, y nunca tu contraseña.
+288|Solo cuando inicias sesión, para listar y descargar los juegos que posees. Osiris guarda el token de inicio de sesión de Epic, cifrado con una clave que no puede salir del teléfono, y nunca tu contraseña. La contraseña la maneja la propia página de Epic.
 289|Nombres de juegos
 290|Buscar portadas envía el nombre de un juego a Steam, GOG y SteamGridDB. El interruptor en Portadas y tráilers lo apaga.
 291|Tráilers
 292|Un tráiler de YouTube se carga desde YouTube solo cuando lo reproduces; el ajuste en Portadas y tráilers puede mantenerlos apagados.
 293|Listas de componentes
-294|Las listas de paquetes de Wine, controladores y capas se leen de GitHub. Los paquetes vienen de fuentes de la comunidad y Orion no los revisa: se ejecutan en tu teléfono como cualquier app, así que usa solo fuentes de confianza.
+294|Las listas de paquetes de Wine, controladores y capas se leen de GitHub. Los paquetes vienen de fuentes de la comunidad y Osiris no los revisa: se ejecutan en tu teléfono como cualquier app, así que usa solo fuentes de confianza.
 295|Micrófono
-296|Apagado hasta que lo actives en los ajustes de Orion y lo permitas. Después está abierto solo mientras un juego graba con él, y Android muestra su punto verde mientras tanto. El menú del juego lo silencia.
+296|Apagado hasta que lo actives en los ajustes de Osiris y lo permitas. Después está abierto solo mientras un juego graba con él, y Android muestra su punto verde mientras tanto. El menú del juego lo silencia.
 297|Acceso a todos los archivos
-298|Necesario para guardar juegos y partidas en la carpeta de Orion que elijas y para abrir los programas que selecciones.
+298|Necesario para guardar juegos y partidas en la carpeta de Osiris que elijas y para abrir los programas que selecciones.
 299|Juegos
-300|Un juego se ejecuta como un programa en un PC y puede acceder a internet por sí solo. Orion no puede ver ni filtrar lo que envía.
-301|Una copia de seguridad es un archivo en la carpeta de Orion del teléfono, con tu biblioteca, los ajustes de los contenedores y los de Orion. No contiene ningún inicio de sesión y nunca se envía a ninguna parte; tú decides a dónde va una copia.
-302|Los registros de la carpeta de Orion se quedan en el teléfono, y Orion nunca envía esos archivos. El registro de Wine está apagado a menos que lo actives. Un informe de fallo, si aceptaste recibirlos, contiene solo las últimas cientos de líneas de una ejecución que salió mal.
+300|Un juego se ejecuta como un programa en un PC y puede acceder a internet por sí solo. Osiris no puede ver ni filtrar lo que envía.
+301|Una copia de seguridad es un archivo en la carpeta de Osiris del teléfono, con tu biblioteca, los ajustes de los contenedores y los de Osiris. No contiene ningún inicio de sesión y nunca se envía a ninguna parte; tú decides a dónde va una copia.
+302|Los registros de la carpeta de Osiris se quedan en el teléfono, y Osiris nunca envía esos archivos. El registro de Wine está apagado a menos que lo actives. Un informe de fallo, si aceptaste recibirlos, contiene solo las últimas cientos de líneas de una ejecución que salió mal.
 303|Software libre bajo la GNU General Public License, versión 3, sin garantía
 305|BrunoSX, y los forks de coffincolors y Pipetto-crypto · MIT
 306|Origen de la detección de juegos adaptada · GPL-3.0
 307|La forma en que el micrófono del teléfono llega a los juegos (una tubería que PulseAudio lee como fuente), adaptada de su componente de micrófono · por utkarshdalal y colaboradores · GPL-3.0
 309|Inicia juegos de Steam con el cliente de la propia Valve · por 125hz · GPL-3.0
-311|Cómo funcionan el inicio de sesión, las bibliotecas y las descargas de GOG y Epic Games, aprendido de las fuentes BCDGOG y BCDEpic de BCD · GPL-3.0; el código de Orion es propio
+311|Cómo funcionan el inicio de sesión, las bibliotecas y las descargas de GOG y Epic Games, aprendido de las fuentes BCDGOG y BCDEpic de BCD · GPL-3.0; el código de Osiris es propio
 313|Cómo se leen y escriben las partidas en la nube de Steam, de BCD: wamei, intraducine y David Brookes · GPL-3.0 o posterior
 314|Inicio de sesión, biblioteca y descargas de Steam · MIT
 316|Códigos QR y criptografía · Apache-2.0 y MIT
@@ -309,23 +309,23 @@
 326|Los logos de Wine, Box64 y FEX pertenecen a sus proyectos
 327|Compilaciones que publican The412Banner, nicholasx417 (WinNative) y StevenMXZ
 328|Wrappers de Vulkan descargables
-329|Wrappers que Orion obtiene de sus propias versiones cuando un juego usa uno, no incluidos: el de GameNative (utkarshdalal y colaboradores), el de FristOneRR y el bionic-vulkan-wrapper de leegao
-331|Wrapper del controlador Vulkan y conversión de texturas, de Pipetto-crypto y leegao, adaptados para Orion · MIT
+329|Wrappers que Osiris obtiene de sus propias versiones cuando un juego usa uno, no incluidos: el de GameNative (utkarshdalal y colaboradores), el de FristOneRR y el bionic-vulkan-wrapper de leegao
+331|Wrapper del controlador Vulkan y conversión de texturas, de Pipetto-crypto y leegao, adaptados para Osiris · MIT
 332|DirectDraw para juegos antiguos · MIT y zlib
 334|Otros controladores gráficos · BSD-2-Clause y MIT
-335|Los controladores Adreno que trae Orion, creados por The412Banner con trabajo de whitebelyash, DVD, Max, DroidDeck, Vauzi-17 y otros · MIT y GPL-3.0
+335|Los controladores Adreno que trae Osiris, creados por The412Banner con trabajo de whitebelyash, DVD, Max, DroidDeck, Vauzi-17 y otros · MIT y GPL-3.0
 336|Controlador Mali de Mesa, creado por zenithblue-oss, GunaCharanTeja, faux123, FristOneRR y The412Banner
 337|Descargas de controladores Adreno
 338|Publicados por The412Banner, StevenMXZ, whitebelyash, WinNative, Weab-chan y faux123
 339|3dfx Glide para juegos antiguos · freeware de Zeus Software
-340|Orion FG, construido sobre ZeroFG
-341|Generación de fotogramas: los fotogramas entre los del propio juego · ZeroFG de hy300leosquizz y colaboradores · Apache-2.0 o GPL-2.0-or-later, usado bajo Apache-2.0; modificado para Orion (Orion FG: shaders de media precisión, niveles de costo y ritmo para Mali y Adreno)
+340|Osiris FG, construido sobre ZeroFG
+341|Generación de fotogramas: los fotogramas entre los del propio juego · ZeroFG de hy300leosquizz y colaboradores · Apache-2.0 o GPL-2.0-or-later, usado bajo Apache-2.0; modificado para Osiris (Osiris FG: shaders de media precisión, niveles de costo y ritmo para Mali y Adreno)
 343|Escalado y nitidez de pantalla · BSD-3-Clause y MIT
 345|Sonido · LGPL-2.1 o posterior y Apache-2.0
 347|Instrumentos MIDI, © 1993 Sonic Network, Inc. · CC BY 3.0
 349|The Khronos Group · Apache-2.0
 351|Tipografía · SIL Open Font License 1.1
-352|Orion esta noche
+352|Osiris esta noche
 353|Ahora
 354|Sale a continuación
 355|Se pone a continuación
@@ -344,7 +344,7 @@
 373|Portadas y tráilers
 374|Buscar portadas en línea
 375|Envía nombres de juegos a Steam, GOG y SteamGridDB
-376|Las palabras propias de Orion; los nombres de los juegos y los juegos en sí se quedan como están
+376|Las palabras propias de Osiris; los nombres de los juegos y los juegos en sí se quedan como están
 377|Idioma del teléfono · {1}
 378|Mientras juegas
 379|Pausar juegos en segundo plano
@@ -352,7 +352,7 @@
 381|Mayor frecuencia de actualización
 382|Pide a la pantalla su frecuencia más alta durante los juegos
 383|Aliviar cuando el teléfono se calienta
-384|Orion deja de mantener altos los relojes del procesador hasta que se enfríe
+384|Osiris deja de mantener altos los relojes del procesador hasta que se enfríe
 385|Abrir juegos en RV
 386|Sensación
 387|Respuesta háptica
@@ -361,7 +361,7 @@
 390|Clics y campanillas suaves. Siguen el modo silencio del teléfono y nunca se oyen dentro de un juego
 391|Chat de voz
 392|Micrófono para juegos
-393|Android no lo permitió. Permite el micrófono para Orion en los ajustes del teléfono.
+393|Android no lo permitió. Permite el micrófono para Osiris en los ajustes del teléfono.
 394|Los juegos lo ven como un dispositivo de grabación de Windows. Está abierto solo mientras un juego graba con él, y el menú del juego lo silencia.
 395|Mantener el mouse dentro del juego
 396|Un mouse conectado queda capturado mientras corre un juego
@@ -369,8 +369,8 @@
 399|Compartir el portapapeles con los juegos
 400|Abrir enlaces web en tu navegador
 401|En lugar del navegador dentro de Wine
-402|Mostrar los archivos de Orion a otras apps
-403|En el selector de archivos de Android. Cambia cuando Orion se reinicie.
+402|Mostrar los archivos de Osiris a otras apps
+403|En el selector de archivos de Android. Cambia cuando Osiris se reinicie.
 404|Preajustes del procesador
 405|Con qué empiezan los contenedores nuevos, y los tuyos
 406|Instrumentos MIDI
@@ -384,25 +384,25 @@
 414|Canales del registro de Wine
 415|Registro de Box64
 416|Reinstalar archivos del sistema
-417|Vuelve a descomprimir los archivos Linux de Orion
+417|Vuelve a descomprimir los archivos Linux de Osiris
 418|Idioma del teléfono
 419|¿Reinstalar archivos del sistema?
 420|Reinstalar
-421|Los archivos Linux de Orion se borran y se descomprimen de nuevo. Tus contenedores y juegos se quedan.
-422|Ajustes de Orion
+421|Los archivos Linux de Osiris se borran y se descomprimen de nuevo. Tus contenedores y juegos se quedan.
+422|Ajustes de Osiris
 423|Idioma
 425|Entendido
-426|Orion se actualizó. Novedades:
+426|Osiris se actualizó. Novedades:
 427|Actualización del sistema
 428|Mantener el actual
 429|Actualizando…
 430|Hay archivos de sistema más nuevos listos, {1} por descargar. Los juegos siguen funcionando en cualquier caso.
-431|Orion {1} está listo
+431|Osiris {1} está listo
 432|Después
 433|Espera un momento
 434|Actualizar ahora
 435|Descargar {1}
-436|Hay un Orion más nuevo disponible.
+436|Hay un Osiris más nuevo disponible.
 437|Añadir un juego
 438|Elige el programa que lo inicia
 439|Instalar desde Steam
@@ -411,11 +411,11 @@
 442|Tus juegos de Steam, en la biblioteca
 443|Tus juegos de GOG, en la biblioteca
 444|Tus juegos de Epic, en la biblioteca
-445|Orion necesita ver tus archivos
+445|Osiris necesita ver tus archivos
 446|Permite el acceso a los archivos para poder elegir tus juegos.
 447|Permitir acceso a los archivos
 448|Subir una carpeta
-449|Orion lee el programa y encuentra su nombre y su portada.
+449|Osiris lee el programa y encuentra su nombre y su portada.
 450|Nada que iniciar aquí
 451|Se muestran carpetas y archivos exe, bat, cmd, msi y lnk.
 452| · instalador o herramienta
@@ -495,12 +495,12 @@
 534|Iniciar sesión en Epic necesita internet.
 535|Iniciar sesión
 536|Con la página de inicio de sesión de Epic
-537|Abre la página de la propia Epic. Orion nunca ve tu contraseña.
+537|Abre la página de la propia Epic. Osiris nunca ve tu contraseña.
 538|Con el navegador del teléfono
 539|Usa Chrome o tu navegador predeterminado si la página integrada de Epic da error, y luego pega el código que muestre.
-540|Orion guarda solo el token de inicio de sesión de Epic, atado a este teléfono, y nunca tu contraseña. Orion no está hecho ni respaldado por Epic.
+540|Osiris guarda solo el token de inicio de sesión de Epic, atado a este teléfono, y nunca tu contraseña. Osiris no está hecho ni respaldado por Epic.
 541|¿Cerrar sesión en Epic?
-542|Orion olvida el inicio de sesión y la lista de tus juegos.
+542|Osiris olvida el inicio de sesión y la lista de tus juegos.
 543|Cerrar sesión
 544|Cerrar el inicio de sesión
 545|Iniciar sesión en Epic Games
@@ -522,7 +522,7 @@
 561|Reanudar
 562|Borrar lo descargado
 563| · versión {1}
-564|Este juego incluye {1}. Orion no puede ejecutar anticheat en línea, así que el juego en línea puede no iniciar.
+564|Este juego incluye {1}. Osiris no puede ejecutar anticheat en línea, así que el juego en línea puede no iniciar.
 565|Abrir en la biblioteca
 566|Actualizar
 567|Hay una versión más nueva en Epic: {1}
@@ -543,7 +543,7 @@
 582|Versión
 583|Instala primero el juego y luego añádelo aquí
 584|Instalar en
-585|Orion lee los archivos del juego desde Epic y los pone en el teléfono. No se usa el instalador del propio juego.
+585|Osiris lee los archivos del juego desde Epic y los pone en el teléfono. No se usa el instalador del propio juego.
 586|Instalar
 587|¿Desinstalar {1}?
 588|¿Borrar lo descargado?
@@ -553,19 +553,19 @@
 592|Toca para comprobar sus archivos de nuevo
 593|Iniciar sesión en GOG necesita internet.
 594|Con la página de inicio de sesión de GOG
-595|Abre la página de la propia GOG. Orion nunca ve tu contraseña.
-596|Orion guarda solo el token de inicio de sesión de GOG, atado a este teléfono, y nunca tu contraseña. Orion no está hecho ni respaldado por GOG.
+595|Abre la página de la propia GOG. Osiris nunca ve tu contraseña.
+596|Osiris guarda solo el token de inicio de sesión de GOG, atado a este teléfono, y nunca tu contraseña. Osiris no está hecho ni respaldado por GOG.
 597|¿Cerrar sesión en GOG?
 598|Iniciar sesión en GOG
 600|Hay una versión más nueva en GOG
 602|Compara cada archivo con la lista de GOG y descarga solo lo que cambió o está dañado
-603|Orion lee los archivos del juego desde GOG y los pone en el teléfono. No se usa el instalador del propio juego.
+603|Osiris lee los archivos del juego desde GOG y los pone en el teléfono. No se usa el instalador del propio juego.
 604|Trabajando
 605|Se mantiene al día con el juego
 606|Escritorio
 607|Configuración
 608|Listo para jugar
-609|Hecho con los ajustes habituales de Orion
+609|Hecho con los ajustes habituales de Osiris
 610|Configurado a mano
 611|Ponle un nombre y elige cada ajuste
 612|Duplicar
@@ -580,7 +580,7 @@
 623|Entornos Wine separados
 624|Nuevo contenedor
 625|Aún no hay contenedores
-626|Orion crea uno solo cuando añades tu primer juego.
+626|Osiris crea uno solo cuando añades tu primer juego.
 627|Los juegos nuevos van aquí
 628|Más para {1}
 629|NVIDIA GeForce GTX 480
@@ -588,7 +588,7 @@
 631|Secciones
 632|Ajustes de este juego
 633|Ajustes del contenedor
-634|Tasa de fotogramas, procesador y gráficos, dibujados por Orion
+634|Tasa de fotogramas, procesador y gráficos, dibujados por Osiris
 635|Los toques van adonde tocas
 636|La pantalla actúa como la pantalla táctil del propio juego
 637|Aparecen bajo tu pulgar en lugar de quedarse fijos
@@ -619,7 +619,7 @@
 662|Memoria compartida en lugar de DRI3; para una imagen que se queda negra o rota
 663|Traducción
 664|Direct3D 8 a 12
-665|Necesita el wrapper de Orion; cámbialo en Controlador
+665|Necesita el wrapper de Osiris; cámbialo en Controlador
 666|Experimental temprano (Direct3D 8–11, solo Mali)
 667|El propio de Wine; para juegos muy antiguos
 668|Mantiene la tasa que el juego puede sostener
@@ -641,10 +641,10 @@
 684|Tarjeta gráfica que declara
 685|Memoria de video que declara
 686|Wrapper
-687|DXML solo corre en el wrapper propio de Orion, con passthrough activado
+687|DXML solo corre en el wrapper propio de Osiris, con passthrough activado
 688|DXML habla directamente con el controlador propio del teléfono
-689|No hecho por Orion
-690|Orion no lo ha probado en todos los teléfonos. Si un juego se detiene de inmediato, vuelve al wrapper de Orion.
+689|No hecho por Osiris
+690|Osiris no lo ha probado en todos los teléfonos. Si un juego se detiene de inmediato, vuelve al wrapper de Osiris.
 691|Necesita una descarga
 692|El teléfono no tiene internet ahora. Conéctate antes de jugar: el wrapper se descarga cuando el juego inicia.
 693|{1}, se descarga cuando el juego inicia.
@@ -861,11 +861,11 @@
 916|La descarga falló
 917|Instalado
 919|La lista de archivos del juego de los servidores de Epic no coincidió con su checksum. Inténtalo más tarde.
-920|Orion no pudo descargar la lista de archivos del juego desde ningún servidor de Epic. Revisa la conexión e inténtalo de nuevo.
+920|Osiris no pudo descargar la lista de archivos del juego desde ningún servidor de Epic. Revisa la conexión e inténtalo de nuevo.
 921|Leyendo tu biblioteca: {1} encontrados
 922|Leyendo detalles de los juegos: {1} de {2}
 929|Las partidas difieren entre este teléfono y la nube de GOG. Elige cuál conservar en Partidas en la nube y luego juega.
-930|Este juego solo tiene el tipo de descarga más antiguo de GOG, que Orion aún no lee.
+930|Este juego solo tiene el tipo de descarga más antiguo de GOG, que Osiris aún no lee.
 931|GOG no tiene descarga para Windows de este juego.
 932|Descargando desde GOG
 933|Preguntando a GOG
@@ -875,7 +875,7 @@
 941|Tiempo de fotograma
 942|API gráfica
 943|Escalador
-944|Orion FG
+944|Osiris FG
 945|Carga de la GPU
 946|Reloj de la GPU
 947|Carga de la CPU
@@ -930,23 +930,23 @@
 1004|Manteniendo {1} FPS para que dure
 1005|Máx.
 1006|Video
-1010|Orion no pudo llegar al servidor de descargas. Revisa la conexión a internet e inténtalo de nuevo
+1010|Osiris no pudo llegar al servidor de descargas. Revisa la conexión a internet e inténtalo de nuevo
 1011|El servidor de descargas tardó demasiado en responder. Inténtalo de nuevo
 1012|No se pudo hacer la conexión con el servidor de descargas de forma segura, así que no se descargó nada
 1013|Se cortó la conexión. Revisa la conexión a internet e inténtalo de nuevo
 1014|La descarga no funcionó
-1015|Carpeta interna de Steam de Orion
+1015|Carpeta interna de Steam de Osiris
 1016|Unidad C del contenedor ({1})
-1017|Unidad C (almacenamiento de Orion)
+1017|Unidad C (almacenamiento de Osiris)
 1018|Almacenamiento del teléfono
-1019|Carpeta de Orion · 
-1020|Orion no encuentra el programa del juego.
-1021|Orion no sabe de dónde vino este juego.
+1019|Carpeta de Osiris · 
+1020|Osiris no encuentra el programa del juego.
+1021|Osiris no sabe de dónde vino este juego.
 1022|El juego ya está en la unidad C.
 1023|El programa no tiene una carpeta propia.
 1024|La carpeta del juego es un enlace.
 1025|{1} Dale primero al juego una carpeta propia.
-1026|Orion no puede reescribir el acceso directo de este juego.
+1026|Osiris no puede reescribir el acceso directo de este juego.
 1027|El juego ya está ahí.
 1028|Ya hay algo en {1}.
 1029|Unidad C
@@ -1024,7 +1024,7 @@
 1114|El contenedor del juego no está
 1115|No se encontró la tarjeta SD o la unidad USB que guarda este juego.
 1116|No se encontró el archivo del programa en el teléfono.
-1117|Orion necesita acceso a los archivos para ver el programa.
+1117|Osiris necesita acceso a los archivos para ver el programa.
 1118|{1} volvió a donde estaba
 1119|{1} está ahora en la unidad C
 1120|{1} se movió a {2}
@@ -1043,7 +1043,7 @@
 1134|Juegos de tus cuentas que aún no están en el teléfono
 1136|Descargando {1} ({2})…
 1137|{1} · descarga de {2}
-1138|El juego ya no está en Orion
+1138|El juego ya no está en Osiris
 1139|Añadiendo {1} paquetes
 1140|Descargando
 1141|Descomprimiendo
@@ -1054,7 +1054,7 @@
 1147|Compilaciones nocturnas de The412Banner: la lista más grande
 1148|Componentes de nicholasx417
 1149|Contenidos de Winlator de StevenMXZ
-1150|Compilaciones de Wine de las versiones propias de Orion
+1150|Compilaciones de Wine de las versiones propias de Osiris
 1151|Tu propia lista
 1152|arm64ec, corre con FEXCore
 1153|x86_64, corre con Box64
@@ -1107,17 +1107,17 @@
 1203|Detenido. No se instaló nada.
 1204|El contenedor ya no existe
 1205|{1} (el propio de Wine queda en su lugar)
-1206|Orion no pudo llegar al servidor de {1}. Revisa la conexión a internet e inténtalo de nuevo
+1206|Osiris no pudo llegar al servidor de {1}. Revisa la conexión a internet e inténtalo de nuevo
 1207|El servidor de {1} tardó demasiado en responder. Inténtalo de nuevo
 1208|No se pudo hacer la conexión con el servidor de {1} de forma segura, así que no se descargó nada
 1209|Se cortó la conexión con el servidor de {1}. Revisa la conexión a internet e inténtalo de nuevo
 1211|Integrado
 1212|Tarjeta SD {1}
-1213|Almacenamiento de Orion
+1213|Almacenamiento de Osiris
 1214|Elegir una carpeta…
 1215|Almacenamiento del teléfono: 
 1216|Unidad C: 
-1217|Almacenamiento de Orion: 
+1217|Almacenamiento de Osiris: 
 1226|Unidad USB
 1227|Tarjeta SD
 1228|Almacenamiento externo
@@ -1125,15 +1125,15 @@
 1230|Descargas
 1231|Verificado: los {1} archivos son correctos
 1232|Verificado: {1} de {2} archivos corregidos ({3})
-1233|Detenido. Abre Orion de nuevo para continuar.
-1234|Comprobando lo que Orion necesita
+1233|Detenido. Abre Osiris de nuevo para continuar.
+1234|Comprobando lo que Osiris necesita
 1235|Descargando paquetes
 1236|Comprobando las descargas
 1237|Configurando
-1238|Orion está listo
-1239|Todo está en su lugar. Abre Orion para continuar.
-1240|Orion no pudo prepararse
-1241|Preparando Orion
+1238|Osiris está listo
+1239|Todo está en su lugar. Abre Osiris para continuar.
+1240|Osiris no pudo prepararse
+1241|Preparando Osiris
 1242|Convertir texturas en un hilo propio
 1243|Desactívalo para convertir en el hilo que lo pide; más lento, para un bloqueo durante la carga
 1244|Creación segura de dispositivo
@@ -1146,7 +1146,7 @@
 1251|Siempre lo hace el wrapper, incluso donde el controlador los tiene
 1252|Convertir texturas una por una
 1253|Más lento; para un juego cuyas texturas salen mal o se cuelgan
-1254|Hecho para teléfonos Mali; el que Orion prueba
+1254|Hecho para teléfonos Mali; el que Osiris prueba
 1255|Emulación de estado dinámico
 1256|Para controladores cuyo estado dinámico está mal, que usan DXVK 2.7 y posteriores
 1257|Enteros de 64 bits en shaders
@@ -1204,10 +1204,10 @@
 1309|Hecho por ti
 1310|Después de jugar
 1311|Antes de una restauración
-1312|Puede que Orion aún no pueda usar el almacenamiento del teléfono.
+1312|Puede que Osiris aún no pueda usar el almacenamiento del teléfono.
 1313|La copia falló.
 1318|Mantiene vivo un juego en ejecución
-1319|Orion Emu está en ejecución; no cierres ni deslices esta notificación
+1319|Osiris Emu está en ejecución; no cierres ni deslices esta notificación
 1322|: es poco probable que el juego en línea funcione aquí. Los modos sin conexión del juego suelen funcionar.
 1323|Invitación enviada
 1324|Estado cambiado
@@ -1225,7 +1225,7 @@
 1336|Tú ves a tus amigos; ellos te ven desconectado
 1337|Logro
 1338|Este contenedor ya tiene su propio Steam en Program Files. Mueve el juego a otro contenedor.
-1339|Orion en {1}
+1339|Osiris en {1}
 1340|el inicio de sesión guardado debe renovarse
 1341|este inicio de sesión no se puede entregar
 1342|esta no es una cuenta de usuario de Steam
@@ -1252,7 +1252,7 @@
 1363|No terminó. {1}
 1364|Steam no indica ninguna carpeta para este juego
 1365|se cerró la sesión durante la descarga
-1366|Instalado, pero Orion no encontró ningún programa para iniciar en la carpeta del juego. Añádelo con Añadir juego.
+1366|Instalado, pero Osiris no encontró ningún programa para iniciar en la carpeta del juego. Añádelo con Añadir juego.
 1367|Ahora en 
 1368|Actualizado
 1369|la versión predeterminada
@@ -1298,14 +1298,14 @@
 1447|¿Borrar esta copia de seguridad?
 1448|Copia de seguridad y restauración
 1449|Hacer copia
-1450|Permitir que Orion administre archivos
-1451|Una copia de seguridad se guarda en la carpeta de Orion, que permanece cuando se desinstala Orion
-1452|Tu biblioteca, los ajustes de los contenedores, los de Orion y los controles
+1450|Permitir que Osiris administre archivos
+1451|Una copia de seguridad se guarda en la carpeta de Osiris, que permanece cuando se desinstala Osiris
+1452|Tu biblioteca, los ajustes de los contenedores, los de Osiris y los controles
 1453|Guardada {1}
 1454|No se pudo guardar la copia de seguridad
 1455|Copias de seguridad
-1456|Aún no hay copias. Haz una ahora y Orion conserva las últimas cinco en {1}.
-1457|Orion busca copias de seguridad en {1}.
+1456|Aún no hay copias. Haz una ahora y Osiris conserva las últimas cinco en {1}.
+1457|Osiris busca copias de seguridad en {1}.
 1458|No legible
 1460|No se pudo llegar a la nube de {1}.
 1461|1 archivo de partida
@@ -1340,7 +1340,7 @@
 1492|Distinta en cada lado
 1493|Borrada en este teléfono
 1494|Borrada de la nube de {1}
-1495|Orion no sabe adónde va esto
+1495|Osiris no sabe adónde va esto
 1496|Comprobado ahora mismo
 1497|Recibiendo {1} de {2}…
 1498|Recibiendo de {1}: {2} de {3}…
@@ -1371,11 +1371,11 @@
 1523|Mostrar solo estos juegos
 1524|Tipos
 1525|Componentes
-1526|Lo que trae Orion y lo que añades
+1526|Lo que trae Osiris y lo que añades
 1527|Añadiéndose
 1528|Añadidos por ti
 1529|Quitar {1}
-1530|Viene con Orion
+1530|Viene con Osiris
 1531|Descargar de
 1532|Añadir desde un archivo
 1533|Un paquete .wcp. Añade solo paquetes en los que confíes.
@@ -1462,7 +1462,7 @@
 1618|Reintentar
 1619|Editar los controles
 1620|Exportar
-1621|A la carpeta de Orion
+1621|A la carpeta de Osiris
 1622|Mandos
 1623|No hay ningún mando conectado
 1624|Conecta uno para elegir qué hacen sus botones en este diseño
@@ -1485,7 +1485,7 @@
 1642|A
 1645|No hay espacio suficiente.
 1646|Los archivos se copian y se comprueban primero, y solo después se borran de donde están ahora.
-1647|La unidad C es el almacenamiento propio de Orion: quitar Orion quita el juego.
+1647|La unidad C es el almacenamiento propio de Osiris: quitar Osiris quita el juego.
 1650|Moviendo de vuelta
 1651|Moviendo a {1}
 1652|Quitando la copia antigua…
@@ -1541,15 +1541,15 @@
 1707|La descarga lo necesita.
 1708|Descargando {1} ({2} de {3})
 1709|Actualizado 
-1711|Esta versión de Orion no sabe dónde buscar
-1712|Buscando un Orion más nuevo…
-1713|Orion está al día
-1715|Permite que Orion instale actualizaciones e inténtalo de nuevo
+1711|Esta versión de Osiris no sabe dónde buscar
+1712|Buscando un Osiris más nuevo…
+1713|Osiris está al día
+1715|Permite que Osiris instale actualizaciones e inténtalo de nuevo
 1716|Descargando {1}%
 1717|Instalando…
 1718|Esperando a que confirmes la instalación
 1719|Elige primero un Wine o Proton
-1720|Ese juego ya no está en Orion
+1720|Ese juego ya no está en Osiris
 1721|Escrito en {1}
 1722|Borrando la caché…
 1723|Sin conexión a internet. {1}
@@ -1574,7 +1574,7 @@
 1745|Nuevo: {1}
 1746|Usarlo
 1747|Usa {1}
-1748|Orion crea uno la primera vez
+1748|Osiris crea uno la primera vez
 1749|Nuevo contenedor…
 1750|Un entorno Wine separado para juegos que necesitan el suyo propio
 1751|Encontrar el juego
@@ -1584,7 +1584,7 @@
 1755|Pega un enlace de YouTube
 1756|Usar
 1757|Un video en este teléfono
-1758|Elección de Orion en la tienda
+1758|Elección de Osiris en la tienda
 1759|Sin tráiler
 1760|Los videos de la tienda necesitan internet. Un video en este teléfono funciona sin ella.
 1761|La tienda no lista videos, o no se pudo llegar a ella.
@@ -1594,9 +1594,9 @@
 1765|¿Olvidar los ajustes de este juego?
 1766|Olvidar
 1767|{1} vuelve a lo que tenga su contenedor. Su resolución propia, Direct3D y otros valores se pierden.
-1768|DXML necesita el wrapper de Orion
-1769|Este juego usa el wrapper {1}. DXML solo corre en el wrapper propio de Orion, con passthrough activado, así que no se puede elegir ahora.
-1770|Para usar DXML, elige primero el wrapper de Orion en Controlador > Wrapper.
+1768|DXML necesita el wrapper de Osiris
+1769|Este juego usa el wrapper {1}. DXML solo corre en el wrapper propio de Osiris, con passthrough activado, así que no se puede elegir ahora.
+1770|Para usar DXML, elige primero el wrapper de Osiris en Controlador > Wrapper.
 1771|DXML está en una etapa temprana
 1772|Usar DXML
 1773|DXML está en una etapa muy temprana y aún no está terminado. Espera errores, fallos de renderizado, cierres inesperados y funciones faltantes.
@@ -1614,23 +1614,23 @@
 1789|¿Ayudar a corregir fallos?
 1790|No, gracias
 1791|Enviar informes
-1792|Orion o un juego acaba de detenerse inesperadamente. ¿Puede Orion enviar un pequeño informe de fallo a sus desarrolladores, ahora y cuando vuelva a ocurrir?
+1792|Osiris o un juego acaba de detenerse inesperadamente. ¿Puede Osiris enviar un pequeño informe de fallo a sus desarrolladores, ahora y cuando vuelva a ocurrir?
 1793|Puedes cambiar esto en Configuración, en Privacidad y seguridad, y leer allí el informe antes de que se envíe.
 1794|Informes de fallos
 1795|Enviar informes de fallos
 1796|Solo después de que algo se detenga inesperadamente
 1797|Incluir los registros de esa ejecución
-1798|Las últimas líneas que imprimieron un juego y Orion. Sin ellas, un informe solo tiene el rastro y las versiones
+1798|Las últimas líneas que imprimieron un juego y Osiris. Sin ellas, un informe solo tiene el rastro y las versiones
 1801|No se ha enviado nada
 1802|Borrar los pendientes
 1803|Enviar ahora
 1804|Deteniendo…
-1805|Puedes cerrar esto. La descarga continúa, y Orion te avisa cuando esté listo.
+1805|Puedes cerrar esto. La descarga continúa, y Osiris te avisa cuando esté listo.
 1806|Verificar
 1807|Esperar
 1808|Reinstalar {1}
 1809|Añadir {1}
-1810|Orion descarga cada uno del servidor de quienes lo hacen y lo verifica, luego lo instala dentro de este contenedor con una sesión breve que se cierra sola.
+1810|Osiris descarga cada uno del servidor de quienes lo hacen y lo verifica, luego lo instala dentro de este contenedor con una sesión breve que se cierra sola.
 1811|Añadido, y todos sus archivos están
 1812|Incompleto: {1}
 1813|Añadido. {1}
@@ -1639,9 +1639,9 @@
 1816|Añadir runtimes
 1817|Visual C++, PhysX, OpenAL, Wine Mono y Wine Gecko, de los servidores de sus propios creadores
 1818|Copia hecha de {1}
-1819|{1} en el almacenamiento de Orion y en el del teléfono
-1820|{1} en el almacenamiento de Orion. No se hizo la segunda copia en el almacenamiento del teléfono: {2}
-1821|{1} en el almacenamiento de Orion
+1819|{1} en el almacenamiento de Osiris y en el del teléfono
+1820|{1} en el almacenamiento de Osiris. No se hizo la segunda copia en el almacenamiento del teléfono: {2}
+1821|{1} en el almacenamiento de Osiris
 1822|Se importó una copia de {1}. Tócala abajo para restaurarla.
 1823|Se guardó la copia en el archivo que elegiste
 1824|Restaurando…
@@ -1655,11 +1655,11 @@
 1832|Unidad C:
 1833|Carpeta de partidas de Steam
 1834|Dónde guardar las copias
-1835|Almacenamiento de Orion y del teléfono
-1836|Solo el almacenamiento de Orion
-1837|Almacenamiento de Orion y una carpeta que elija
-1838|Recomendado. La segunda copia, en Orion › Copias de partidas en el teléfono, permanece cuando se quita Orion
-1839|Las copias se pierden si se quita Orion
+1835|Almacenamiento de Osiris y del teléfono
+1836|Solo el almacenamiento de Osiris
+1837|Almacenamiento de Osiris y una carpeta que elija
+1838|Recomendado. La segunda copia, en Osiris › Copias de partidas en el teléfono, permanece cuando se quita Osiris
+1839|Las copias se pierden si se quita Osiris
 1840|La segunda copia va a una carpeta que elijas; puedes copiarla o sincronizarla
 1842|Qué se copia
 1843|Demasiado para una copia de partidas
@@ -1667,17 +1667,17 @@
 1845|Dejar de copiar {1}
 1846|Archivos que el juego acaba de escribir: toca uno para copiarlo
 1847|Copiar esto
-1848|Cómo funciona:\n1. Juega y guarda una vez. Orion lista aquí los archivos que escribió.\n2. Toca + junto a ellos y luego Copiar ahora.\n3. ¿Teléfono nuevo u Orion reinstalado? Usa Importar una copia y luego toca la copia para restaurarla.
+1848|Cómo funciona:\n1. Juega y guarda una vez. Osiris lista aquí los archivos que escribió.\n2. Toca + junto a ellos y luego Copiar ahora.\n3. ¿Teléfono nuevo u Osiris reinstalado? Usa Importar una copia y luego toca la copia para restaurarla.
 1849|No se vio nada nuevo desde el último inicio. Toca Elegir qué copiar y selecciona las carpetas de partidas del juego, o juega, guarda y vuelve. ¿Ya tienes un archivo de copia? Impórtalo.
 1850|Opciones
 1851|Copiar después de jugar
 1852|Una copia después de cada juego que cambió estos lugares; se conservan las últimas 10
 1853|Guardar las copias en
-1854|Solo Orion
-1855|Orion y una carpeta
-1856|Orion y teléfono
-1857|Las copias se pierden si se quita Orion. Toca para guardar una segunda copia también en el almacenamiento del teléfono
-1858|Toca para permitir que Orion use el almacenamiento del teléfono para la segunda copia
+1854|Solo Osiris
+1855|Osiris y una carpeta
+1856|Osiris y teléfono
+1857|Las copias se pierden si se quita Osiris. Toca para guardar una segunda copia también en el almacenamiento del teléfono
+1858|Toca para permitir que Osiris use el almacenamiento del teléfono para la segunda copia
 1859|Se guarda una segunda copia en {1}
 1860|Copiar ahora
 1861|Importar una copia
@@ -1736,7 +1736,7 @@
 2058|{1?# espera tu respuesta|# esperan tu respuesta}
 2059|Encontrados en este teléfono: {1}
 1926|Logro oculto
-1927|Esta tienda no tiene logros que Orion pueda leer.
+1927|Esta tienda no tiene logros que Osiris pueda leer.
 1928|No se pudo preguntar a {1}.
 1929|Preguntando a {1}…
 1930|Esto es lo que el teléfono leyó de {1} por última vez.
@@ -1764,7 +1764,7 @@
 1954|Actualizar archivos del sistema
 1956|Al día
 1957|Actualizar solo los archivos del sistema
-1958|De lo contrario, Orion pregunta primero. Los grandes esperan al Wi-Fi.
+1958|De lo contrario, Osiris pregunta primero. Los grandes esperan al Wi-Fi.
 1959|Deshacer para {1}
 1960|De vuelta de {1} a {2}
 1961|Usar {1}
@@ -1773,11 +1773,11 @@
 1965|Todo al día
 1966|Código de versión {1}
 1967|De otras fuentes
-1968|Aquí solo se siguen los paquetes que vinieron de Orion. Uno de otra fuente se actualiza en Componentes.
+1968|Aquí solo se siguen los paquetes que vinieron de Osiris. Uno de otra fuente se actualiza en Componentes.
 1969|¿Usar {1}?
 1970|Cambiar
 1973|Se queda como está: tus partidas y carpetas de usuario, juegos instalados, registro, enlaces de unidades y ajustes, y cada carpeta de juego que añadiste.
-1974|Cambia: los archivos y bibliotecas de Windows de la nueva versión reemplazan los archivos del sistema del contenedor, y en el próximo inicio se vuelven a configurar el wrapper gráfico y los componentes de Windows. Orion guarda una copia del registro anterior. Un contenedor actualizado así puede no iniciar bien de nuevo en la versión anterior, así que prueba un juego antes de confiar en él.
+1974|Cambia: los archivos y bibliotecas de Windows de la nueva versión reemplazan los archivos del sistema del contenedor, y en el próximo inicio se vuelven a configurar el wrapper gráfico y los componentes de Windows. Osiris guarda una copia del registro anterior. Un contenedor actualizado así puede no iniciar bien de nuevo en la versión anterior, así que prueba un juego antes de confiar en él.
 1975|Después podrás deshacerlo desde aquí: se devuelven el registro y los archivos anteriores.
 1976|Quitar también la versión anterior
 1977|Libera {1}. Después no hay vuelta atrás.
@@ -1794,7 +1794,7 @@
 1998|Contiene {1}.
 2000|Volver a {1}
 2001|No se pudo mover {1}: {2}
-2002|{1} descargado. Abre Orion para instalar.
+2002|{1} descargado. Abre Osiris para instalar.
 2003|Versión {1}. {2}
 2004|Steam rechazó el inicio de sesión{1}.
 2007|¿Mover a {1}?
@@ -1805,7 +1805,7 @@
 2015|{1} por actualizar, {2}
 2016|{1} · {2}. Las partidas guardadas dentro también se van.
 2017|{1}, {2}. Pueden mostrar nombres de archivos; mira antes de compartir uno.
-2018|Borrado de la carpeta de Orion: {1}. Los juegos y las partidas no se tocan.
+2018|Borrado de la carpeta de Osiris: {1}. Los juegos y las partidas no se tocan.
 2019|1 archivo de registro
 2020|{1?# archivo de registro|# archivos de registro}
 2021|1 contenedor
@@ -1830,11 +1830,11 @@
 2062|El contenedor {1} vuelve de {2} a {3}, aplicado en el próximo inicio.
 2063|{1} correrán en la versión más nueva, aplicado en el próximo inicio.
 2038|Visto desde cerca de {1}, según la zona horaria del teléfono. Las posiciones, el brillo, el color y la inclinación son los del catálogo Hipparcos para este minuto. La figura se coloca alta en la pantalla para dejar libres las palabras, y las líneas son solo la forma habitual de unirla.
-2039|Orion guarda solo el token de inicio de sesión de Steam, atado a este teléfono, y nunca tu contraseña. Los juegos se descargan de Steam y los inicia el cliente propio de Valve con tus licencias. Orion no está hecho ni respaldado por Valve.
+2039|Osiris guarda solo el token de inicio de sesión de Steam, atado a este teléfono, y nunca tu contraseña. Los juegos se descargan de Steam y los inicia el cliente propio de Valve con tus licencias. Osiris no está hecho ni respaldado por Valve.
 2040|El juego se instaló antes de que esto empezara. Conservar los archivos permite que una instalación posterior lo arregle. Borrar quita el juego entero y su tarjeta, incluidas las partidas guardadas en su carpeta.
 2041|Restaurar añade lo que falta y no cambia nada de lo que existe. Los contenedores se hacen de nuevo con el Wine actual y sus ajustes guardados (las versiones de los componentes no se restauran). Los juegos vuelven cuando sus archivos siguen en el teléfono.
 2042|{1} de este teléfono se pondrán en la nube de tu cuenta de {2}, de donde las reciben tus otros equipos. Lo que la nube guarda ahora se copia primero a este teléfono.
-2043|La unidad C es el almacenamiento propio de Orion: quitar Orion o este contenedor quita el juego. Un juego configurado por un instalador puede no iniciar desde un lugar nuevo; puedes moverlo de vuelta.
+2043|La unidad C es el almacenamiento propio de Osiris: quitar Osiris o este contenedor quita el juego. Un juego configurado por un instalador puede no iniciar desde un lugar nuevo; puedes moverlo de vuelta.
 2044|Se quitó la tarjeta SD o la unidad USB que guarda {1}, así que el juego tuvo que detenerse.
 2045|Se quitó la tarjeta SD o la unidad USB que guarda este juego, así que el juego tuvo que detenerse.
 2046|{1} ya no están en el teléfono
@@ -1853,11 +1853,11 @@
 2076|Esperando los fotogramas del juego
 2078|Esta sesión
 2082|Preajustes de {1}
-2083|Carpeta de Orion
+2083|Carpeta de Osiris
 2084|Dónde se escriben las exportaciones y los registros
 2085|Canales habituales
 2087|Verificado
-2091|Privado de Orion y se elimina con él
+2091|Privado de Osiris y se elimina con él
 2092|Aspecto del HUD de DXML
 2093|Compilar shaders en segundo plano
 2094|Menos tirones; las cosas pueden aparecer un instante después
@@ -1870,48 +1870,48 @@
 2101|Un color
 2102|Elegir una imagen
 2103|Epic no lista este juego para tu cuenta.
-2104|La respuesta de Epic sobre este juego no fue lo que Orion espera.
+2104|La respuesta de Epic sobre este juego no fue lo que Osiris espera.
 2105|no hay espacio para recordar las partidas guardadas
 2106|La cuenta de Epic o el nombre del juego parece incorrecto.
-2107|Estas partidas guardadas son más grandes de lo que Orion maneja ({1} MB).
+2107|Estas partidas guardadas son más grandes de lo que Osiris maneja ({1} MB).
 2108|Epic no dio una dirección para una parte de la partida guardada.
 2109|Una parte de la partida guardada de Epic estaba dañada.
-2110|La partida guardada de Epic no fue lo que Orion espera.
+2110|La partida guardada de Epic no fue lo que Osiris espera.
 2111|«{1}» de Epic estaba dañado.
 2112|no hay espacio para la partida guardada
 2113|No se pudo escribir {1}
 2114|no hay espacio para una copia de la nube
 2115|{1} es demasiado grande para ser un archivo de partida guardada
-2116|Estas partidas guardadas son más grandes de lo que Orion envía ({1} MB).
+2116|Estas partidas guardadas son más grandes de lo que Osiris envía ({1} MB).
 2117|Epic no indicó adónde enviar la partida guardada.
 2118|Solo la nube de Epic
-2119|no es una dirección a la que Orion envíe
+2119|no es una dirección a la que Osiris envíe
 2120|No se pudieron comprobar las partidas en la nube de Epic: {1}. Para jugar de todos modos, desactiva la sincronización automática en Partidas en la nube.
 2121|Epic no guarda partidas en la nube para este juego.
-2122|Orion no sabe dónde guarda este juego sus partidas en el teléfono.
+2122|Osiris no sabe dónde guarda este juego sus partidas en el teléfono.
 2123|Una parte de Epic no era un archivo de fragmento
 2124|Una parte de Epic está en un formato más nuevo
 2125|Una parte de Epic tenía un encabezado incorrecto
-2126|Los archivos de este juego están cifrados por Epic (descarga anticipada). Orion no puede leerlos.
+2126|Los archivos de este juego están cifrados por Epic (descarga anticipada). Osiris no puede leerlos.
 2127|Una parte de Epic tenía un tamaño incorrecto
 2128|Una parte de Epic se descomprimió en más de lo debido
 2129|Una parte de Epic se descomprimió con un tamaño incorrecto
-2130|La respuesta de Epic sobre la descarga de este juego no fue lo que Orion espera.
+2130|La respuesta de Epic sobre la descarga de este juego no fue lo que Osiris espera.
 2131|Epic no ofrece ahora una descarga de este juego para Windows.
 2132|Espacio insuficiente: el juego necesita {1} y hay {2} libres.
 2133|Epic no indica un programa para este juego. Su carpeta es {1}: añade el programa desde allí.
 2134|El programa del juego ({1}) no está entre sus archivos.
 2135|Un archivo descargado no coincidió con la suma de comprobación de Epic: {1}
 2136|No se pudo colocar {1}
-2137|Una parte del juego tiene un nombre que Orion no descargará
+2137|Una parte del juego tiene un nombre que Osiris no descargará
 2138|Una parte descargada no coincidió con la suma de comprobación de Epic
 2139|No se pudo obtener una parte del juego
-2140|La lista de archivos de Epic contiene una ruta que Orion no escribirá: {1}
+2140|La lista de archivos de Epic contiene una ruta que Osiris no escribirá: {1}
 2141|La lista de archivos de Epic nombra un archivo dos veces: {1}
-2142|La biblioteca de Epic no fue lo que Orion espera
-2143|Esta compilación del juego está cifrada por Epic (descarga anticipada). Orion no puede leerla.
-2144|Epic describe este juego en un formato más nuevo del que lee esta versión de Orion.
-2145|La respuesta de Epic no fue lo que Orion espera
+2142|La biblioteca de Epic no fue lo que Osiris espera
+2143|Esta compilación del juego está cifrada por Epic (descarga anticipada). Osiris no puede leerla.
+2144|Epic describe este juego en un formato más nuevo del que lee esta versión de Osiris.
+2145|La respuesta de Epic no fue lo que Osiris espera
 2146|La respuesta de Epic es más grande de lo esperado
 2147|Inicia sesión en Epic de nuevo.
 2148|La respuesta de GOG es más grande de lo esperado
@@ -1919,49 +1919,49 @@
 2150|Solo la nube de GOG
 2151|No se pudieron comprobar las partidas en la nube de GOG: {1}. Para jugar de todos modos, desactiva la sincronización automática en Partidas en la nube.
 2152|GOG no guarda partidas en la nube para este juego.
-2153|La lista de archivos de GOG no fue lo que Orion espera.
-2154|La descarga de este juego usa una parte que Orion aún no lee.
-2155|Un archivo de la descarga de este juego tiene un nombre que Orion no escribirá.
-2156|El enlace de descarga de GOG no fue lo que Orion espera.
-2157|La lista de compilaciones de GOG no fue lo que Orion espera.
-2158|La entrada de compilación de GOG no fue lo que Orion espera.
-2159|La lista de lo que posee la cuenta, de GOG, no fue lo que Orion espera.
-2160|El manifiesto de compilación de GOG no fue lo que Orion espera.
+2153|La lista de archivos de GOG no fue lo que Osiris espera.
+2154|La descarga de este juego usa una parte que Osiris aún no lee.
+2155|Un archivo de la descarga de este juego tiene un nombre que Osiris no escribirá.
+2156|El enlace de descarga de GOG no fue lo que Osiris espera.
+2157|La lista de compilaciones de GOG no fue lo que Osiris espera.
+2158|La entrada de compilación de GOG no fue lo que Osiris espera.
+2159|La lista de lo que posee la cuenta, de GOG, no fue lo que Osiris espera.
+2160|El manifiesto de compilación de GOG no fue lo que Osiris espera.
 2161|Los archivos del juego no indican un programa que iniciar. Su carpeta es {1}: añade el programa desde allí.
 2162|GOG no da a este juego una identidad en la nube, así que no tiene partidas en la nube ni logros.
 2163|Un archivo descargado no coincidió con la suma de comprobación de GOG: {1}
 2164|Una parte descargada no coincidió con la suma de comprobación de GOG
 2165|Una parte descomprimida no coincidió con la suma de comprobación de GOG
 2166|Una parte se descomprimió con un tamaño incorrecto
-2167|La lista de GOG no fue lo que Orion espera
-2168|La respuesta de GOG no fue lo que Orion espera
+2167|La lista de GOG no fue lo que Osiris espera
+2168|La respuesta de GOG no fue lo que Osiris espera
 2169|Inicia sesión en GOG de nuevo.
 2170|La actualización no se descargó
-2171|No se puede escribir en la carpeta de Orion. Permite que Orion administre archivos en los ajustes.
-2172|Esta copia de seguridad es de una versión más nueva de Orion
-2173|La copia de seguridad contiene un nombre que Orion no usará
+2171|No se puede escribir en la carpeta de Osiris. Permite que Osiris administre archivos en los ajustes.
+2172|Esta copia de seguridad es de una versión más nueva de Osiris
+2173|La copia de seguridad contiene un nombre que Osiris no usará
 2174|La copia de seguridad contiene demasiados archivos
-2175|La copia de seguridad es más grande de lo que Orion espera
-2176|Esto no es una copia de seguridad de Orion
+2175|La copia de seguridad es más grande de lo que Osiris espera
+2176|Esto no es una copia de seguridad de Osiris
 2177|no hay ninguna letra de unidad libre
 2178|No hay suficiente espacio libre
 2179|El servidor está ocupado
 2180|La descarga tuvo que empezar de nuevo
 2181|El servidor respondió {1}
-2182|Este no es el archivo que Orion esperaba
+2182|Este no es el archivo que Osiris esperaba
 2183|El archivo es más grande de lo que debería
 2184|El archivo es mucho más grande de lo que debería
 2185|La descarga se cortó
-2186|Este no es el archivo que Orion esperaba, así que no se usó
+2186|Este no es el archivo que Osiris esperaba, así que no se usó
 2187|No se pudo guardar el archivo
-2188|El servidor envió a Orion a una dirección que no es segura
+2188|El servidor envió a Osiris a una dirección que no es segura
 2189|El servidor no dio una dirección
-2190|El servidor hizo dar vueltas a Orion
+2190|El servidor hizo dar vueltas a Osiris
 2191|No hay dirección desde la que descargar
 2192|El juego ya no está en la biblioteca
 2193|El juego cambió mientras tanto
 2194|No hay suficiente espacio
-2195|Orion no puede escribir en {1}
+2195|Osiris no puede escribir en {1}
 2196|No se pudo colocar la copia
 2197|El programa no llegó
 2198|No se pudo apartar el lugar antiguo del juego
@@ -1983,13 +1983,13 @@
 2214|No se puede leer el archivo
 2215|Eso no es un diseño táctil
 2216|ID de juego no válido
-2217|La lista de descargas está firmada con una clave que este Orion no conoce
+2217|La lista de descargas está firmada con una clave que este Osiris no conoce
 2218|La lista de descargas no está bien firmada, así que no se usó
 2219|No se pudo leer la lista de descargas
-2220|La lista de descargas no está en un formato que este Orion entienda
+2220|La lista de descargas no está en un formato que este Osiris entienda
 2221|La lista de descargas es más antigua que otra ya vista, así que no se usó
 2222|La lista de descargas está desactualizada
-2223|Esta versión de Orion no sabe desde dónde descargar
+2223|Esta versión de Osiris no sabe desde dónde descargar
 2224|No se pudo guardar la lista de descargas
 2225|Hay que descargar {1} antes de que este juego pueda iniciarse, y el teléfono no tiene conexión a internet. Conéctate a internet e inténtalo de nuevo, o elige otra versión en los ajustes del juego.
 2226|{1} aún no está en este teléfono y no se pudo descargar: {2}
@@ -2003,21 +2003,21 @@
 2234|Eso no es un paquete de controlador, o el controlador ya está instalado
 2235|Eso no es un preajuste de {1}
 2237|La descarga se detuvo antes de tiempo
-2238|{1} no es el archivo que Orion esperaba, así que no se usó
+2238|{1} no es el archivo que Osiris esperaba, así que no se usó
 2239|{1} no está en {2}
 2240|Un archivo a medio escribir es más corto de lo que dice su nota
 2241|No queda espacio
 2242|Sistema de archivos de solo lectura
-2243|Orion no encontró lo que necesita descargar
-2244|Los archivos del sistema en línea no son para esta versión de Orion. Actualiza Orion y vuelve a intentarlo
-2245|Orion necesita unos {1} libres en el teléfono
+2243|Osiris no encontró lo que necesita descargar
+2244|Los archivos del sistema en línea no son para esta versión de Osiris. Actualiza Osiris y vuelve a intentarlo
+2245|Osiris necesita unos {1} libres en el teléfono
 2246|Un archivo descargado no pasó la comprobación. Inténtalo de nuevo
 2247|No se pudieron descomprimir los archivos del sistema. Comprueba que el teléfono tenga unos gigabytes libres
 2248|El wrapper {1} no está en este teléfono
 2249|{1} no está en el archivo del wrapper {2}
 2250|No se pudo colocar el wrapper {1}
 2251|No se puede leer esta copia de seguridad.
-2252|Orion no sabe a dónde pertenece {1} ahora.
+2252|Osiris no sabe a dónde pertenece {1} ahora.
 2253|Esta copia de seguridad nombra un archivo fuera de su carpeta.
 2254|No se puede crear {1}.
 2255|{1} contiene demasiado para una copia de seguridad de partidas. Elige las carpetas donde están las partidas.
@@ -2029,7 +2029,7 @@
 2261|No se puede crear la carpeta {1}.
 2262|No se puede terminar la copia.
 2263|Ese archivo es demasiado grande para ser una copia de seguridad de partidas.
-2264|Ese archivo no es una copia de seguridad de partidas hecha por Orion.
+2264|Ese archivo no es una copia de seguridad de partidas hecha por Osiris.
 2265|No se pudo añadir la copia de seguridad.
 2266|No se pudo eliminar la copia de seguridad.
 2267|No se pudo entregar la solicitud
@@ -2048,16 +2048,16 @@
 2280|El servidor de Valve respondió {1}
 2281|El archivo de Valve es más grande de lo esperado
 2282|no hay espacio para el registro del cliente
-2283|Steam mantiene {1} cifrado; Orion no puede obtenerlo
+2283|Steam mantiene {1} cifrado; Osiris no puede obtenerlo
 2284|Steam no dio una dirección segura para {1}
 2285|El servidor de archivos de Steam respondió {1}
 2286|{1} no llegó como Steam lo describió
 2287|Un archivo de la nube es demasiado grande
 2288|Llegó un archivo vacío de Steam
-2289|Steam quiere {1} cifrado; Orion no puede enviarlo
+2289|Steam quiere {1} cifrado; Osiris no puede enviarlo
 2290|Steam no aceptó {1}
 2291|Inicia sesión en Steam primero.
-2292|Orion no tiene información sobre este juego. Abre la página de Steam una vez.
+2292|Osiris no tiene información sobre este juego. Abre la página de Steam una vez.
 2293|Steam no respondió a tiempo
 2294|información de la app ilegible
 2295|este nombre de cuenta no se puede entregar
@@ -2092,7 +2092,7 @@
 2324|Steam no respondió
 2325|El inicio de sesión caducó. Inicia sesión de nuevo.
 2326|Steam no ofreció ninguna forma de confirmar este inicio de sesión.
-2327|Steam pide una confirmación que Orion no tiene. Inicia sesión con un código.
+2327|Steam pide una confirmación que Osiris no tiene. Inicia sesión con un código.
 2328|La respuesta de Steam no incluía ninguna cuenta
 2329|Steam no dijo quién tiene la sesión iniciada
 2330|Steam no dio los logros de este juego ({1}).
@@ -2108,7 +2108,7 @@
 2340|Guardando el archivo…
 2341|No se pudo escribir ese archivo.
 2342|Almacenamiento del teléfono › 
-2343|Almacenamiento de Orion › 
+2343|Almacenamiento de Osiris › 
 2344|Comprobado {1}
 2345|Juego {1} FPS  →  mostrado {2} FPS  ({3}×, {4} ms por fotograma)
 2346|Juego {1} FPS: no está generando (demasiado lento, demasiado rápido o en pausa)

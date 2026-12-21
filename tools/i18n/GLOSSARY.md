@@ -1,7 +1,7 @@
-# Orion translation glossary
+# Osiris translation glossary
 
 Written for people who play, not for engineers. Words that name a program or a setting in the world of Wine and Windows games
-stay in Latin letters in every language: Orion, Wine, Proton, Box64, FEX, Vulkan, DXVK, DXML, VKD3D, Turnip, Mali, Adreno,
+stay in Latin letters in every language: Osiris, Wine, Proton, Box64, FEX, Vulkan, DXVK, DXML, VKD3D, Turnip, Mali, Adreno,
 Steam, Epic, GOG, FPS, HUD, VRAM, GPU, CPU, USB, SD, OpenGL, Windows, Android. Environment variable names are never touched.
 
 | English | Русский | Deutsch | 简体中文 | 日本語 | العربية | فارسی |

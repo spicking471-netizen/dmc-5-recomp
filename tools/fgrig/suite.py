@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Runs the Orion FG lab on every scene and mode and prints one table.
+"""Runs the Osiris FG lab on every scene and mode and prints one table.
 
     python -I suite.py <fgrig.exe> <scene.spv> <out json> [--ref <earlier frames dir>] [--quick] [--half] [--no-sync2]
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publishes Orion's system packs and the signed list of them (the manifest) to Cloudflare R2.
+"""Publishes Osiris's system packs and the signed list of them (the manifest) to Cloudflare R2.
 
     python -I publish.py --channel dev --base-url <https://.../base-path> --key <signing key.pem> --key-name dev [--upload]
 
@@ -8,7 +8,7 @@ What it does:
   2. works out each one's sha256, size and unpacked size (cached in packs/.cache.json, so a rerun is quick),
   3. with --upload, puts each pack in its R2 bucket under a name that holds its hash, so that a published name never
      changes its content and servers may keep it for ever,
-  4. writes the manifest, signs it (orion_manifest.py) and with --upload puts it in the app bucket.
+  4. writes the manifest, signs it (osiris_manifest.py) and with --upload puts it in the app bucket.
 
 --base-url is where the buckets are served from: <base-url>/<bucket>/<object>, with bucket one of app, base, ms.
 For tests it holds a secret; it is never printed. Needs wrangler (logged in) and the python zstandard module.
@@ -190,7 +190,7 @@ def main():
                     print("uploading", tag)
                     # the release is made once; a rerun finds it there
                     subprocess.run([gh, "release", "create", release, "--repo", repo, "--title", release,
-                                    "--notes", "System packs of Orion, level %d" % config["level"]], capture_output=True)
+                                    "--notes", "System packs of Osiris, level %d" % config["level"]], capture_output=True)
                     link = os.path.join(PACKS, rel)
                     sh(gh, "release", "upload", release, "%s#%s" % (link, asset_name(name)), "--repo", repo, "--clobber")
                     uploaded.add(tag)
@@ -271,7 +271,7 @@ def main():
     plain = os.path.join(args.out, args.channel + ".manifest.json")
     signed = os.path.join(args.out, args.channel + ".json")
     json.dump(manifest, open(plain, "w"), indent=1)
-    sh(sys.executable, "-I", os.path.join(HERE, "orion_manifest.py"), "sign", plain, args.key, args.key_name, signed)
+    sh(sys.executable, "-I", os.path.join(HERE, "osiris_manifest.py"), "sign", plain, args.key, args.key_name, signed)
     if args.upload:
         if args.base_url:
             sh(wrangler, "r2", "object", "put", "orion-app/manifest/%s.json" % args.channel, "--file", signed,
@@ -279,7 +279,7 @@ def main():
             print("manifest uploaded: manifest/%s.json (serial %d)" % (args.channel, manifest["serial"]))
         if args.github_repo:
             subprocess.run([gh, "release", "create", release, "--repo", args.github_repo, "--title", release,
-                            "--notes", "System packs of Orion, level %d" % config["level"]], capture_output=True)
+                            "--notes", "System packs of Osiris, level %d" % config["level"]], capture_output=True)
             sh(gh, "release", "upload", release, "%s#%s.json" % (signed, args.channel), "--repo", args.github_repo, "--clobber")
             print("manifest uploaded to GitHub release %s/%s: %s.json (serial %d)" % (args.github_repo, release, args.channel, manifest["serial"]))
             upload_github_repo_manifest(gh, args.github_repo, args.channel, signed, manifest["serial"])

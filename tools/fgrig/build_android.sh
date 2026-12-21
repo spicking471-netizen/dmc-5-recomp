@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the Orion FG test rig for an arm64 Android phone (run it from /data/local/tmp over adb). usage: build_android.sh <out> [shader header dir]
+# Builds the Osiris FG test rig for an arm64 Android phone (run it from /data/local/tmp over adb). usage: build_android.sh <out> [shader header dir]
 ZFG="$(cd "$(dirname "$0")/../../app/src/main/cpp/zerofg" && pwd -W)"
 HERE="$(cd "$(dirname "$0")" && pwd -W)"
 OUT="$1"; SHADERS="${2:-$ZFG/shaders/prebuilt/rc3}"

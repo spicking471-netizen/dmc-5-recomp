@@ -1,4 +1,4 @@
-// Orion FG test rig for the PC: runs the frame generation engine (the same sources and shaders the phone builds) on any Vulkan
+// Osiris FG test rig for the PC: runs the frame generation engine (the same sources and shaders the phone builds) on any Vulkan
 // GPU and scores what it makes against frames that were really rendered.
 //
 // A 60 fps clip is the ground truth. Every K-th frame is "rendered by the game"; the K-1 frames between each pair are made by

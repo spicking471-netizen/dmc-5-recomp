@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright 2026 125hz (adapted from madeira-dock tools/build.sh and bcd-games build/madeira-dock/build.sh)
 # Madeira Converter Exception: see LICENSE-EXCEPTION.md
-# Modified for Orion, 2026-12-05.
+# Modified for Osiris, 2026-12-05.
 #
 # Builds dockhost.exe (x86-64 Windows, run in the container) and its notices into the app's assets.
 # Usage: LLVM_MINGW=<llvm-mingw>/bin bash steamdock/build.sh [--check]
@@ -31,7 +31,7 @@ fi
 section() { printf '\n\n==== %s ====\n\n' "$1"; }
 {
     cat LICENSE
-    printf '\nSource: the steamdock folder of Orion, a modified copy of https://github.com/125hz/madeira-dock (MODIFICATIONS.md).\n'
+    printf '\nSource: the steamdock folder of Osiris, a modified copy of https://github.com/125hz/madeira-dock (MODIFICATIONS.md).\n'
     section 'LICENSE-EXCEPTION.md (Madeira Converter Exception)'
     cat LICENSE-EXCEPTION.md
     section 'LICENSE-BCD.md (additional terms of the changes in patches/)'

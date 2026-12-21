@@ -1,6 +1,6 @@
-# Orion FG lab (PC)
+# Osiris FG lab (PC)
 
-Everything here runs on the PC. Nothing in it runs on a phone; see `docs/framegen/ORION_FG.md` for what was and was not verified.
+Everything here runs on the PC. Nothing in it runs on a phone; see `docs/framegen/OSIRIS_FG.md` for what was and was not verified.
 
 | File | Use |
 |---|---|

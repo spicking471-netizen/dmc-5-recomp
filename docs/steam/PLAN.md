@@ -1,10 +1,10 @@
-# Steam in Orion
+# Steam in Osiris
 
 Goal: full Steam on Snapdragon and MediaTek phones, better than DroidDeck.
 
 ## The route: Valve's own Windows client, hosted without its window
 
-    Orion (Kotlin, app/.../steam): sign-in, owned library, downloads     (JavaSteam, MIT)
+    Osiris (Kotlin, app/.../steam): sign-in, owned library, downloads     (JavaSteam, MIT)
         |  refresh token, handed over once in a file
     dockhost.exe in the container                                        (steamdock/, GPL-3.0-or-later)
         |  loads Valve's steamclient64.dll, fetched from Valve on the phone
@@ -26,7 +26,7 @@ Found on the way and fixed:
 - Control run without `PROTON_DISABLE_LSTEAMCLIENT=1`: `load-client-error=998`. The variable is needed and enough.
 
 Seen later the same day: Portal: First Slice (Direct3D 9 on DXML) plays; delete, stop/continue and verify; a start with no
-network at all; the friends list signing in as Invisible and answering a status change. Orion's own downloader
+network at all; the friends list signing in as Invisible and answering a status change. Osiris's own downloader
 (`SteamFetch`) replaced JavaSteam's.
 
 | Part | Where |
@@ -38,7 +38,7 @@ network at all; the friends list signing in as Invisible and answering a status 
 | Play: an ordinary library card; the container runs the dock; its report is read for errors | `SteamPlay`, `SteamLaunchWatch` |
 | Screens: Settings > Steam and "From Steam" on Add a game | `ui/SteamScreen`, `ui/SteamModel` |
 | Achievements: list per game, banner on unlock; Valve's files are only read | `SteamAchievements`, `AchievementWatch` |
-| Cloud saves: Orion compares, gets and sends them (the client does not); automatic sync is opt-in per game | `CloudFiles`, `SteamCloudSaves`, `ui/CloudScreen` |
+| Cloud saves: Osiris compares, gets and sends them (the client does not); automatic sync is opt-in per game | `CloudFiles`, `SteamCloudSaves`, `ui/CloudScreen` |
 | Offline: dock asked for an offline sign-in when there is no network; the game page says whether it is ready | `SteamOffline` |
 | Friends: off unless a status is chosen; list, invite, join in the in-game menu | `DockFriends`, `FriendsStatus`, `ingame/FriendsPage` |
 
@@ -47,7 +47,7 @@ symbolic link at `C:\Program Files (x86)\Steam`; deleting or duplicating a conta
 
 ## Our Wine
 
-- No change needed: the probe passes on the Wine Orion ships.
+- No change needed: the probe passes on the Wine Osiris ships.
 - A Steam launch sets `PROTON_DISABLE_LSTEAMCLIENT=1`: without it `dlls/ntdll/loader.c` (`import_dll`) rewrites the
   `tier0_s64.dll` / `vstdlib_s64.dll` imports of `steamclient64.dll` to `ntdll.dll`.
 - The `lsteamclient` redirect is already opt-in (`WINE_LSTEAMCLIENT`). Keep `lsteamclient` until the dock works;
@@ -78,7 +78,7 @@ MADEIRA_STEAM_HOST_CLIENT_DIR=C:\SteamTest MADEIRA_STEAM_HOST_LOG=C:\steam-probe
 | Game updates: "update available", offline notices, update from the page | `SteamScreen`, `SteamDownloads` |
 | Save backups for any game | `SaveBackups` |
 | Games left on the phone before a reinstall are taken up again after sign-in | `SteamAdopt` |
-| Orion's own downloader: pause, resume, verify, time left | `SteamFetch` |
+| Osiris's own downloader: pause, resume, verify, time left | `SteamFetch` |
 
 ## Not done
 

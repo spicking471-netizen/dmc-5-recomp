@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compiles one Orion FG compute shader the way the app does and asks malioc what it costs on several Mali cores.
+"""Compiles one Osiris FG compute shader the way the app does and asks malioc what it costs on several Mali cores.
 
     python -I regs.py <shaders dir> <subdir> <file.comp> [-DNAME=V ...] [-S loc=value ...] [--cores Mali-G615,Mali-G57,...]
 

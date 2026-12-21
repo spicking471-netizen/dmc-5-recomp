@@ -38,8 +38,8 @@ test("a report is kept under the day, with a random name and the type", async ()
 
 test("nothing about the sender is in the key or the stored metadata", async () => {
   const e = env();
-  await worker.fetch(post(zip(), { "cf-connecting-ip": "203.0.113.9", "user-agent": "Orion" }), e);
-  assert.doesNotMatch(JSON.stringify(e.kept), /203\.0\.113|Orion/);
+  await worker.fetch(post(zip(), { "cf-connecting-ip": "203.0.113.9", "user-agent": "Osiris" }), e);
+  assert.doesNotMatch(JSON.stringify(e.kept), /203\.0\.113|Osiris/);
 });
 
 test("other paths and methods, types and sizes are turned away", async () => {

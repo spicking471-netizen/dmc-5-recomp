@@ -4,7 +4,7 @@ without the colour grade, on several Mali cores.   python -I audit_gl.py [--core
 The sources are read from shader.hpp the way shader.cpp builds them (withGrade puts '#define GRADED 1' and the grade after #version)."""
 import os, re, subprocess, sys, tempfile
 here = os.path.dirname(os.path.abspath(__file__))
-HPP = os.path.join(here, "..", "..", "app", "src", "main", "cpp", "orion", "renderer", "shader.hpp")
+HPP = os.path.join(here, "..", "..", "app", "src", "main", "cpp", "osiris", "renderer", "shader.hpp")
 MALIOC = os.environ.get("MALIOC", r"D:/Project NOName/Mali-extracted/PFiles64/Arm/Arm Performance Studio 2026.5/mali_offline_compiler/malioc.exe")
 cores = "Mali-G31,Mali-G52,Mali-G57,Mali-G610,Mali-G615,Mali-G720"
 if "--cores" in sys.argv: cores = sys.argv[sys.argv.index("--cores") + 1]

@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Rewrites the app data path built into the bundled archives for the com.orion.emu package.
+"""Rewrites the app data path built into the bundled archives for the com.osiris.emu package.
 
 The rootfs and a few libraries were built with /data/data/com.winlator.cmod/files/imagefs.
-"com.orion.emu" is four characters shorter than "com.winlator.cmod", so inside files the old
-text "com.winlator.cmod/" is replaced by "com.orion.emu/././": the same length (ELF string
+"com.osiris.emu" is four characters shorter than "com.winlator.cmod", so inside files the old
+text "com.winlator.cmod/" is replaced by "com.osiris.emu/././": the same length (ELF string
 tables stay valid) and the same directory. Symbolic link targets are rewritten without padding.
 
 Paths with the older "com.winlator" package are left alone: no build of this app can reach
 that folder, so nothing reads them successfully today.
 
-The app build does not run this: it downloads the finished rootfs from the Orion-Extras
+The app build does not run this: it downloads the finished rootfs from the Osiris-Extras
 releases (app/build.gradle). This script is how that file and the tracked archives were made,
 and how to make them again from a new upstream rootfs.
 
@@ -34,9 +34,9 @@ ASSETS = os.path.join(ROOT, "app", "src", "main", "assets")
 
 OLD = b"com.winlator.cmod"
 OLD_IN_FILE = b"com.winlator.cmod/"
-NEW_IN_FILE = b"com.orion.emu/././"
+NEW_IN_FILE = b"com.osiris.emu/././"
 OLD_LINK = "com.winlator.cmod"
-NEW_LINK = "com.orion.emu"
+NEW_LINK = "com.osiris.emu"
 assert len(OLD_IN_FILE) == len(NEW_IN_FILE)
 
 IMAGEFS_URL = "https://github.com/GunaCharanTeja/Winlator-Extras/releases/download/Sd/imagefs.tzst"

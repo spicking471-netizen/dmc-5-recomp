@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the Orion FG test rig for the PC. usage: build.sh <out.exe> [shader header dir]
+# Builds the Osiris FG test rig for the PC. usage: build.sh <out.exe> [shader header dir]
 # The engine sources are the phone's own; the compiled shaders come from the given directory (default: the shipped set), so a
 # rewritten shader can be tried against the shipped one without touching the app.
 ZFG="$(cd "$(dirname "$0")/../../app/src/main/cpp/zerofg" && pwd)"

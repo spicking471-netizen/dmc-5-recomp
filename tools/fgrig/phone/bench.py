@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Runs Orion FG scenarios on the attached phone with the made-up game (FgBenchActivity, lab build) and measures what the display really got.
+"""Runs Osiris FG scenarios on the attached phone with the made-up game (FgBenchActivity, lab build) and measures what the display really got.
 
     python -I bench.py <out.json> [--serial S] [--secs 25] [--warm 8] [--only substr] [--list]
 
@@ -10,7 +10,7 @@ gap, 1/2/3-refresh shares), the GPU time of a generated frame, cost guard events
 import json, re, statistics, subprocess, sys, time
 
 ADB = ["D:/Tools/android-sdk/platform-tools/adb.exe"]
-PKG = "com.orion.emu.lab"
+PKG = "com.osiris.emu.lab"
 ENV = {"MSYS_NO_PATHCONV": "1"}
 
 def adb(*args, check=False):
@@ -19,7 +19,7 @@ def adb(*args, check=False):
     return r.stdout
 
 def bench(**extras):
-    a = ["shell", "am", "broadcast", "-a", "com.orion.emu.BENCH"]
+    a = ["shell", "am", "broadcast", "-a", "com.osiris.emu.BENCH"]
     for k, v in extras.items():
         a += ["--es" if isinstance(v, str) else "--ei", k, str(v)]
     adb(*a)
@@ -115,7 +115,7 @@ if __name__ == "__main__":
         print("\n".join(s["name"] for s in sc)); sys.exit(0)
     out = a[0]
     adb("shell", "am", "force-stop", PKG)
-    adb("shell", "am", "start", "-n", PKG + "/com.orion.emu.debug.FgBenchActivity", "--ei", "fps", "0")
+    adb("shell", "am", "start", "-n", PKG + "/com.osiris.emu.debug.FgBenchActivity", "--ei", "fps", "0")
     time.sleep(4)
     results = []
     for s in sc:

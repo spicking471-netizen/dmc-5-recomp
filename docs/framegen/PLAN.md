@@ -1,4 +1,4 @@
-# Orion frame generation on GPU + NPU/APU, no root
+# Osiris frame generation on GPU + NPU/APU, no root
 
 Status: plan only. Nothing here is built. Written 2026-12-10 after reading both reference repos in full
 (`third_party_src/ZeroFG`, 83 commits, 8 branches; `third_party_src/FG-MTK`, 34 commits; both full clones, not shallow)
@@ -6,7 +6,7 @@ and the related clones `WinlatorMali`, `Winlator-NeuralScale`, `DroidDeck`, `Ban
 
 ## 1. What the references really are
 
-**ZeroFG 1.2.2** (`hy300leosquizz-ctrl/ZeroFG`, Apache-2.0 OR GPL-2.0-or-later, so it can go into Orion's GPL-3.0)
+**ZeroFG 1.2.2** (`hy300leosquizz-ctrl/ZeroFG`, Apache-2.0 OR GPL-2.0-or-later, so it can go into Osiris's GPL-3.0)
 - A pure **Vulkan compute** engine. No neural network, nothing the NPU could run as it stands.
 - API: `Interpolator::Create / Resize / Interpolate(cmdbuf, ctx, prev, cur, phase, out)`. It owns no queue, swapchain or
   timing. Phases for x2/x3/x4. Optional HUD planes, scene-cut mark, `Image::sequence` for reuse of the previous pair's motion.
@@ -22,8 +22,8 @@ and the related clones `WinlatorMali`, `Winlator-NeuralScale`, `DroidDeck`, `Ban
 (`rc3_mali_d2/d4/d5a/d5b`). Its hook is in the Winlator renderer, not a Vulkan layer:
 GL scene texture -> AHardwareBuffer shared with a private Vulkan device -> ZeroFG -> shared output buffer -> GL texture
 shown before the newer real frame (`renderer/frame_gen.cpp`, 543 lines). Measured there: about 5 ms analysis +
-2 ms per extra phase at 1280x720 on Mali-G615. Orion's native EGL renderer (`cpp/orion/renderer/egl.cpp`) is the same
-lineage, so this hook ports almost directly. **Orion has no frame generation today.**
+2 ms per extra phase at 1280x720 on Mali-G615. Osiris's native EGL renderer (`cpp/osiris/renderer/egl.cpp`) is the same
+lineage, so this hook ports almost directly. **Osiris has no frame generation today.**
 
 **FG-MTK** (reference only): a **root** daemon (`su`, `/data/local/tmp/fgmtkd`) that loads
 `/vendor/lib64/mt6897/libneuron_adapter_mgvi.so` (hard-coded to one SoC) and runs a hand-built RIFE-lite graph
@@ -46,7 +46,7 @@ GPU-event sync, no stall). It claims to be root-free. Its stubs are for HTP v79/
 | NPU entry visible to apps | `/vendor/etc/public.libraries.txt` lists `libneuron_adapter_mgvi.so`, `libneuron_runtime.7.so`, `libOpenCL.so` | `public.libraries.txt` lists `libcdsprpc.so`, `libadsprpc.so`, `libOpenCL.so`; vendor ships `libQnnHtpAltPrep{Stub,Skel}.so` |
 
 Public-library listing means an ordinary app can `dlopen` them by soname, **no root**. This is a strong hint, not a proof:
-phase 0 must prove it from inside Orion. Note the Snapdragon 888's Hexagon 780 is HTP **v68**, older than anything
+phase 0 must prove it from inside Osiris. Note the Snapdragon 888's Hexagon 780 is HTP **v68**, older than anything
 NeuralScale targets, and the Dimensity 7300's APU is far smaller than the 8300's that FG-MTK used. Expect a small model.
 
 ## 3. Honest framing of what the NPU can add
@@ -98,7 +98,7 @@ NpuFlow interface (one file per backend, chosen at runtime, all optional):
 2. In-app, non-root: bundle QNN HTP v68 stub/skel, `dlopen` via the vendor namespace, run a trivial graph on the Samsung
    through FastRPC (unsigned PD).
 3. `ANeuralNetworks_getDeviceCount` on both (is there an NPU device exposed, and does it accept our op set).
-4. Port `frame_gen` hook into Orion with ZeroFG 1.2.2 `Compat` on both phones; add GPU timestamps **per ZeroFG pass**
+4. Port `frame_gen` hook into Osiris with ZeroFG 1.2.2 `Compat` on both phones; add GPU timestamps **per ZeroFG pass**
    (pyramid, camera, each flow level, resolve, VTF). Check `A2B10G10R10` storage-image support on Mali-G615 and
    Adreno 660; add the format fallback if missing.
 5. **Gate:** report (a) whether each NPU path works without root, (b) NPU latency for a 160x96..320x180 conv stack vs the
@@ -106,10 +106,10 @@ NpuFlow interface (one file per backend, chosen at runtime, all optional):
    path is both reachable and faster or cheaper in power. Otherwise that SoC stays GPU-only (still a real feature).
 
 **Phase 2 – GPU frame generation shipped (valuable even if the NPU fails)**
-- ZeroFG 1.2.2 in Orion: x2/x3/x4 capped by refresh, Balanced/Quality, scene-cut, HUD hold, pacing, thermal back-off.
+- ZeroFG 1.2.2 in Osiris: x2/x3/x4 capped by refresh, Balanced/Quality, scene-cut, HUD hold, pacing, thermal back-off.
 - Vendor forms: Adreno (`Qcom` backend where present), Mali forms ported from WinlatorMali (wave16, no 64-wide
   subgroups), generic `Compat` elsewhere (Xclipse, PowerVR, Tensor). Auto-pick by `Capabilities`, with a per-GPU table.
-- UI: container/shortcut options, in-game switch, controller-navigable, "Made for Orion" wording; HUD frame-time line.
+- UI: container/shortcut options, in-game switch, controller-navigable, "Made for Osiris" wording; HUD frame-time line.
 - Verify on both phones: visible smoothness, game fps before/after, thermals.
 
 **Phase 3 – `NpuFlow` plumbing**

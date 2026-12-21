@@ -1,5 +1,5 @@
 1	Input controls
-2	Orion HUD
+2	Osiris HUD
 3	Display
 4	Colour
 5	Power
@@ -88,7 +88,7 @@
 88	The target sets the frame rate limit, as Frame rate does, and keeps it for this game: Battery 20 FPS, Balanced 30, Max none. With a time to play for, the limit moves inside the target's range: Battery 20 to 30, Balanced 20 to 40, Max 20 to 60 and the game's own rate.
 89	Measuring the draw
 90	Every 20 seconds the draw is compared with what the battery can give for the time left, and the frame rate limit moves one step. A limit you choose yourself stops it.
-91	Pick a time and Orion lowers the frame rate limit, inside the target's range, as far as it takes for the battery to last that long.
+91	Pick a time and Osiris lowers the frame rate limit, inside the target's range, as far as it takes for the battery to last that long.
 92	{1} h {2} min
 93	Asking Wine…
 94	1 process
@@ -123,7 +123,7 @@
 123	Tagged {1}
 124	Games on the phone still start. Covers, downloads and Steam need the internet.
 125	No games yet
-126	Pick a program on your phone and Orion finds its name and cover.
+126	Pick a program on your phone and Osiris finds its name and cover.
 127	Nothing matches
 128	Nothing played yet
 129	Nothing here
@@ -177,7 +177,7 @@
 177	Shared with 1 other game
 178	Shared with {1} other games
 179	Move to drive C
-180	Its files are outside Orion
+180	Its files are outside Osiris
 181	Move off drive C
 182	Back to where it came from
 183	Game files
@@ -203,7 +203,7 @@
 203	Move to another container
 204	Add to the home screen
 205	Export for a front end
-206	Writes its shortcut file into the Orion folder
+206	Writes its shortcut file into the Osiris folder
 207	Remove from library
 208	The game's files stay on the phone
 209	Delete from the phone
@@ -222,21 +222,21 @@
 222	The game is uninstalled: its files are deleted from the phone for good and its card leaves the library. Saves kept inside containers stay.
 223	This folder and everything in it is deleted for good:
 224	} · {1}. Saved games kept inside it go too.
-225	Orion will not delete this one. {1}
+225	Osiris will not delete this one. {1}
 226	Remove from library takes the card away and leaves the files.
 227	Something went wrong
 228	Before we start
 229	Choose your Wine or Proton
 230	Reinstalling
-231	Orion could not get ready.
-232	Orion needs to download some required packages, about {1}, before it can run games.
+231	Osiris could not get ready.
+232	Osiris needs to download some required packages, about {1}, before it can run games.
 233	 You are on mobile data, so Wi-Fi is best.
 234	 It carries on in the background if you leave the app.
 235	 Allow both below to continue.
 236	This happens once. You can leave the app: it carries on in the background.
-237	It runs your Windows games. Take Orion's pick, or browse every source. More can be added later.
+237	It runs your Windows games. Take Osiris's pick, or browse every source. More can be added later.
 238	Everything is in place.
-239	Orion asks for
+239	Osiris asks for
 240	Your phone's files
 241	To find games and read their files
 242	Allow
@@ -247,10 +247,10 @@
 247	Browse all sources
 248	Choose later
 249	Start playing
-250	Welcome to Orion
+250	Welcome to Osiris
 251	Everything is set up. Time to play.
 252	Your phone is about to do something it was never meant to.
-253	Orion's pick could not be found just now. Browse the sources, or try again later.
+253	Osiris's pick could not be found just now. Browse the sources, or try again later.
 254	Recommended
 255	Download recommended
 256	Play trailers on game pages
@@ -258,7 +258,7 @@
 258	Looking… {1}
 259	Games without a store cover are searched for again
 260	Privacy and security
-261	What Orion shares
+261	What Osiris shares
 262	No account, no ads, no tracking; crash reports only if you agree
 263	No account, no ads, no tracking
 264	Help fix crashes by sending a small report
@@ -270,36 +270,36 @@
 270	Free software under the GNU GPL, version 3
 271	Updates
 272	{1} waiting: system files and packages
-273	Orion looks each time it starts and when it goes online
+273	Osiris looks each time it starts and when it goes online
 274	Snowfall
 275	Snow drifting over the screens; off when the phone saves battery
-276	Orion in the sky
+276	Osiris in the sky
 277	Where it stands now, and a whole day of it
 278	Credits and licences
 279	Built on Winlator; game detection adapted from DroidDeck
 280	Delete the logs?
 281	The {1} log ${if (logs.size == 1) 
-282	} in the Orion folder are deleted. Games and saves are not touched.
-283	The full notices are in the NOTICE file that comes with Orion's source.
-284	Orion itself
-285	Orion's developers collect nothing. There is no Orion account, and no ads, analytics or tracking in the app. The one exception is a crash report, below, and only if you agree.
-286	Only once you sign in, to list, download and save your games. Orion keeps Steam's sign-in token, encrypted by a key that cannot leave the phone, and never your password.
-287	Only once you sign in, to list and download the games you own. Orion keeps GOG's sign-in token, encrypted by a key that cannot leave the phone, and never your password.
-288	Only once you sign in, to list and download the games you own. Orion keeps Epic's sign-in token, encrypted by a key that cannot leave the phone, and never your password. Epic's own page handles the password.
+282	} in the Osiris folder are deleted. Games and saves are not touched.
+283	The full notices are in the NOTICE file that comes with Osiris's source.
+284	Osiris itself
+285	Osiris's developers collect nothing. There is no Osiris account, and no ads, analytics or tracking in the app. The one exception is a crash report, below, and only if you agree.
+286	Only once you sign in, to list, download and save your games. Osiris keeps Steam's sign-in token, encrypted by a key that cannot leave the phone, and never your password.
+287	Only once you sign in, to list and download the games you own. Osiris keeps GOG's sign-in token, encrypted by a key that cannot leave the phone, and never your password.
+288	Only once you sign in, to list and download the games you own. Osiris keeps Epic's sign-in token, encrypted by a key that cannot leave the phone, and never your password. Epic's own page handles the password.
 289	Game names
 290	Looking for covers sends a game's name to Steam, GOG and SteamGridDB. The switch under Covers and trailers turns it off.
 291	Trailers
 292	A trailer from YouTube is loaded from YouTube only when you play it; the setting under Covers and trailers can keep them off.
 293	Component lists
-294	Lists of Wine, driver and layout packages are read from GitHub. Packages come from community sources and are not reviewed by Orion: they run on your phone like any app, so take them only from sources you trust.
+294	Lists of Wine, driver and layout packages are read from GitHub. Packages come from community sources and are not reviewed by Osiris: they run on your phone like any app, so take them only from sources you trust.
 295	Microphone
-296	Off until you turn it on in Orion settings and allow it. It is then open only while a game is recording from it, and Android shows its green dot while it is. The in-game menu mutes it.
+296	Off until you turn it on in Osiris settings and allow it. It is then open only while a game is recording from it, and Android shows its green dot while it is. The in-game menu mutes it.
 297	All files access
-298	Needed to keep games and saves in the Orion folder you choose, and to open the programs you pick.
+298	Needed to keep games and saves in the Osiris folder you choose, and to open the programs you pick.
 299	Games
-300	A game runs like a program on a PC and can reach the internet by itself. Orion cannot see or filter what it sends.
-301	A backup is a file in the Orion folder on the phone, with your library, container settings and Orion's settings. It holds no sign-in and is never sent anywhere; you decide where a copy goes.
-302	The logs in the Orion folder stay on the phone, and Orion never sends those files. The Wine log is off unless you turn it on. A crash report, if you agreed to them, holds only the last few hundred lines of a run that went wrong.
+300	A game runs like a program on a PC and can reach the internet by itself. Osiris cannot see or filter what it sends.
+301	A backup is a file in the Osiris folder on the phone, with your library, container settings and Osiris's settings. It holds no sign-in and is never sent anywhere; you decide where a copy goes.
+302	The logs in the Osiris folder stay on the phone, and Osiris never sends those files. The Wine log is off unless you turn it on. A crash report, if you agreed to them, holds only the last few hundred lines of a run that went wrong.
 303	Free software under the GNU General Public License, version 3, without warranty
 304	Winlator
 305	BrunoSX, and the forks by coffincolors and Pipetto-crypto · MIT
@@ -308,7 +308,7 @@
 308	Madeira Dock
 309	Starts Steam games through Valve's own client · by 125hz · GPL-3.0
 310	BCD's Epic and GOG work
-311	How GOG and Epic Games sign-in, libraries and downloads work, learned from BCD's BCDGOG and BCDEpic sources · GPL-3.0; Orion's code is its own
+311	How GOG and Epic Games sign-in, libraries and downloads work, learned from BCD's BCDGOG and BCDEpic sources · GPL-3.0; Osiris's code is its own
 312	Porthole authors
 313	How Steam's cloud saves are read and written, from BCD: wamei, intraducine and David Brookes · GPL-3.0-or-later
 314	Steam sign-in, library and downloads · MIT
@@ -326,19 +326,19 @@
 326	The Wine, Box64 and FEX logos belong to their projects
 327	Builds that The412Banner, nicholasx417 (WinNative) and StevenMXZ publish
 328	Downloadable Vulkan wrappers
-329	Wrappers Orion fetches from their own releases when a game uses one, not bundled: GameNative's (utkarshdalal and contributors), FristOneRR's, and leegao's bionic-vulkan-wrapper
+329	Wrappers Osiris fetches from their own releases when a game uses one, not bundled: GameNative's (utkarshdalal and contributors), FristOneRR's, and leegao's bionic-vulkan-wrapper
 330	Mesa wrapper and bcn_layer
-331	Vulkan driver wrapper and texture conversion, from Pipetto-crypto and leegao, adapted for Orion · MIT
+331	Vulkan driver wrapper and texture conversion, from Pipetto-crypto and leegao, adapted for Osiris · MIT
 332	DirectDraw for older games · MIT and zlib
 333	libadrenotools and Mesa Turnip
 334	Other graphics drivers · BSD-2-Clause and MIT
-335	The Adreno drivers Orion brings, built by The412Banner with work by whitebelyash, DVD, Max, DroidDeck, Vauzi-17 and others · MIT and GPL-3.0
+335	The Adreno drivers Osiris brings, built by The412Banner with work by whitebelyash, DVD, Max, DroidDeck, Vauzi-17 and others · MIT and GPL-3.0
 336	Mali driver from Mesa, built by zenithblue-oss, GunaCharanTeja, faux123, FristOneRR and The412Banner
 337	Adreno driver downloads
 338	Published by The412Banner, StevenMXZ, whitebelyash, WinNative, Weab-chan and faux123
 339	3dfx Glide for older games · freeware by Zeus Software
-340	Orion FG, built on ZeroFG
-341	Frame generation: the frames between the game's own · ZeroFG by hy300leosquizz and contributors · Apache-2.0 or GPL-2.0-or-later, used under Apache-2.0; changed for Orion (Orion FG: half-precision shaders, cost tiers and pacing for Mali and Adreno)
+340	Osiris FG, built on ZeroFG
+341	Frame generation: the frames between the game's own · ZeroFG by hy300leosquizz and contributors · Apache-2.0 or GPL-2.0-or-later, used under Apache-2.0; changed for Osiris (Osiris FG: half-precision shaders, cost tiers and pacing for Mali and Adreno)
 342	Snapdragon GSR and AMD FSR
 343	Screen upscaling and sharpening · BSD-3-Clause and MIT
 344	PulseAudio and Oboe
@@ -349,7 +349,7 @@
 349	The Khronos Group · Apache-2.0
 350	Inter
 351	Typeface · SIL Open Font License 1.1
-352	Orion tonight
+352	Osiris tonight
 353	Now
 354	Rises next
 355	Sets next
@@ -373,7 +373,7 @@
 373	Covers and trailers
 374	Find covers online
 375	Sends game names to Steam, GOG and SteamGridDB
-376	Orion's own words; game names and the games themselves stay as they are
+376	Osiris's own words; game names and the games themselves stay as they are
 377	Phone's language · {1}
 378	While playing
 379	Pause games in the background
@@ -381,7 +381,7 @@
 381	Highest refresh rate
 382	Asks the screen for its fastest rate during games
 383	Ease off when the phone is hot
-384	Orion stops holding the processor's clocks up until it has cooled
+384	Osiris stops holding the processor's clocks up until it has cooled
 385	Open games in VR
 386	Feel
 387	Haptic feedback
@@ -390,7 +390,7 @@
 390	Quiet clicks and chimes. They follow the phone's silent mode and are never heard in a game
 391	Voice chat
 392	Microphone for games
-393	Android did not allow it. Allow the microphone for Orion in the phone's settings.
+393	Android did not allow it. Allow the microphone for Osiris in the phone's settings.
 394	Games see it as a Windows recording device. It is open only while a game records from it, and the in-game menu mutes it.
 395	Keep a mouse inside the game
 396	A connected mouse is captured while a game runs
@@ -399,8 +399,8 @@
 399	Share the clipboard with games
 400	Open web links in your browser
 401	Instead of the browser inside Wine
-402	Show Orion's files to other apps
-403	In Android's file picker. Changes after Orion restarts.
+402	Show Osiris's files to other apps
+403	In Android's file picker. Changes after Osiris restarts.
 404	Processor presets
 405	What new containers start with, and your own
 406	MIDI instruments
@@ -414,26 +414,26 @@
 414	Wine log channels
 415	Box64 log
 416	Reinstall system files
-417	Unpacks Orion's Linux files again
+417	Unpacks Osiris's Linux files again
 418	Phone's language
 419	Reinstall system files?
 420	Reinstall
-421	Orion's Linux files are deleted and unpacked again. Your containers and games stay.
-422	Orion settings
+421	Osiris's Linux files are deleted and unpacked again. Your containers and games stay.
+422	Osiris settings
 423	Language
-424	Orion {1}
+424	Osiris {1}
 425	Got it
-426	Orion was updated. What's new:
+426	Osiris was updated. What's new:
 427	System update
 428	Keep current
 429	Updating…
 430	Newer system files are ready, {1} to download. Games keep working either way.
-431	Orion {1} is ready
+431	Osiris {1} is ready
 432	Later
 433	Please wait
 434	Update now
 435	Download {1}
-436	A newer Orion is available.
+436	A newer Osiris is available.
 437	Add a game
 438	Choose the program that starts it
 439	Install from Steam
@@ -442,11 +442,11 @@
 442	Your Steam games, in the library
 443	Your GOG games, in the library
 444	Your Epic games, in the library
-445	Orion needs to see your files
+445	Osiris needs to see your files
 446	Allow file access so that you can pick your games.
 447	Allow file access
 448	Up one folder
-449	Orion reads the program and finds its name and cover.
+449	Osiris reads the program and finds its name and cover.
 450	Nothing to start here
 451	Folders and exe, bat, cmd, msi and lnk files are shown.
 452	 · setup or tool
@@ -471,8 +471,8 @@
 471	Approve it in the Steam app, on this phone or another
 472	With name and password
 473	Steam Guard is asked for as needed
-474	Orion keeps only Steam's sign-in token, locked to this phone, never your password. Games are fetched from 
-475	Steam and started by Valve's own client with your licences. Orion is not made or endorsed by Valve.
+474	Osiris keeps only Steam's sign-in token, locked to this phone, never your password. Games are fetched from 
+475	Steam and started by Valve's own client with your licences. Osiris is not made or endorsed by Valve.
 476	Left behind
 477	{1})} kept from a game you removed
 478	Game language
@@ -534,12 +534,12 @@
 534	Signing in to Epic needs the internet.
 535	Sign in
 536	With Epic's sign-in page
-537	Opens Epic's own page. Orion never sees your password.
+537	Opens Epic's own page. Osiris never sees your password.
 538	With your phone's browser
 539	Use Chrome or your default browser if Epic's in-app page gives an error, then paste the code it shows.
-540	Orion keeps only Epic's sign-in token, locked to this phone, never your password. Orion is not made or endorsed by Epic.
+540	Osiris keeps only Epic's sign-in token, locked to this phone, never your password. Osiris is not made or endorsed by Epic.
 541	Sign out of Epic?
-542	Orion forgets the sign-in and the list of your games.
+542	Osiris forgets the sign-in and the list of your games.
 543	Sign out
 544	Close the sign-in
 545	Sign in to Epic Games
@@ -561,7 +561,7 @@
 561	Resume
 562	Delete what was fetched
 563	 · version {1}
-564	This game carries {1}. Orion cannot run online anti-cheat, so online play may not start.
+564	This game carries {1}. Osiris cannot run online anti-cheat, so online play may not start.
 565	Open in the library
 566	Update
 567	A newer build is on Epic: {1}
@@ -582,7 +582,7 @@
 582	Version
 583	Install the game first, then add it here
 584	Install to
-585	Orion reads the game's files from Epic and puts them on the phone. The game's own installer is not used.
+585	Osiris reads the game's files from Epic and puts them on the phone. The game's own installer is not used.
 586	Install
 587	Uninstall {1}?
 588	Delete what was fetched?
@@ -592,21 +592,21 @@
 592	Tap to check its files again
 593	Signing in to GOG needs the internet.
 594	With GOG's sign-in page
-595	Opens GOG's own page. Orion never sees your password.
-596	Orion keeps only GOG's sign-in token, locked to this phone, never your password. Orion is not made or endorsed by GOG.
+595	Opens GOG's own page. Osiris never sees your password.
+596	Osiris keeps only GOG's sign-in token, locked to this phone, never your password. Osiris is not made or endorsed by GOG.
 597	Sign out of GOG?
 598	Sign in to GOG
 599	(function(){if(innerWidth>=520)return;var m=document.querySelector('meta[name=viewport]');if(!m){m=document.createElement('meta');m.name='viewport';document.head.appendChild(m)}m.content='width=520'})()
 600	A newer build is on GOG
 601	{1}} of {2} installed
 602	Checks every file against GOG's list and fetches only what changed or is damaged
-603	Orion reads the game's files from GOG and puts them on the phone. The game's own installer is not used.
+603	Osiris reads the game's files from GOG and puts them on the phone. The game's own installer is not used.
 604	Working
 605	Kept up to date with the game
 606	Desktop
 607	Settings
 608	Ready to play
-609	Made with Orion's usual settings
+609	Made with Osiris's usual settings
 610	Set up by hand
 611	Name it, then choose every setting
 612	Duplicate
@@ -618,12 +618,12 @@
 618	Its Wine files, everything on its drive C and the saves kept inside it are deleted for good. That includes games moved or installed there.
 619	It holds ${if (row.games == 1) 
 620	Delete, and move the games to {1}
-621	Orion {1} ?: 0) + 1}
+621	Osiris {1} ?: 0) + 1}
 622	Containers
 623	Separate Wine setups
 624	New container
 625	No containers yet
-626	Orion creates one by itself when you add your first game.
+626	Osiris creates one by itself when you add your first game.
 627	New games go here
 628	More for {1}
 629	NVIDIA GeForce GTX 480
@@ -631,7 +631,7 @@
 631	Sections
 632	This game's settings
 633	Container settings
-634	Frame rate, processor and graphics, drawn by Orion
+634	Frame rate, processor and graphics, drawn by Osiris
 635	Taps go where you touch
 636	The screen acts as the game's own touch screen
 637	They appear under your thumb instead of staying put
@@ -662,7 +662,7 @@
 662	Shared memory instead of DRI3; for a picture that stays black or broken
 663	Translation
 664	Direct3D 8 to 12
-665	Needs Orion's wrapper; change it under Driver
+665	Needs Osiris's wrapper; change it under Driver
 666	Early experimental (Direct3D 8–11, Mali only)
 667	Wine's own; for very old games
 668	Holds the rate the game can keep
@@ -684,10 +684,10 @@
 684	Graphics card it claims
 685	Video memory it claims
 686	Wrapper
-687	DXML only runs on Orion's own wrapper, with passthrough on
+687	DXML only runs on Osiris's own wrapper, with passthrough on
 688	DXML talks to the phone's own driver directly
-689	Not made by Orion
-690	Orion has not tested it on every phone. If a game stops at once, go back to Orion's wrapper.
+689	Not made by Osiris
+690	Osiris has not tested it on every phone. If a game stops at once, go back to Osiris's wrapper.
 691	Needs a download
 692	The phone has no internet now. Connect before you play: the wrapper is fetched when the game starts.
 693	{1}, fetched when the game starts.
@@ -904,7 +904,7 @@
 904	Documents
 905	Saved Games
 906	Saves differ between this phone and Epic's cloud. Choose which to keep under Cloud saves, then play.
-907	Orion Emu
+907	Osiris Emu
 908	Downloading from Epic
 909	Waiting for the network
 910	Checking files
@@ -917,17 +917,17 @@
 917	Installed
 918	Epic {1}
 919	The game's file list from Epic's servers did not match its checksum. Try again later.
-920	Orion could not download the game's file list from any of Epic's servers. Check the connection and try again.
+920	Osiris could not download the game's file list from any of Epic's servers. Check the connection and try again.
 921	Reading your library: {1} found
 922	Reading game details: {1} of {2}
 923	Offset
 924	Accept
 925	Authorization
-926	Orion
+926	Osiris
 927	Bearer {1}
 928	Etag
 929	Saves differ between this phone and GOG's cloud. Choose which to keep under Cloud saves, then play.
-930	This game only has GOG's older kind of download, which Orion does not read yet.
+930	This game only has GOG's older kind of download, which Osiris does not read yet.
 931	GOG has no Windows download of this game.
 932	Downloading from GOG
 933	Asking GOG
@@ -941,7 +941,7 @@
 941	Frame time
 942	Graphics API
 943	Upscaler
-944	Orion FG
+944	Osiris FG
 945	GPU load
 946	GPU clock
 947	CPU load
@@ -1007,23 +1007,23 @@
 1007	Steam
 1008	[Desktop Entry]\nName={1}\nExec=env WINEPREFIX="{2}" wine {3}\nType=Application\nStartupNotify=true\n
 1009	Range
-1010	Orion could not reach the download server. Check the internet connection and try again
+1010	Osiris could not reach the download server. Check the internet connection and try again
 1011	The download server took too long to answer. Try again
 1012	The connection to the download server could not be made safely, so nothing was downloaded
 1013	The connection dropped. Check the internet connection and try again
 1014	The download did not work
-1015	Orion's internal Steam folder
+1015	Osiris's internal Steam folder
 1016	Container drive C ({1})
-1017	Drive C (Orion storage)
+1017	Drive C (Osiris storage)
 1018	Phone storage
-1019	Orion folder · 
-1020	Orion cannot find the game's program.
-1021	Orion does not know where this game came from.
+1019	Osiris folder · 
+1020	Osiris cannot find the game's program.
+1021	Osiris does not know where this game came from.
 1022	The game is on drive C already.
 1023	The program has no folder of its own.
 1024	The game's folder is a link.
 1025	{1} Give the game a folder of its own first.
-1026	Orion cannot rewrite this game's shortcut.
+1026	Osiris cannot rewrite this game's shortcut.
 1027	The game is already there.
 1028	There is already something at {1}.
 1029	Drive C
@@ -1114,7 +1114,7 @@
 1114	The game's container is not there
 1115	The SD card or USB drive holding this game was not found.
 1116	The program file was not found on the phone.
-1117	Orion needs file access to see the program.
+1117	Osiris needs file access to see the program.
 1118	{1} is back where it was
 1119	{1} is on drive C now
 1120	{1} moved to {2}
@@ -1135,7 +1135,7 @@
 1135	Epic Games
 1136	Downloading {1} ({2})…
 1137	{1} · {2} download
-1138	The game is no longer in Orion
+1138	The game is no longer in Osiris
 1139	Adding {1} packages
 1140	Downloading
 1141	Unpacking
@@ -1147,7 +1147,7 @@
 1147	The412Banner's nightly builds: the largest list
 1148	nicholasx417's components
 1149	StevenMXZ's Winlator contents
-1150	Wine builds from Orion's own releases
+1150	Wine builds from Osiris's own releases
 1151	Your own list
 1152	arm64ec, runs with FEXCore
 1153	x86_64, runs with Box64
@@ -1194,7 +1194,7 @@
 1194	PAUSE instruction
 1195	Low memory for 32-bit
 1196	Ready to install
-1197	{1}} downloaded. Open Orion to install.
+1197	{1}} downloaded. Open Osiris to install.
 1198	Runtimes were not added
 1199	Windows runtimes
 1200	Downloading, {1} of {2}
@@ -1203,18 +1203,18 @@
 1203	Stopped. Nothing was installed.
 1204	The container is gone
 1205	{1} (Wine's own is in its place)
-1206	Orion could not reach {1}'s server. Check the internet connection and try again
+1206	Osiris could not reach {1}'s server. Check the internet connection and try again
 1207	{1}'s server took too long to answer. Try again
 1208	The connection to {1}'s server could not be made safely, so nothing was downloaded
 1209	The connection to {1}'s server dropped. Check the internet connection and try again
 1210	D7VK ${it.verName.removePrefix(
 1211	Built in
 1212	SD card {1}
-1213	Orion's storage
+1213	Osiris's storage
 1214	Choose a folder…
 1215	Phone storage: 
 1216	Drive C: 
-1217	Orion's storage: 
+1217	Osiris's storage: 
 1218	pen drive
 1219	mass storage
 1220	external drive
@@ -1230,15 +1230,15 @@
 1230	Downloads
 1231	Verified: all {1} files are correct
 1232	Verified: {1} of {2} files put right ({3})
-1233	Stopped. Open Orion again to go on.
-1234	Checking what Orion needs
+1233	Stopped. Open Osiris again to go on.
+1234	Checking what Osiris needs
 1235	Downloading packages
 1236	Checking the downloads
 1237	Setting up
-1238	Orion is ready
-1239	Everything is in place. Open Orion to carry on.
-1240	Orion could not get ready
-1241	Getting Orion ready
+1238	Osiris is ready
+1239	Everything is in place. Open Osiris to carry on.
+1240	Osiris could not get ready
+1241	Getting Osiris ready
 1242	Convert textures on a thread of their own
 1243	Turn off to convert on the thread that asks; slower, for a hang while loading
 1244	Safe device creation
@@ -1251,7 +1251,7 @@
 1251	Always done by the wrapper, even where the driver has them
 1252	Convert textures one by one
 1253	Slower; for a game whose textures come out wrong or hang
-1254	Made for Mali phones; the one Orion is tested with
+1254	Made for Mali phones; the one Osiris is tested with
 1255	Dynamic state emulation
 1256	For drivers whose dynamic state is wrong, which DXVK 2.7 and newer use
 1257	64-bit integers in shaders
@@ -1309,14 +1309,14 @@
 1309	Made by you
 1310	After playing
 1311	Before a restore
-1312	Orion may not use the phone's storage yet.
+1312	Osiris may not use the phone's storage yet.
 1313	The copy failed.
 1314	shader cache
 1315	my games
 1316	saved games
 1317	Public
 1318	Keeps a running game alive
-1319	Orion Emu is running, do not kill or swipe this notification
+1319	Osiris Emu is running, do not kill or swipe this notification
 1320	Easy Anti-Cheat
 1321	nProtect GameGuard
 1322	: online play is unlikely to work here. The game's offline modes usually do.
@@ -1336,7 +1336,7 @@
 1336	You see friends; they see you offline
 1337	Achievement
 1338	This container already has its own Steam in Program Files. Move the game to another container.
-1339	Orion on {1}
+1339	Osiris on {1}
 1340	the saved sign-in has to be renewed
 1341	this sign-in cannot be handed over
 1342	this is not a Steam user account
@@ -1363,7 +1363,7 @@
 1363	Did not finish. {1}
 1364	Steam names no folder for this game
 1365	signed out during the download
-1366	Installed, but Orion found no program to start in the game's folder. Add it with Add game.
+1366	Installed, but Osiris found no program to start in the game's folder. Add it with Add game.
 1367	Now on 
 1368	Updated
 1369	the default version
@@ -1447,14 +1447,14 @@
 1447	Delete this backup?
 1448	Backup and restore
 1449	Back up
-1450	Allow Orion to manage files
-1451	A backup is saved in the Orion folder, which stays when Orion is uninstalled
-1452	Your library, container settings, Orion's settings and controls
+1450	Allow Osiris to manage files
+1451	A backup is saved in the Osiris folder, which stays when Osiris is uninstalled
+1452	Your library, container settings, Osiris's settings and controls
 1453	Saved {1}
 1454	The backup could not be saved
 1455	Backups
-1456	No backup yet. Back up now, and Orion keeps the last five in {1}.
-1457	Orion looks for backups in {1}.
+1456	No backup yet. Back up now, and Osiris keeps the last five in {1}.
+1457	Osiris looks for backups in {1}.
 1458	Not readable
 1459	)} · ${count(summary.games, 
 1460	{1}'s cloud could not be reached.
@@ -1492,7 +1492,7 @@
 1492	Different on each side
 1493	Deleted on this phone
 1494	Deleted from {1}'s cloud
-1495	Orion does not know where this goes
+1495	Osiris does not know where this goes
 1496	Checked just now
 1497	Getting {1} from {2}…
 1498	Getting from {1}: {2} of {3}…
@@ -1523,11 +1523,11 @@
 1523	Show only these games
 1524	Kinds
 1525	Components
-1526	What Orion brings and what you add
+1526	What Osiris brings and what you add
 1527	Being added
 1528	Added by you
 1529	Remove {1}
-1530	Comes with Orion
+1530	Comes with Osiris
 1531	Download from
 1532	Add from a file
 1533	A .wcp package. Add only packages you trust.
@@ -1618,7 +1618,7 @@
 1618	Try again
 1619	Edit the controls
 1620	Export
-1621	To the Orion folder
+1621	To the Osiris folder
 1622	Controllers
 1623	No controller connected
 1624	Connect one to choose what its buttons do under this layout
@@ -1644,8 +1644,8 @@
 1644	} · {1} · {2} free there
 1645	There is not enough room.
 1646	The files are copied and checked first, and only then deleted from where they are now.
-1647	Drive C is Orion's own storage: removing Orion removes the game.
-1648	Drive C is Orion's own storage: removing Orion or this container removes the game. 
+1647	Drive C is Osiris's own storage: removing Osiris removes the game.
+1648	Drive C is Osiris's own storage: removing Osiris or this container removes the game. 
 1649	A game that was set up by an installer may not start from a new place; you can move it back.
 1650	Moving back
 1651	Moving to {1}
@@ -1708,16 +1708,16 @@
 1708	Downloading {1} ({2} of {3})
 1709	Updated 
 1710	The update did not work: ${e.message ?: 
-1711	This version of Orion does not know where to look
-1712	Looking for a newer Orion…
-1713	Orion is up to date
+1711	This version of Osiris does not know where to look
+1712	Looking for a newer Osiris…
+1713	Osiris is up to date
 1714	Could not look: ${e.message ?: 
-1715	Allow Orion to install updates, then try again
+1715	Allow Osiris to install updates, then try again
 1716	Downloading {1}%
 1717	Installing…
 1718	Waiting for you to confirm the install
 1719	Choose a Wine or Proton first
-1720	That game is no longer in Orion
+1720	That game is no longer in Osiris
 1721	Written to {1}
 1722	Clearing the cache…
 1723	No internet connection. {1}
@@ -1745,7 +1745,7 @@
 1745	New: {1}
 1746	Use it
 1747	Uses {1}
-1748	Orion sets one up the first time
+1748	Osiris sets one up the first time
 1749	New container…
 1750	A separate Wine setup for games that need their own
 1751	Find the game
@@ -1755,7 +1755,7 @@
 1755	Paste a YouTube link
 1756	Use
 1757	A video on this phone
-1758	Orion's pick from the store
+1758	Osiris's pick from the store
 1759	No trailer
 1760	The store's videos need the internet. A video on this phone works without it.
 1761	The store lists no videos, or could not be reached.
@@ -1765,9 +1765,9 @@
 1765	Forget this game's settings?
 1766	Forget them
 1767	{1} goes back to whatever its container has. Its own resolution, Direct3D and other values are lost.
-1768	DXML needs Orion's wrapper
-1769	This game uses the {1} wrapper. DXML only runs on Orion's own wrapper, with passthrough on, so it cannot be chosen now.
-1770	To use DXML, first choose Orion's wrapper under Driver > Wrapper.
+1768	DXML needs Osiris's wrapper
+1769	This game uses the {1} wrapper. DXML only runs on Osiris's own wrapper, with passthrough on, so it cannot be chosen now.
+1770	To use DXML, first choose Osiris's wrapper under Driver > Wrapper.
 1771	DXML is in an early stage
 1772	Use DXML
 1773	DXML is in a very early stage and is not completed yet. Expect bugs, rendering glitches, crashes, and missing features.
@@ -1782,32 +1782,32 @@
 1782	Starts as a copy of the one new containers get
 1783	My preset
 1784	The next report
-1785	game and Orion printed, the Orion version, the phone's make, model, chip and Android version, and the names of the 
+1785	game and Osiris printed, the Osiris version, the phone's make, model, chip and Android version, and the names of the 
 1786	Wine, driver, wrapper and translator versions in use and which log options were on. Where you turned on log files 
 1787	for a game, the end of the files DXVK, VKD3D-Proton, DXML and the wrapper wrote are in it too.
 1788	something like that stood in a log line, it is cut out before the report is made. Nothing identifies you or your phone.
 1789	Help fix crashes?
 1790	No, thanks
 1791	Send reports
-1792	Orion or a game just stopped unexpectedly. May Orion send a small crash report to its developers, now and when this happens again?
+1792	Osiris or a game just stopped unexpectedly. May Osiris send a small crash report to its developers, now and when this happens again?
 1793	You can change this in Settings under Privacy and security, and read the report there before it goes.
 1794	Crash reports
 1795	Send crash reports
 1796	Only after something stops unexpectedly
 1797	Include the logs of that run
-1798	The last lines a game and Orion printed. Without them a report has the trace and the versions only
+1798	The last lines a game and Osiris printed. Without them a report has the trace and the versions only
 1799	 to be sent
 1800	 for your answer
 1801	Nothing has been sent
 1802	Delete waiting
 1803	Send now
 1804	Stopping…
-1805	You can close this. The download goes on, and Orion tells you when it is ready.
+1805	You can close this. The download goes on, and Osiris tells you when it is ready.
 1806	Verify
 1807	Wait
 1808	Reinstall {1}
 1809	Add {1}
-1810	Orion downloads each one from the server of the people who make it and checks it, then installs it inside this container with a short session that closes by itself.
+1810	Osiris downloads each one from the server of the people who make it and checks it, then installs it inside this container with a short session that closes by itself.
 1811	Added, and all its files are there
 1812	Not whole: {1}
 1813	Added. {1}
@@ -1816,9 +1816,9 @@
 1816	Add runtimes
 1817	Visual C++, PhysX, OpenAL, Wine Mono and Wine Gecko, from the makers' own servers
 1818	Backed up {1}
-1819	{1} to Orion's storage and the phone's storage
-1820	{1} to Orion's storage. The second copy on the phone's storage was not made: {2}
-1821	{1} to Orion's storage
+1819	{1} to Osiris's storage and the phone's storage
+1820	{1} to Osiris's storage. The second copy on the phone's storage was not made: {2}
+1821	{1} to Osiris's storage
 1822	Imported a backup of {1}. Tap it below to put it back.
 1823	Saved the backup to the file you chose
 1824	Restoring…
@@ -1832,11 +1832,11 @@
 1832	C: drive
 1833	Steam's save folder
 1834	Where to keep backups
-1835	Orion's storage and the phone's storage
-1836	Orion's storage only
-1837	Orion's storage and a folder I choose
-1838	Recommended. The second copy, in Orion › Save backups on the phone, stays when Orion is removed
-1839	Backups are lost if Orion is removed
+1835	Osiris's storage and the phone's storage
+1836	Osiris's storage only
+1837	Osiris's storage and a folder I choose
+1838	Recommended. The second copy, in Osiris › Save backups on the phone, stays when Osiris is removed
+1839	Backups are lost if Osiris is removed
 1840	The second copy goes to a folder you choose; you can copy or sync it
 1841	${model.game(id)?.name.orEmpty().ifBlank { 
 1842	What gets backed up
@@ -1845,17 +1845,17 @@
 1845	Stop backing up {1}
 1846	Files the game just wrote: tap one to back it up
 1847	Back this up
-1848	How this works:\n1. Play the game and save once. Orion lists here the files it wrote.\n2. Tap + next to them, then Back up now.\n3. New phone or reinstalled Orion? Use Import a backup, then tap the backup to put it back.
+1848	How this works:\n1. Play the game and save once. Osiris lists here the files it wrote.\n2. Tap + next to them, then Back up now.\n3. New phone or reinstalled Osiris? Use Import a backup, then tap the backup to put it back.
 1849	Nothing new was seen since the last start. Tap Choose what to back up and pick the game's save folders, or play, save, and come back. Have a backup file already? Import a backup.
 1850	Options
 1851	Back up after playing
 1852	A copy after each game that changed these places; the last 10 are kept
 1853	Keep backups in
-1854	Orion only
-1855	Orion and a folder
-1856	Orion and phone
-1857	Backups are lost if Orion is removed. Tap to keep a second copy on the phone's storage too
-1858	Tap to allow Orion to use the phone's storage for the second copy
+1854	Osiris only
+1855	Osiris and a folder
+1856	Osiris and phone
+1857	Backups are lost if Osiris is removed. Tap to keep a second copy on the phone's storage too
+1858	Tap to allow Osiris to use the phone's storage for the second copy
 1859	A second copy is kept in {1}
 1860	Back up now
 1861	Import a backup
@@ -1924,7 +1924,7 @@
 1924	Read the library again
 1925	Finds what you bought since
 1926	Hidden achievement
-1927	This store has no achievements Orion can read.
+1927	This store has no achievements Osiris can read.
 1928	{1} could not be asked.
 1929	Asking {1}…
 1930	This is what the phone last read from {1}.
@@ -1955,7 +1955,7 @@
 1955	{1} to update, {2})}
 1956	Up to date
 1957	Update system files by itself
-1958	Otherwise Orion asks first. Big ones wait for Wi-Fi.
+1958	Otherwise Osiris asks first. Big ones wait for Wi-Fi.
 1959	Undo for {1}
 1960	Back from {1} to {2}
 1961	Use {1}
@@ -1965,13 +1965,13 @@
 1965	All up to date
 1966	Version code {1}
 1967	From other sources
-1968	Only packages that came from Orion are followed here. One from another source is updated from Components.
+1968	Only packages that came from Osiris are followed here. One from another source is updated from Components.
 1969	Use {1}?
 1970	Switch
 1971	 will run
 1972	 on the newer build.
 1973	Stays as it is: your saves and user folders, installed games, registry, drive links and settings, and every game folder you added.
-1974	Changes: the new build's Windows files and libraries replace the container's system files, and the next start sets up the graphics wrapper and Windows components again. Orion keeps a copy of the registry from before. A container updated this way may not start well on the older build again, so test a game before you rely on it.
+1974	Changes: the new build's Windows files and libraries replace the container's system files, and the next start sets up the graphics wrapper and Windows components again. Osiris keeps a copy of the registry from before. A container updated this way may not start well on the older build again, so test a game before you rely on it.
 1975	You can undo this from here afterwards: the registry and the older files are put back.
 1976	Remove the older build too
 1977	Frees {1}. There is no going back to it then.
@@ -1991,7 +1991,7 @@
 1991	The game is uninstalled: its files are deleted from the phone and it goes back to your {1} games, ready to download again. Saves kept inside containers stay.
 1992	{1} {2} · {3}. Saved games kept inside it go too.
 1993	{1} {2}, {3}. They may show file names; look before sharing one.
-1994	The {1} log {2} in the Orion folder are deleted. Games and saves are not touched.
+1994	The {1} log {2} in the Osiris folder are deleted. Games and saves are not touched.
 1995	{1} kept from a game you removed
 1996	{1} of {2} on the phone
 1997	Enter the code sent to {1}.
@@ -1999,7 +1999,7 @@
 1999	playerAchievementGameRecordsBySandbox(epicAccountId: $epicAccountId, sandboxId: $sandboxId) { records { playerAchievements { playerAchievement { achievementName unlocked unlockDate XP } } } } } }
 2000	Back to {1}
 2001	Could not move {1}: {2}
-2002	{1} downloaded. Open Orion to install.
+2002	{1} downloaded. Open Osiris to install.
 2003	Version {1}. {2}
 2004	Steam refused the sign-in{1}.
 2005	. {1} not on the phone any more
@@ -2015,7 +2015,7 @@
 2015	{1} to update, {2}
 2016	{1} · {2}. Saved games kept inside it go too.
 2017	{1}, {2}. They may show file names; look before sharing one.
-2018	Deleted from the Orion folder: {1}. Games and saves are not touched.
+2018	Deleted from the Osiris folder: {1}. Games and saves are not touched.
 2019	1 log file
 2020	{1} log files
 2021	1 container
@@ -2036,11 +2036,11 @@
 2036	{1} are on an older build. Games and saves stay.
 2037	{1}, the shape of this screen
 2038	Seen from about {1}, going by the phone's time zone. Places, brightness, colour and tilt are those of the Hipparcos catalogue for this minute. The figure is set high on the screen to leave the words clear, and the lines are only the usual way of joining it up.
-2039	Orion keeps only Steam's sign-in token, locked to this phone, never your password. Games are fetched from Steam and started by Valve's own client with your licences. Orion is not made or endorsed by Valve.
+2039	Osiris keeps only Steam's sign-in token, locked to this phone, never your password. Games are fetched from Steam and started by Valve's own client with your licences. Osiris is not made or endorsed by Valve.
 2040	The game was installed before this began. Keeping the files lets a later Install put it right. Deleting removes the whole game and its card, saves kept inside its folder too.
 2041	Restore adds what is missing and changes nothing that is there. Containers are made again with the current Wine and their saved settings (component versions are not restored). Games come back when their files are still on the phone.
 2042	{1} from this phone will be put into your {2} account's cloud, where your other computers get them. What the cloud holds now is copied to this phone first.
-2043	Drive C is Orion's own storage: removing Orion or this container removes the game. A game that was set up by an installer may not start from a new place; you can move it back.
+2043	Drive C is Osiris's own storage: removing Osiris or this container removes the game. A game that was set up by an installer may not start from a new place; you can move it back.
 2044	The SD card or USB drive holding {1} was removed, so the game had to stop.
 2045	The SD card or USB drive holding this game was removed, so the game had to stop.
 2046	{1} not on the phone any more
@@ -2080,7 +2080,7 @@
 2080	Holding
 2081	%.1f GHz
 2082	{1} presets
-2083	Orion folder
+2083	Osiris folder
 2084	Where exports and logs are written
 2085	Usual channels
 2086	%.1f MB
@@ -2088,7 +2088,7 @@
 2088	Epic wants a step finished on epicgames.com first (
 2089	). Do that in a browser, then sign in here.
 2090	). Finish that in your browser, then paste the new code.
-2091	Private to Orion, and removed with it
+2091	Private to Osiris, and removed with it
 2092	DXML HUD look
 2093	Compile shaders in the background
 2094	Less stutter; things may appear a moment late
@@ -2101,48 +2101,48 @@
 2101	One colour
 2102	Choose a picture
 2103	Epic does not list this game for your account.
-2104	Epic's answer about this game was not what Orion expects.
+2104	Epic's answer about this game was not what Osiris expects.
 2105	no room to remember the saves
 2106	Epic's account or game name looks wrong.
-2107	These saves are larger than Orion handles ({1} MB).
+2107	These saves are larger than Osiris handles ({1} MB).
 2108	Epic gave no address for a piece of the save.
 2109	A piece of the save from Epic was damaged.
-2110	The save from Epic was not what Orion expects.
+2110	The save from Epic was not what Osiris expects.
 2111	{1} from Epic was damaged.
 2112	no room for the save
 2113	{1} could not be written
 2114	no room for a copy of the cloud
 2115	{1} is too large to be a save file
-2116	These saves are larger than Orion sends ({1} MB).
+2116	These saves are larger than Osiris sends ({1} MB).
 2117	Epic gave no place to send the save to.
 2118	Epic's cloud only
-2119	not an address Orion sends to
+2119	not an address Osiris sends to
 2120	Epic's cloud saves could not be checked: {1}. To play anyway, turn automatic sync off under Cloud saves.
 2121	Epic keeps no cloud saves for this game.
-2122	Orion does not know where this game keeps its saves on the phone.
+2122	Osiris does not know where this game keeps its saves on the phone.
 2123	A piece from Epic was not a chunk file
 2124	A piece from Epic is in a newer format
 2125	A piece from Epic had a bad header
-2126	This game's files are encrypted by Epic (a pre-release download). Orion cannot read them.
+2126	This game's files are encrypted by Epic (a pre-release download). Osiris cannot read them.
 2127	A piece from Epic had the wrong size
 2128	A piece from Epic unpacked to more than it should
 2129	A piece from Epic unpacked to the wrong size
-2130	Epic's answer about this game's download was not what Orion expects.
+2130	Epic's answer about this game's download was not what Osiris expects.
 2131	Epic does not offer a Windows download of this game right now.
 2132	Not enough space: the game needs {1} and {2} is free.
 2133	Epic names no program for this game. Its folder is {1}: add the program from there.
 2134	The game's program ({1}) is not among its files.
 2135	A downloaded file did not match Epic's checksum: {1}
 2136	Could not put {1} in place
-2137	A piece of the game has a name Orion will not fetch
+2137	A piece of the game has a name Osiris will not fetch
 2138	A downloaded piece did not match Epic's checksum
 2139	A piece of the game could not be fetched
-2140	Epic's file list holds a path Orion will not write: {1}
+2140	Epic's file list holds a path Osiris will not write: {1}
 2141	Epic's file list names a file twice: {1}
-2142	Epic's library was not what Orion expects
-2143	This build of the game is encrypted by Epic (a pre-release download). Orion cannot read it.
-2144	Epic describes this game in a newer format than this version of Orion reads.
-2145	Epic's reply was not what Orion expects
+2142	Epic's library was not what Osiris expects
+2143	This build of the game is encrypted by Epic (a pre-release download). Osiris cannot read it.
+2144	Epic describes this game in a newer format than this version of Osiris reads.
+2145	Epic's reply was not what Osiris expects
 2146	Epic's reply is larger than expected
 2147	Sign in to Epic again.
 2148	GOG's reply is larger than expected
@@ -2150,49 +2150,49 @@
 2150	GOG's cloud only
 2151	GOG's cloud saves could not be checked: {1}. To play anyway, turn automatic sync off under Cloud saves.
 2152	GOG keeps no cloud saves for this game.
-2153	GOG's file list was not what Orion expects.
-2154	This game's download uses a part Orion does not read yet.
-2155	A file in this game's download has a name Orion will not write.
-2156	GOG's download link was not what Orion expects.
-2157	GOG's list of builds was not what Orion expects.
-2158	GOG's build entry was not what Orion expects.
-2159	GOG's list of what the account owns was not what Orion expects.
-2160	GOG's build manifest was not what Orion expects.
+2153	GOG's file list was not what Osiris expects.
+2154	This game's download uses a part Osiris does not read yet.
+2155	A file in this game's download has a name Osiris will not write.
+2156	GOG's download link was not what Osiris expects.
+2157	GOG's list of builds was not what Osiris expects.
+2158	GOG's build entry was not what Osiris expects.
+2159	GOG's list of what the account owns was not what Osiris expects.
+2160	GOG's build manifest was not what Osiris expects.
 2161	The game's files name no program to start. Its folder is {1}: add the program from there.
 2162	GOG gives this game no cloud identity, so it has no cloud saves or achievements.
 2163	A downloaded file did not match GOG's checksum: {1}
 2164	A downloaded piece did not match GOG's checksum
 2165	An unpacked piece did not match GOG's checksum
 2166	A piece unpacked to the wrong size
-2167	GOG's list was not what Orion expects
-2168	GOG's reply was not what Orion expects
+2167	GOG's list was not what Osiris expects
+2168	GOG's reply was not what Osiris expects
 2169	Sign in to GOG again.
 2170	The update was not downloaded
-2171	The Orion folder cannot be written. Allow Orion to manage files in its settings.
-2172	This backup is from a newer Orion
-2173	The backup holds a name Orion will not use
+2171	The Osiris folder cannot be written. Allow Osiris to manage files in its settings.
+2172	This backup is from a newer Osiris
+2173	The backup holds a name Osiris will not use
 2174	The backup holds too many files
-2175	The backup is larger than Orion expects
-2176	This is not an Orion backup
+2175	The backup is larger than Osiris expects
+2176	This is not an Osiris backup
 2177	no drive letter is free
 2178	There is not enough free space
 2179	The server is busy
 2180	The download had to start again
 2181	The server answered {1}
-2182	This is not the file Orion expected
+2182	This is not the file Osiris expected
 2183	The file is bigger than it should be
 2184	The file is far bigger than it should be
 2185	The download was cut short
-2186	This is not the file Orion expected, so it was not used
+2186	This is not the file Osiris expected, so it was not used
 2187	The file could not be saved
-2188	The server sent Orion to an address that is not secure
+2188	The server sent Osiris to an address that is not secure
 2189	The server gave no address
-2190	The server sent Orion round in circles
+2190	The server sent Osiris round in circles
 2191	No address to download from
 2192	The game is no longer in the library
 2193	The game has changed meanwhile
 2194	There is not enough room
-2195	Orion cannot write to {1}
+2195	Osiris cannot write to {1}
 2196	The copy could not be put in place
 2197	The program did not arrive
 2198	The game's old place could not be set aside
@@ -2214,13 +2214,13 @@
 2214	The file cannot be read
 2215	That is not a touch layout
 2216	bad game id
-2217	The list of downloads is signed with a key this Orion does not know
+2217	The list of downloads is signed with a key this Osiris does not know
 2218	The list of downloads is not signed properly, so it was not used
 2219	The list of downloads could not be read
-2220	The list of downloads is not in a form this Orion understands
+2220	The list of downloads is not in a form this Osiris understands
 2221	The list of downloads is older than one already seen, so it was not used
 2222	The list of downloads is out of date
-2223	This version of Orion does not know where to download from
+2223	This version of Osiris does not know where to download from
 2224	The list of downloads could not be saved
 2225	{1} must be downloaded before this game can start, and the phone has no internet connection. Connect to the internet and try again, or choose another version in the game's settings.
 2226	{1} is not on this phone yet and could not be downloaded: {2}
@@ -2235,21 +2235,21 @@
 2235	That is not a {1} preset
 2236	Program Files (x86)
 2237	The download stopped early
-2238	{1} is not the file Orion expected, so it was not used
+2238	{1} is not the file Osiris expected, so it was not used
 2239	{1} is not in {2}
 2240	A half-written file is shorter than its note says
 2241	No space left
 2242	Read-only file system
-2243	Orion could not find what it needs to download
-2244	The system files that are online are not for this version of Orion. Update Orion, then try again
-2245	Orion needs about {1} free on the phone
+2243	Osiris could not find what it needs to download
+2244	The system files that are online are not for this version of Osiris. Update Osiris, then try again
+2245	Osiris needs about {1} free on the phone
 2246	A downloaded file did not check out. Try again
 2247	The system files could not be unpacked. Check that the phone has a few gigabytes free
 2248	The {1} wrapper is not on this phone
 2249	{1} is not in the {2} wrapper's file
 2250	Could not put the {1} wrapper in place
 2251	This backup cannot be read.
-2252	Orion cannot tell where {1} belongs now.
+2252	Osiris cannot tell where {1} belongs now.
 2253	This backup names a file outside its folder.
 2254	{1} cannot be made.
 2255	{1} holds too much for a save backup. Choose the folders the saves are in.
@@ -2261,7 +2261,7 @@
 2261	The folder {1} cannot be made.
 2262	The copy cannot be finished.
 2263	That file is too big to be a save backup.
-2264	That file is not a save backup made by Orion.
+2264	That file is not a save backup made by Osiris.
 2265	The backup could not be added.
 2266	The backup could not be deleted.
 2267	The request could not be handed over
@@ -2280,16 +2280,16 @@
 2280	Valve's server answered {1}
 2281	Valve's file is larger than expected
 2282	no room for the client's record
-2283	Steam keeps {1} encrypted; Orion cannot fetch it
+2283	Steam keeps {1} encrypted; Osiris cannot fetch it
 2284	Steam gave no safe address for {1}
 2285	Steam's file server answered {1}
 2286	{1} did not arrive as Steam described it
 2287	A cloud file is too large
 2288	An empty archive came from Steam
-2289	Steam wants {1} encrypted; Orion cannot send it
+2289	Steam wants {1} encrypted; Osiris cannot send it
 2290	Steam did not accept {1}
 2291	Sign in to Steam first.
-2292	Orion has no information about this game. Open the Steam page once.
+2292	Osiris has no information about this game. Open the Steam page once.
 2293	Steam did not answer in time
 2294	unreadable app information
 2295	this account name cannot be handed over
@@ -2324,7 +2324,7 @@
 2324	Steam did not answer
 2325	The sign-in has run out. Sign in again.
 2326	Steam offered no way to confirm this sign-in.
-2327	Steam asks for a confirmation Orion does not have. Sign in with a code instead.
+2327	Steam asks for a confirmation Osiris does not have. Sign in with a code instead.
 2328	Steam's answer held no account
 2329	Steam did not say who is signed in
 2330	Steam did not give this game's achievements ({1}).
@@ -2340,7 +2340,7 @@
 2340	Saving the file…
 2341	That file could not be written.
 2342	Phone storage › 
-2343	Orion's storage › 
+2343	Osiris's storage › 
 2344	Looked {1}
 2345	Game {1} FPS  →  shown {2} FPS  ({3}×, {4} ms a frame)
 2346	Game {1} FPS: not generating (too slow, too fast or paused)

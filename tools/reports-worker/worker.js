@@ -1,4 +1,4 @@
-// Orion crash-report intake (Cloudflare Worker + R2).
+// Osiris crash-report intake (Cloudflare Worker + R2).
 //
 // The app sends one small zip with POST /v1/report, and only from the phones of players who agreed to it. This
 // keeps the zip in a private R2 bucket and says nothing back. It stores no address and no header of the sender:

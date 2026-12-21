@@ -1,4 +1,4 @@
-# Orion: replacing every old screen
+# Osiris: replacing every old screen
 
 Goal (2026-12-04): the whole app on the new front end. Simplify, improve, remove what does nothing, and check on the phone
 that every setting that stays has an effect and that games start.

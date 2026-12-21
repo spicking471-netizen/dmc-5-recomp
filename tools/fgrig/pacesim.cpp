@@ -1,4 +1,4 @@
-// Orion FG pacing simulator: drives app/src/main/cpp/orion/renderer/fg_pacing.hpp (the code the renderer runs) in virtual time against a model of
+// Osiris FG pacing simulator: drives app/src/main/cpp/osiris/renderer/fg_pacing.hpp (the code the renderer runs) in virtual time against a model of
 // the game, the GPU and the display, and scores what the player would see: frames a second, how much of the game's own speed the generation
 // costs, how even the motion is (judder) and how often a frame is held, repeated or late.
 //
@@ -21,7 +21,7 @@
 #include <string>
 #include <vector>
 
-#include "../../app/src/main/cpp/orion/renderer/fg_pacing.hpp"
+#include "../../app/src/main/cpp/osiris/renderer/fg_pacing.hpp"
 
 struct Config {
     double refresh = 120;

@@ -1,11 +1,11 @@
-# QNN probe (measurement only; not part of the Orion app)
+# QNN probe (measurement only; not part of the Osiris app)
 
 A throwaway Android app that times a flow-network-sized convolution stack on Qualcomm's own runtime (QNN)
 through ONNX Runtime's QNN backend (`com.microsoft.onnxruntime:onnxruntime-android-qnn`, MIT, which pulls
 Qualcomm's `com.qualcomm.qti:qnn-runtime`). Nothing from Qualcomm is in this repository: Gradle downloads it.
 Its licence (Qualcomm AI Hub Model License) allows benchmarking, but allows distribution only inside an
 application, never standalone, and carries use restrictions and a covenant not to assert; see
-docs/framegen/PHASE1_FINDINGS.md for why Orion does not ship it.
+docs/framegen/PHASE1_FINDINGS.md for why Osiris does not ship it.
 
 Build: `python gen_models.py`, copy `models/*.onnx` to `app/src/main/assets/`, add a Gradle wrapper, `./gradlew assembleDebug`.
 Run: `adb shell am start -n qnn.probe/.Probe`, then `adb logcat -s QNNPROBE:I`.

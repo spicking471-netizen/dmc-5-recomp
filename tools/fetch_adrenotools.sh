@@ -5,7 +5,7 @@
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DEST=$ROOT/app/src/main/cpp/adrenotools
-REPO=https://github.com/bylaws/libadrenotools.git
+REPO=https://github.com/Pipetto-crypto/libadrenotools.git
 # Optional: pin a commit/tag with ADRENOTOOLS_REF=<ref>
 REF=${ADRENOTOOLS_REF:-}
 

@@ -10,7 +10,7 @@ import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "app/src/main/java/com/orion/emu"
+SRC = ROOT / "app/src/main/java/com/osiris/emu"
 OUT = Path(__file__).with_name("source.json")
 
 LITERAL = re.compile(r'"((?:[^"\\\n]|\\.)*)"')
@@ -33,9 +33,9 @@ SKIP_DIRS = {"xserver", "xconnector", "xenvironment", "winhandler", "inputcontro
 COUNTED = re.compile(r'counted\([^"\n]*?,\s*"([^"]+)",\s*"([^"]+)"\)')
 FORMATTED = re.compile(r'String\.format\("((?:[^"\\\n]|\\.)*%[sd](?:[^"\\\n]|\\.)*)"')  # Java String.format("... %s ...", x)
 WORD = re.compile(r"[A-Za-z]{2,}")
-# words that look like labels but are protocol names, file formats or product names: never shown as Orion's own text
+# words that look like labels but are protocol names, file formats or product names: never shown as Osiris's own text
 NOT_TEXT = {"'wght' 600", "Renderer", "Comments", "42 Orionis", "Theta Orionis", "Hatysa", "Mu Orionis", "Nu Orionis", "Xi Orionis", "Pi1 Orionis", "Pi2 Orionis", "Tabit", "Pi4 Orionis", "Pi5 Orionis", "Pi6 Orionis", "shader cache", "my games", "saved games", "Public", "Easy Anti-Cheat", "nProtect GameGuard", "English", "Unity", "Unreal Engine", "Source", "-screen-width {1} -screen-height {2} -screen-fullscreen 1", "-ResX={1} -ResY={2}", "program files", "program files (x86)", "gog games",
-            "pen drive", "mass storage", "external drive", "card reader", "sd card", "micro sd", "memory card", "tf card", "Bannerlator", "Epic Games", "Offset", "Accept", "Authorization", "Orion", "Bearer {1}", "Etag", "Range", "charge counter", "Zink", "Vulkan", "Steam", "Wine vkd3d",
+            "pen drive", "mass storage", "external drive", "card reader", "sd card", "micro sd", "memory card", "tf card", "Bannerlator", "Epic Games", "Offset", "Accept", "Authorization", "Osiris", "Bearer {1}", "Etag", "Range", "charge counter", "Zink", "Vulkan", "Steam", "Wine vkd3d",
             "CPU {1}°", "CPU 00°", "GPU {1}°", "GPU 00°", "[Desktop Entry]\nName={1}\nExec=env WINEPREFIX=\"{2}\" wine {3}\nType=Application\nStartupNotify=true\n"}
 
 
@@ -176,7 +176,7 @@ def reads_like_text(key):
 
 
 # the screens people see most come first, so a language that is only partly done still covers the main flows
-FIRST = ["ingame/GameMenu", "ui/LibraryScreen", "ui/GameScreen", "ui/FirstStartScreen", "ui/SettingsScreen", "ui/PreferencesScreen", "ui/OrionApp",
+FIRST = ["ingame/GameMenu", "ui/LibraryScreen", "ui/GameScreen", "ui/FirstStartScreen", "ui/SettingsScreen", "ui/PreferencesScreen", "ui/OsirisApp",
          "ui/AddGameScreen", "ui/SteamScreen", "ui/EpicScreen", "ui/GogScreen", "ui/ContainersScreen", "ui/SetupScreen"]
 IDS = Path(__file__).with_name("ids.tsv")
 
