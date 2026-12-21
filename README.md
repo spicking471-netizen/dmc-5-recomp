@@ -3,10 +3,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="logo.png" />
-  <img src="logo.png" width="280" alt="Orion Emu" />
+  <img src="logo.png" width="280" alt="Osiris Emu" />
 </picture>
 
 ### Run Windows PC games and applications on Android
+
+_Osiris is a fork of [Orion Emu](https://github.com/GunaCharanTeja/Orion) (GPL-3.0)._
 
 <a href="https://github.com/GunaCharanTeja/Orion/releases"><img src="https://img.shields.io/badge/Download-Beta_1-F59E0B?style=for-the-badge&logo=android&logoColor=white" alt="Download Beta 1" /></a>
 <img src="https://img.shields.io/badge/Android-9%2B%20(arm64--v8a)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 9+ arm64-v8a" />
@@ -21,7 +23,7 @@
 
 <br /><br />
 
-<img src="docs/images/game-launch.png" width="800" alt="Launching a PC game in Orion Emu" />
+<img src="docs/images/game-launch.png" width="800" alt="Launching a PC game in Osiris Emu" />
 
 </div>
 
@@ -33,14 +35,14 @@
 
 **Unified Library**
 
-<img src="docs/images/library.png" width="22%" alt="Orion Emu Unified Library" />
+<img src="docs/images/library.png" width="22%" alt="Osiris Emu Unified Library" />
 <img src="docs/images/library-stores.png" width="22%" alt="Unified Library with Steam, GOG, and Epic Games" />
 <img src="docs/images/library-catalog.png" width="22%" alt="Unified Library catalog" />
 <img src="docs/images/library-epic.png" width="22%" alt="Unified Library storefronts" />
 
 **Game Page**
 
-<img src="docs/images/game-installed.png" width="32%" alt="Orion Emu Game Page" />
+<img src="docs/images/game-installed.png" width="32%" alt="Osiris Emu Game Page" />
 <img src="docs/images/game-store.png" width="32%" alt="Game Page download view" />
 
 </div>
@@ -80,19 +82,19 @@
 
 ## AI Usage
 
-Portions of Orion Emu's Android UI, tooling, tests, and documentation were developed with assistance from AI coding tools under human direction, review, and device testing.
+Portions of Osiris Emu's Android UI, tooling, tests, and documentation were developed with assistance from AI coding tools under human direction, review, and device testing.
 
 ---
 
 ## Credits & License
 
-Orion Emu is free software under the **GNU General Public License, version 3**. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for full component notices and attributions.
+Osiris Emu is free software under the **GNU General Public License, version 3**. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for full component notices and attributions.
 
 **Based on** [Winlator](https://github.com/brunodev85/winlator) by BrunoSX and the forks by [coffincolors](https://github.com/coffincolors/winlator) and [Pipetto-crypto](https://github.com/Pipetto-crypto/winlator).
 
 **Components and adaptations from:**
 
-- **Apps and frontends:** [DroidDeck](https://github.com/Droid-Deck/DroidDeck), [GameNative](https://github.com/utkarshdalal/GameNative), Madeira Dock, [BCD](https://github.com/thebcd69/bcd-games), [ZeroFG](https://github.com/hy300leosquizz-ctrl/ZeroFG) (the base of Orion FG)
+- **Apps and frontends:** [DroidDeck](https://github.com/Droid-Deck/DroidDeck), [GameNative](https://github.com/utkarshdalal/GameNative), Madeira Dock, [BCD](https://github.com/thebcd69/bcd-games), [ZeroFG](https://github.com/hy300leosquizz-ctrl/ZeroFG) (the base of Osiris FG)
 - **Drivers:** [Banners-Turnip](https://github.com/The412Banner/Banners-Turnip), [Mesa](https://www.mesa3d.org), PanVK builds by zenithblue-oss, faux123 and FristOneRR, Adreno driver builds by The412Banner, StevenMXZ, whitebelyash, WinNative and Weab-chan
 - **Emulation:** [FEX-Emu](https://github.com/FEX-Emu/FEX), [Box64](https://github.com/ptitSeb/box64)
 - **Graphics translation:** [DXVK](https://github.com/doitsujin/dxvk), [VKD3D-Proton](https://github.com/HansKristian-Work/vkd3d-proton), [D8VK](https://github.com/AlpyneDreams/d8vk), [CNC DDraw](https://github.com/FunkyFr3sh/cnc-ddraw), DXMali
