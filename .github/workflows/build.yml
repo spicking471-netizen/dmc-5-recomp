@@ -29,6 +29,8 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: gradle
+      - name: Fetch libadrenotools
+        run: sh tools/fetch_adrenotools.sh
       - run: chmod +x gradlew
       - name: Unit tests and debug build
         env:
@@ -54,6 +56,8 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: gradle
+      - name: Fetch libadrenotools
+        run: sh tools/fetch_adrenotools.sh
       - run: chmod +x gradlew
       - name: The tag must match the app's version
         run: |
