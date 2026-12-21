@@ -26,7 +26,7 @@ Valve's client components and games are obtained separately under Valve's and
 their publishers' terms and are not part of this repository or its releases.
 Third-party notices: THIRD-PARTY-NOTICES.md and notices/.
 
-Source: the steamdock folder of Orion, a modified copy of https://github.com/125hz/madeira-dock (MODIFICATIONS.md).
+Source: the steamdock folder of Osiris, a modified copy of https://github.com/125hz/madeira-dock (MODIFICATIONS.md).
 
 
 ==== LICENSE-EXCEPTION.md (Madeira Converter Exception) ====
