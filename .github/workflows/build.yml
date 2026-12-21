@@ -29,12 +29,12 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: gradle
-      - name: Fetch libadrenotools
+      - name: Fetch libadrenotools if the submodule came empty
         run: sh tools/fetch_adrenotools.sh
       - run: chmod +x gradlew
       - name: Unit tests and debug build
         env:
-          ORION_SGDB_KEY: ${{ secrets.ORION_SGDB_KEY }}
+          OSIRIS_SGDB_KEY: ${{ secrets.OSIRIS_SGDB_KEY }}
         run: ./gradlew testDebugUnitTest assembleDebug
       - uses: actions/upload-artifact@v4
         with:
@@ -56,7 +56,7 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
           cache: gradle
-      - name: Fetch libadrenotools
+      - name: Fetch libadrenotools if the submodule came empty
         run: sh tools/fetch_adrenotools.sh
       - run: chmod +x gradlew
       - name: The tag must match the app's version
@@ -68,44 +68,44 @@ jobs:
           fi
       - name: Restore the release key
         env:
-          KEYSTORE_BASE64: ${{ secrets.ORION_KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.ORION_KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.ORION_KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.ORION_KEY_PASSWORD }}
+          KEYSTORE_BASE64: ${{ secrets.OSIRIS_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.OSIRIS_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.OSIRIS_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.OSIRIS_KEY_PASSWORD }}
         run: |
-          test -n "$KEYSTORE_BASE64" || { echo "ORION_KEYSTORE_BASE64 is not set" >&2; exit 1; }
-          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/orion.jks"
+          test -n "$KEYSTORE_BASE64" || { echo "OSIRIS_KEYSTORE_BASE64 is not set" >&2; exit 1; }
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/osiris.jks"
           {
-            echo "storeFile=$RUNNER_TEMP/orion.jks"
+            echo "storeFile=$RUNNER_TEMP/osiris.jks"
             echo "storePassword=$KEYSTORE_PASSWORD"
             echo "keyAlias=$KEY_ALIAS"
             echo "keyPassword=$KEY_PASSWORD"
           } > "$RUNNER_TEMP/keystore.properties"
       - name: Build the release APK
         env:
-          ORION_KEYSTORE_PROPS: ${{ runner.temp }}/keystore.properties
+          OSIRIS_KEYSTORE_PROPS: ${{ runner.temp }}/keystore.properties
           # where a phone looks for its downloads, the public keys that sign them, and where crash reports go. The first two
           # are required: without them a release cannot fetch its system files on first start.
-          ORION_MANIFEST_URLS: ${{ secrets.ORION_MANIFEST_URLS }}
-          ORION_MANIFEST_KEYS: ${{ secrets.ORION_MANIFEST_KEYS }}
-          ORION_MANIFEST_CHANNEL: ${{ vars.ORION_MANIFEST_CHANNEL || 'stable' }}
-          ORION_REPORT_URL: ${{ vars.ORION_REPORT_URL }}
-          ORION_SGDB_KEY: ${{ secrets.ORION_SGDB_KEY }}
+          OSIRIS_MANIFEST_URLS: ${{ secrets.OSIRIS_MANIFEST_URLS }}
+          OSIRIS_MANIFEST_KEYS: ${{ secrets.OSIRIS_MANIFEST_KEYS }}
+          OSIRIS_MANIFEST_CHANNEL: ${{ vars.OSIRIS_MANIFEST_CHANNEL || 'stable' }}
+          OSIRIS_REPORT_URL: ${{ vars.OSIRIS_REPORT_URL }}
+          OSIRIS_SGDB_KEY: ${{ secrets.OSIRIS_SGDB_KEY }}
         run: |
-          test -n "$ORION_MANIFEST_URLS" || { echo "ORION_MANIFEST_URLS is not set: this APK could not download its system files" >&2; exit 1; }
-          test -n "$ORION_MANIFEST_KEYS" || { echo "ORION_MANIFEST_KEYS is not set: this APK could not trust any download" >&2; exit 1; }
+          test -n "$OSIRIS_MANIFEST_URLS" || { echo "OSIRIS_MANIFEST_URLS is not set: this APK could not download its system files" >&2; exit 1; }
+          test -n "$OSIRIS_MANIFEST_KEYS" || { echo "OSIRIS_MANIFEST_KEYS is not set: this APK could not trust any download" >&2; exit 1; }
           ./gradlew assembleRelease
       - name: Name it and hash it
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/*.apk "dist/Orion-${GITHUB_REF_NAME}.apk"
-          (cd dist && sha256sum "Orion-${GITHUB_REF_NAME}.apk" > "Orion-${GITHUB_REF_NAME}.apk.sha256")
+          cp app/build/outputs/apk/release/*.apk "dist/Osiris-${GITHUB_REF_NAME}.apk"
+          (cd dist && sha256sum "Osiris-${GITHUB_REF_NAME}.apk" > "Osiris-${GITHUB_REF_NAME}.apk.sha256")
       - name: Remove the key from the runner
         if: always()
-        run: rm -f "$RUNNER_TEMP/orion.jks" "$RUNNER_TEMP/keystore.properties"
+        run: rm -f "$RUNNER_TEMP/osiris.jks" "$RUNNER_TEMP/keystore.properties"
       - name: Attach to the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" dist/* --draft --title "Orion ${GITHUB_REF_NAME}" --generate-notes \
+          gh release create "${GITHUB_REF_NAME}" dist/* --draft --title "Osiris ${GITHUB_REF_NAME}" --generate-notes \
             || gh release upload "${GITHUB_REF_NAME}" dist/* --clobber
