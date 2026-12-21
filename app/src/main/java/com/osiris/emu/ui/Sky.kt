@@ -270,7 +270,7 @@ fun SkyLapseLabel(modifier: Modifier = Modifier) {
         while (true) withFrameNanos { time = SkyClock.time(it) }
     }
     val shown = android.text.format.DateFormat.getTimeFormat(context).format(java.util.Date(time))
-    SkyNote("$shown  ·  ${orionWhere(time, observer)}", modifier)
+    SkyNote("$shown  ·  ${osirisWhere(time, observer)}", modifier)
 }
 
 @Composable
@@ -282,7 +282,7 @@ private fun SkyNote(words: String, modifier: Modifier) {
 }
 
 /** How high Orion stands at [time] and which way to look. */
-fun orionWhere(time: Long, observer: Astronomy.Observer): String {
+fun osirisWhere(time: Long, observer: Astronomy.Observer): String {
     val julian = Astronomy.julianDay(time)
     val (ra, dec) = Astronomy.precessed(OrionStars.centreRa, OrionStars.centreDec, julian)
     val seen = Astronomy.horizontal(ra, dec, julian, observer)
@@ -301,7 +301,7 @@ fun orionWhere(time: Long, observer: Astronomy.Observer): String {
 }
 
 /** The next time Orion's middle rises or sets, as a time of day on the phone. */
-fun orionNext(time: Long, observer: Astronomy.Observer, rising: Boolean): Long? {
+fun osirisNext(time: Long, observer: Astronomy.Observer, rising: Boolean): Long? {
     val julian = Astronomy.julianDay(time)
     val (ra, dec) = Astronomy.precessed(OrionStars.centreRa, OrionStars.centreDec, julian)
     return Astronomy.untilHorizon(ra, dec, julian, observer, rising)?.let { time + it }
