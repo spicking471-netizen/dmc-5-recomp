@@ -342,7 +342,7 @@ static void gamepad_event(const SDL_Event *e)
     pad_publish();
 }
 
-JNIEXPORT void JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeSetPad(JNIEnv *env, jclass cls, jint buttons, jint lt, jint rt,
+JNIEXPORT void JNICALL Java_com_osiris_emu_nativeport_NativePortActivity_nativeSetPad(JNIEnv *env, jclass cls, jint buttons, jint lt, jint rt,
                                                                        jint lx, jint ly, jint rx, jint ry)
 {
     (void)env; (void)cls;
@@ -362,7 +362,7 @@ static void *tap_thread(void *arg)
     return NULL;
 }
 
-JNIEXPORT void JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeTap(JNIEnv *env, jclass cls, jfloat x, jfloat y)
+JNIEXPORT void JNICALL Java_com_osiris_emu_nativeport_NativePortActivity_nativeTap(JNIEnv *env, jclass cls, jfloat x, jfloat y)
 {
     (void)env; (void)cls;
     int px = (int)(x * (float)(g_sw > 0 ? g_sw : 1280));
@@ -372,7 +372,7 @@ JNIEXPORT void JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeTa
     if (pthread_create(&th, NULL, tap_thread, (void *)(uintptr_t)packed) == 0) pthread_detach(th);
 }
 
-JNIEXPORT void JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeLook(JNIEnv *env, jclass cls, jfloat dx, jfloat dy)
+JNIEXPORT void JNICALL Java_com_osiris_emu_nativeport_NativePortActivity_nativeLook(JNIEnv *env, jclass cls, jfloat dx, jfloat dy)
 {
     (void)env; (void)cls;
     int mx = (int)(dx * (float)(g_sw > 0 ? g_sw : 1280) * 1.2f);
@@ -383,7 +383,7 @@ JNIEXPORT void JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeLo
 extern void w64_jit_stats(uint64_t *compiled_out, uint64_t *cached_out) __attribute__((weak));
 extern uint64_t hp_native_present_count(void) __attribute__((weak));
 
-JNIEXPORT jlongArray JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeBootStats(JNIEnv *env, jclass cls)
+JNIEXPORT jlongArray JNICALL Java_com_osiris_emu_nativeport_NativePortActivity_nativeBootStats(JNIEnv *env, jclass cls)
 {
     (void)cls;
     uint64_t comp = 0, cached = 0;
@@ -395,7 +395,7 @@ JNIEXPORT jlongArray JNICALL Java_com_orion_emu_nativeport_NativePortActivity_na
     return out;
 }
 
-JNIEXPORT void JNICALL Java_com_orion_emu_nativeport_NativePortActivity_nativeKey(JNIEnv *env, jclass cls, jint vk, jboolean down)
+JNIEXPORT void JNICALL Java_com_osiris_emu_nativeport_NativePortActivity_nativeKey(JNIEnv *env, jclass cls, jint vk, jboolean down)
 {
     (void)env; (void)cls;
     if (vk) w64_user32_key((int)vk, down ? 1 : 0);
@@ -569,8 +569,8 @@ static void seed_re2_config(const char *userdir, int sw, int sh, int fps_cap, co
 __attribute__((visibility("default"))) int SDL_main(int argc, char *argv[])
 {
     env_from_property();
-    snprintf(w64_gamedir, sizeof w64_gamedir, "%s", argc > 1 ? argv[1] : "/sdcard/Android/data/com.orion.emu/files/native/re3/game");
-    snprintf(w64_userdir, sizeof w64_userdir, "%s", argc > 2 ? argv[2] : "/sdcard/Android/data/com.orion.emu/files/native/re3/user");
+    snprintf(w64_gamedir, sizeof w64_gamedir, "%s", argc > 1 ? argv[1] : "/sdcard/Android/data/com.osiris.emu/files/native/re3/game");
+    snprintf(w64_userdir, sizeof w64_userdir, "%s", argc > 2 ? argv[2] : "/sdcard/Android/data/com.osiris.emu/files/native/re3/user");
     mkdir(w64_userdir, 0777);
     setenv("DXVK_STATE_CACHE_PATH", w64_userdir, 0);
     setenv("DXVK_LOG_PATH", w64_userdir, 0);

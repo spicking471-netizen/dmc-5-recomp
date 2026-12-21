@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Orion Emu (Vulkan 1.1 support, see NOTICE.md).
+// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Osiris Emu (Vulkan 1.1 support, see NOTICE.md).
 #pragma once
 
 #include <cstdint>
@@ -76,7 +76,7 @@ struct VulkanContext {
 
   const VkAllocationCallbacks* allocator = nullptr;
 
-  // Orion: a pipeline cache for every pipeline the engine makes (VK_NULL_HANDLE: none). The host keeps it on disk, so the engine's start, a change of
+  // Osiris: a pipeline cache for every pipeline the engine makes (VK_NULL_HANDLE: none). The host keeps it on disk, so the engine's start, a change of
   // cost tier and the next launch do not compile every shader again.
   VkPipelineCache pipeline_cache = VK_NULL_HANDLE;
 };
@@ -129,7 +129,7 @@ struct CreateInfo {
   // for the Interpolator's life: the host makes a new one to change them.
   uint32_t zero_options = 0;
 
-  // Orion: the dense-flow engine's cost steps (Mode::kReallyZero only; DfOption bits), fixed for the Interpolator's life. 0 is the full engine.
+  // Osiris: the dense-flow engine's cost steps (Mode::kReallyZero only; DfOption bits), fixed for the Interpolator's life. 0 is the full engine.
   uint32_t df_options = 0;
 };
 
@@ -146,7 +146,7 @@ enum ZeroOption : uint32_t {
   kZeroQuarterBase = 2u,
 };
 
-// CreateInfo::df_options (Orion): what the dense-flow engine gives up for time, each step measured in the lab (tools/fgrig) against the full engine.
+// CreateInfo::df_options (Osiris): what the dense-flow engine gives up for time, each step measured in the lab (tools/fgrig) against the full engine.
 enum DfOption : uint32_t {
   // The final pass reads the two colours bilinearly, not through the sharp five-tap filter with its clamp: about a fifth of the pass's
   // texture work and, on a Mali, the register pressure that halves its occupancy; the picture is a little softer on fine detail.
@@ -165,7 +165,7 @@ enum DfOption : uint32_t {
 
 class AlgorithmContext;
 
-// Orion: the engine's internal images and buffers, for a self-test that compares what two drivers computed pass by pass.
+// Osiris: the engine's internal images and buffers, for a self-test that compares what two drivers computed pass by pass.
 struct DebugSurface {
   const char* name = "";
   VkImage image = VK_NULL_HANDLE;    // an image (kept in VK_IMAGE_LAYOUT_GENERAL), or
@@ -186,10 +186,10 @@ class Interpolator {
   Interpolator(const Interpolator&) = delete;
   Interpolator& operator=(const Interpolator&) = delete;
 
-  // Orion: lists the first context's internal surfaces (empty for an engine that does not offer them).
+  // Osiris: lists the first context's internal surfaces (empty for an engine that does not offer them).
   void DebugSurfaces(std::vector<DebugSurface>* out) const;
 
-  // Orion: true when the half-precision shader forms are the ones running (Capabilities::shader_float16_enabled, and the driver took them).
+  // Osiris: true when the half-precision shader forms are the ones running (Capabilities::shader_float16_enabled, and the driver took them).
   bool HalfPrecision() const;
 
   // Allocates/reallocates the internal working resources.

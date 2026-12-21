@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// Orion addition: a debug aid for rigs and the phone self-test, never switched on in a game.
+// Osiris addition: a debug aid for rigs and the phone self-test, never switched on in a game.
 // When ActivePassTiming() points at a PassTiming, the engine writes a bottom-of-pipe timestamp after every dispatch it records, into `pool`
 // at index `used` (then counts up), and notes which pass it was. The caller writes timestamp 0 itself before Interpolate; pass i then took
 // stamp[i + 1] - stamp[i] (barrier drain included, which belongs to the pass that produced the data).

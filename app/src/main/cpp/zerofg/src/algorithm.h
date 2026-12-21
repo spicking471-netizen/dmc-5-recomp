@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Orion Emu (Vulkan 1.1 support, see NOTICE.md).
+// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Osiris Emu (Vulkan 1.1 support, see NOTICE.md).
 #pragma once
 
 #include <memory>
@@ -33,7 +33,7 @@ class AlgorithmContext {
 
   virtual void DebugSurfaces(std::vector<DebugSurface>* /*out*/) const {}
 
-  // Orion: the engine runs its half-precision shader forms (shaderFloat16 enabled by the caller, and the driver took them).
+  // Osiris: the engine runs its half-precision shader forms (shaderFloat16 enabled by the caller, and the driver took them).
   virtual bool HalfPrecision() const { return false; }
 };
 

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Orion Emu (Vulkan 1.1 support, see NOTICE.md).
+// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Osiris Emu (Vulkan 1.1 support, see NOTICE.md).
 #include "zerofg/zerofg.h"
 
 #include <cmath>
@@ -43,7 +43,7 @@ std::unique_ptr<Interpolator> Interpolator::Create(
       resolved_backend != Backend::kQcom) {
     return fail(Status::kUnsupported);
   }
-  // Orion's floor: an effective Vulkan 1.1 device (upstream: 1.3 with synchronization2; the barriers are translated here when the
+  // Osiris's floor: an effective Vulkan 1.1 device (upstream: 1.3 with synchronization2; the barriers are translated here when the
   // driver has not got it, and the shaders are SPIR-V 1.3).
   if (create_info.capabilities.effective_api_version < VK_API_VERSION_1_1) {
     return fail(Status::kUnsupported);

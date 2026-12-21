@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Orion Emu (Vulkan 1.1 support, see NOTICE.md).
+// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Osiris Emu (Vulkan 1.1 support, see NOTICE.md).
 #pragma once
 
 #include <vulkan/vulkan.h>
@@ -65,11 +65,11 @@ struct VulkanDispatch {
   PFN_vkCmdWriteTimestamp cmd_write_timestamp = nullptr;
   PFN_vkCmdPipelineBarrier cmd_pipeline_barrier = nullptr;
   PFN_vkCmdPipelineBarrier2 cmd_pipeline_barrier_2 = nullptr;
-  // Orion: set by the context from the host's capabilities: only a device that was created with synchronization2 enabled may be given it.
+  // Osiris: set by the context from the host's capabilities: only a device that was created with synchronization2 enabled may be given it.
   bool use_sync2 = false;
   PFN_vkCmdBlitImage cmd_blit_image = nullptr;
 
-  // ---- Orion: synchronization2 where the driver has it, the same barrier in Vulkan 1.1's terms where it has not --------------------
+  // ---- Osiris: synchronization2 where the driver has it, the same barrier in Vulkan 1.1's terms where it has not --------------------
   // Upstream needs Vulkan 1.3. Of the 97 GPUs reported to us, 18 have older drivers (Mali before r38, Adreno 6xx and 7xx on the stock
   // driver); they run this engine with the same barriers, written the old way. Only vkCmdPipelineBarrier2 is 1.3 in the engine.
   static VkPipelineStageFlags LegacyStage(VkPipelineStageFlags2 stage) {
@@ -270,7 +270,7 @@ struct VulkanDispatch {
     // enabled synchronization2 feature independently.
     cmd_pipeline_barrier_2 = reinterpret_cast<PFN_vkCmdPipelineBarrier2>(
         get_device_proc_addr(device, "vkCmdPipelineBarrier2"));
-    if (!cmd_pipeline_barrier_2) {   // Orion: the extension's name on a driver that has the feature but is not 1.3
+    if (!cmd_pipeline_barrier_2) {   // Osiris: the extension's name on a driver that has the feature but is not 1.3
       cmd_pipeline_barrier_2 = reinterpret_cast<PFN_vkCmdPipelineBarrier2>(get_device_proc_addr(device, "vkCmdPipelineBarrier2KHR"));
     }
 

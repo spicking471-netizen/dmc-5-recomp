@@ -1,8 +1,8 @@
 # Native Android port runtime (Resident Evil 3 / Re:3 Recom, vendored from the Re-3-Recom project).
 #
-# Builds libre3main.so, which SDL3 loads for com.orion.emu.nativeport.NativePortActivity. This is optional: the
+# Builds libre3main.so, which SDL3 loads for com.osiris.emu.nativeport.NativePortActivity. This is optional: the
 # runtime needs third-party sources and two prebuilt pieces that are never committed (see tools/fetch_deps.sh and
-# tools/build_dxvk.sh). When any of them is missing the whole subdirectory is skipped with a message, and Orion
+# tools/build_dxvk.sh). When any of them is missing the whole subdirectory is skipped with a message, and Osiris
 # builds as it did before (the "Native Android" screen then reports that the runtime is not in this build).
 #
 #   sh app/src/main/cpp/re3/tools/fetch_deps.sh      -> re3/third_party/{SDL3-3.2.12,libadrenotools,turnip,stb}
@@ -36,7 +36,7 @@ add_subdirectory(${RE3_SDL} sdl3)
 set(DXVK_SOURCE ${RE3_DXVK} CACHE PATH "DXVK prepared by gfx/dxvk/prepare.py + shaders.py" FORCE)
 add_subdirectory(${RE3_ROOT}/gfx/dxvk dxvk)
 
-# Orion already builds libadrenotools (target "adrenotools"); reuse it instead of adding the same target twice.
+# Osiris already builds libadrenotools (target "adrenotools"); reuse it instead of adding the same target twice.
 set(RE3_ADRENO OFF)
 if(TARGET adrenotools)
   set(RE3_ADRENO ON)

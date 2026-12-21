@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Orion Emu (Vulkan 1.1 support, see NOTICE.md).
+// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Osiris Emu (Vulkan 1.1 support, see NOTICE.md).
 // ReallyZero (Mode::kReallyZero), the dense flow: RC5 seed 2 from the ZeroFG laboratory, the Eco form of its `df` profile
 // (testbed/src/core/df_runner.cc on the algorithm repository), written from the published algorithms (DIS, Kroeger et al. 2016; the Super SloMo
 // midpoint flow) and the laboratory's own cleanup:
@@ -79,7 +79,7 @@ constexpr bool kBaseClean = ZFG_RC7_BASE_CLEAN != 0;
 constexpr int kStartLevels = 3;
 constexpr float kStartShare = 0.8f;
 constexpr int kCameraFineLevels = 2;  // RZ+: the camera start skips the finest level and the two above it
-constexpr int kCameraShiftsFast = 17 * 17;  // Orion, kDfFast: +-8 on the coarsest level (df_cam_fast)
+constexpr int kCameraShiftsFast = 17 * 17;  // Osiris, kDfFast: +-8 on the coarsest level (df_cam_fast)
 constexpr int kCameraShifts = 25 * 25;  // RZ+: the camera search's candidate shifts, (2 DF_CAM_R + 1)^2 (shaders/df/df_common.glsl)
 constexpr uint32_t kFlowMaxWidth = 400;
 constexpr float kLoopAt640 = 1.5f;
@@ -191,7 +191,7 @@ class DfContext final : public AlgorithmContext, public DenseFlowSource {
       return Status::kInvalidArgument;
     }
     if (!capabilities_.shader_storage_image_extended_formats_enabled ||
-        capabilities_.effective_api_version < VK_API_VERSION_1_1) {   // Orion: 1.1 is the floor; barriers are translated when sync2 is absent
+        capabilities_.effective_api_version < VK_API_VERSION_1_1) {   // Osiris: 1.1 is the floor; barriers are translated when sync2 is absent
       return Status::kUnsupported;
     }
     const VkFormatFeatureFlags work = VK_FORMAT_FEATURE_STORAGE_IMAGE_BIT | VK_FORMAT_FEATURE_SAMPLED_IMAGE_BIT |
@@ -365,7 +365,7 @@ class DfContext final : public AlgorithmContext, public DenseFlowSource {
   uint32_t PictureH() const { return picture_h_ ? picture_h_ : height_; }
   // RC6/RC7 consume flow_buffer() as FP32, so their source contexts must
   // neither omit that store nor skip a cleanup summary its shader expects.
-  bool Fast() const { return product_ && (df_options_ & kDfFast) != 0; }   // Orion: the lite final pass (its clean-up stays, without the halo disguise)
+  bool Fast() const { return product_ && (df_options_ & kDfFast) != 0; }   // Osiris: the lite final pass (its clean-up stays, without the halo disguise)
   int ProductOpts() const { return product_ ? (kProductOpts & ~((df_options_ & kDfNoHalo) ? 512 : 0)) : 0; }
   // The final pass's form: the texture form, the sharp colour, the compact words, the output written here and the cleanup only around doubts.
   int FinalOpts() const { return 1 | ((df_options_ & kDfPlainColour) ? 0 : 2) | 1024 | 2048 | (starts_ ? 64 : 0) | (product_ ? 4096 | 8192 : 0); }
@@ -543,7 +543,7 @@ class DfContext final : public AlgorithmContext, public DenseFlowSource {
     return CreatePipeline(final_pass.layout, zerofg_df_final_phase_spv, sizeof(zerofg_df_final_phase_spv), 0, FinalOpts(), &final_pass.phase_pipeline);
   }
 
-  // `half_code` (Orion): the pass's half-precision form, tried first when the caller enabled shaderFloat16; the float `code` is the fallback.
+  // `half_code` (Osiris): the pass's half-precision form, tried first when the caller enabled shaderFloat16; the float `code` is the fallback.
   bool MakePass(Pass* pass, const uint32_t* code, size_t bytes, const std::vector<VkDescriptorType>& bindings, uint32_t push_bytes,
                 uint32_t set_count, int dir = 0, int opts = 0, const uint32_t* half_code = nullptr, size_t half_bytes = 0) {
     std::vector<VkDescriptorSetLayoutBinding> layout_bindings;
@@ -831,7 +831,7 @@ class DfContext final : public AlgorithmContext, public DenseFlowSource {
       q.c[0] = l == 1 ? 2 : 1;
       Dispatch(cmd, pyramid_reuse_ ? Stage::kDownB : Stage::kDown, PyramidSet(uint32_t(l)), &q, sizeof(q), Groups(c.w, 8), Groups(c.h, 8));
       ComputeBarrier(cmd);
-      // Orion: the level just written is read next through a sampler: say so on the images themselves (some drivers' texture caches
+      // Osiris: the level just written is read next through a sampler: say so on the images themselves (some drivers' texture caches
       // are not flushed by a memory barrier alone)
       for (const OwnedImage* written : {&pyr_a_[l], &pyr_b_[l]}) {
         ImageBarrier(cmd, written->image(), VK_IMAGE_LAYOUT_GENERAL, VK_IMAGE_LAYOUT_GENERAL, kCompute, VK_ACCESS_2_SHADER_STORAGE_WRITE_BIT, kCompute,
@@ -1060,7 +1060,7 @@ class DfContext final : public AlgorithmContext, public DenseFlowSource {
   uint32_t finest_ = kFinest;  // the finest solved level (RC6 proposals: 2)
   bool starts_ = false;        // the search's other starts and the agreement test: RC5 and RC7
   uint32_t picture_w_ = 0, picture_h_ = 0;  // the picture's size when it is not the flow's Reals' size (RC7)
-  uint32_t df_options_ = 0;    // Orion: DfOption bits
+  uint32_t df_options_ = 0;    // Osiris: DfOption bits
   bool product_ = false;       // RC5 itself: the flow's grid and the loop's limit follow the resolution
   bool have_last_ = false;     // the flow images hold last pair's answer
   uint64_t start_sequence_ = 0;  // the B (Image::sequence) of the pair that answer is from; 0 unknown

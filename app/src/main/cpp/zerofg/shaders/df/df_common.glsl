@@ -218,7 +218,7 @@ vec3 real_sharp(int frame, float x, float y) {
 
 // The cheaper sharp colour: the same Catmull-Rom weights on the five taps of the centre cross (the four corner taps of real_sharp's nine
 // dropped, the rest renormalised), clamped the same way. 9 fetches instead of 13.
-// ZFG_F16 (Orion, for Mali): the same sample in half precision. The five filtered taps, the clamp's four texels and their weights are
+// ZFG_F16 (Osiris, for Mali): the same sample in half precision. The five filtered taps, the clamp's four texels and their weights are
 // colour values in 0..1 and weights of one, which half precision holds to about half a level of the 10-bit picture; kept in float, the two
 // samples' taps pushed df_final from 32 work registers (full occupancy on a Mali) to 64. Needs shaderFloat16 on the device.
 #ifdef ZFG_F16

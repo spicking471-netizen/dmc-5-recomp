@@ -1,6 +1,6 @@
 #version 450
 #extension GL_GOOGLE_include_directive : require
-// Orion FG, the lite final pass (DfOption kDfFast): the picture at phase pc.p.w between A (0) and B (1) from the two flows, in about a fifth of
+// Osiris FG, the lite final pass (DfOption kDfFast): the picture at phase pc.p.w between A (0) and B (1) from the two flows, in about a fifth of
 // the texture reads of df_final and without the cleanup behind it. The motion of the pixel is the two flows read where it is, the nearer Real's
 // weighing more (as df_final's phase form); A's sample lies tph of it back, B's 1 - tph on, both through the hardware bilinear filter. Each side
 // is weighed by how well its own flow agrees with that motion (df_final's bit 6, the agreement form: no loop-closing reads), the nearer Real by

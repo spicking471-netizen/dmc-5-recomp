@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
-// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Orion Emu (Vulkan 1.1 support, see NOTICE.md).
+// From ZeroFG 1.2.2 (https://github.com/hy300leosquizz-ctrl/ZeroFG), modified for Osiris Emu (Vulkan 1.1 support, see NOTICE.md).
 // Zero (Mode::kZero, RC7), the lean layered form of the laboratory's `rc7m` (testbed/src/core/rc7_gpu.cc on the algorithm repository): the pair is explained as surfaces, a front, a screen and what only one picture
 // has, on top of the RC5 picture. Everything is recorded into the host's command buffer; nothing stops and nothing is read back. Which surfaces there are changes slowly: the search runs in the background, a few steps
 // per pair along with the layers' passes, on the GPU. How each one moves changes every pair: this pair's flow brings them up to its motion. Wide passes with short loops. Any phase in (0, 1): off the middle the
@@ -218,7 +218,7 @@ class Rc7Context final : public AlgorithmContext {
   Status Resize(uint32_t width, uint32_t height, VkFormat input_format, VkFormat output_format) override {
     prep_valid_ = prep_reuse_ = false;
     if (width < 64 || height < 64 || width > 16384 || height > 16384) return Status::kInvalidArgument;
-    if (!capabilities_.shader_storage_image_extended_formats_enabled || capabilities_.effective_api_version < VK_API_VERSION_1_1) return Status::kUnsupported;   // Orion: 1.1 is the floor
+    if (!capabilities_.shader_storage_image_extended_formats_enabled || capabilities_.effective_api_version < VK_API_VERSION_1_1) return Status::kUnsupported;   // Osiris: 1.1 is the floor
     const VkFormatFeatureFlags work = VK_FORMAT_FEATURE_STORAGE_IMAGE_BIT | VK_FORMAT_FEATURE_SAMPLED_IMAGE_BIT | VK_FORMAT_FEATURE_SAMPLED_IMAGE_FILTER_LINEAR_BIT;
     if (!HasOptimalFeatures(input_format, VK_FORMAT_FEATURE_SAMPLED_IMAGE_BIT | VK_FORMAT_FEATURE_SAMPLED_IMAGE_FILTER_LINEAR_BIT) || !HasOptimalFeatures(VK_FORMAT_R8G8B8A8_UNORM, work) ||
         !HasOptimalFeatures(VK_FORMAT_A2B10G10R10_UNORM_PACK32, VK_FORMAT_FEATURE_STORAGE_IMAGE_BIT | VK_FORMAT_FEATURE_SAMPLED_IMAGE_BIT | VK_FORMAT_FEATURE_BLIT_SRC_BIT))
